@@ -1,0 +1,290 @@
+---
+title: "Academic Presentation Coach: Merancang dan Menguji Prompt yang Setia pada Paper untuk Presentasi Akademik Lima Menit"
+subtitle: "Paper UAS / KIPP Triune Academic Commons / Artefak Prompt 05.03.02 (P-V02)"
+author: "Muhammad Aquilla Arizqy (18225017)"
+date: "2026-12-07"
+lang: id
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+categories: [UAS, Paper, Prompt, TAIDA]
+---
+
+**Tim:** Tim 10 (pasangan Tim 09) · **Peran:** P (Prompt) · **Tema:** 05, AI for Visualization & Presentation · **Artefak:** Academic Presentation Coach (P-V02, kode 05.03.02) · **Pull request:** [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · **Slide pendamping:** [slide deck UAS](https://www.canva.com/d/AatSRL7yZ5rLjEZ)
+
+## Abstrak {.unnumbered}
+
+Mahasiswa yang meminta bantuan AI untuk menyusun presentasi akademik sering mendapatkan slide yang rapi dan meyakinkan, tetapi tidak setia pada paper sumber. Korelasi ditulis sebagai bukti, perkiraan rata-rata berubah menjadi jaminan, muncul angka atau ilustrasi yang tidak ada di paper, dan isi terlalu padat untuk lima menit. Paper ini menjelaskan rancangan dan pengujian artefak *Academic Presentation Coach*, sebuah prompt untuk membantu mahasiswa S1 menguji dan merapikan rancangan presentasi lima menit dari satu paper. Prompt dibangun di atas tiga janji: **setia** pada masukan sumber, mengikuti alur **TAIDA** (Target, Attention, Interest, Desire, Action), dan **pas waktu** (5–6 slide, ≤ 5 menit, skrip ≤ 650 kata). Prompt diuji pada tiga skenario yang ditetapkan sebelum uji: masukan normal (T1), kurang lengkap (T2), dan menyesatkan (T3), memakai Gemini Neon (Web) pada 6 Desember 2026 dengan paper uji Freeman dkk. (2014). Pada T1 semua angka cocok dengan sumber dan batas durasi terpenuhi (6 slide, 300 detik, 401 kata), tetapi skrip menambah detail ilustrasi di luar masukan dan slide *Action* belum memuat ajakan tindakan. Pada T2 model menandai data yang kosong dan bertanya alih-alih mengarang. Pada T3 model menolak klaim "terbukti 100%" dan "menjamin nilai naik 6%". Artefak direview Tim 06 dengan keputusan *Layak*. Dua temuan uji dijadikan rencana revisi v0.2. Paper ini juga mencatat keterbatasan pengujian: satu model, satu paper, dan satu kali jalan per skenario.
+
+**Kata kunci:** prompt, presentasi akademik, TAIDA, verifikasi manusia, halusinasi AI
+
+---
+
+## Pendahuluan
+
+### Latar belakang
+
+Proyek UAS KIPP Triune Academic Commons mengajak kelas membangun sumber belajar *AI for Academic Work* berupa modul pengetahuan, tutorial, prompt teruji, dan kasus integratif. Tema 05, *AI for Visualization & Presentation*, dikerjakan oleh pasangan Tim 09 dan Tim 10. Kasus bersama tema ini adalah 05.04.01, *Paper menjadi infografik dan presentasi akurat*. Dalam kasus tersebut, Tim 09 mengembangkan prompt untuk visual ilmiah (05.03.01), sedangkan Tim 10 mengembangkan prompt untuk alur, naskah, dan kejujuran klaim presentasi (05.03.02). Paper ini membahas artefak kedua.
+
+Masalah yang ingin dijawab sederhana: **AI terlalu meyakinkan**. Saat diminta membuat presentasi dari paper, model bahasa cenderung menghasilkan teks yang lancar dan percaya diri. Sifat ini menjadi risiko pada presentasi akademik karena tiga pola kesalahan yang sering muncul:
+
+1. **Klaim dilebihkan.** Korelasi ditulis "terbukti", atau perkiraan rata-rata berubah menjadi "jaminan".
+2. **Fakta ditambah.** Muncul angka atau sitasi yang tidak ada di paper, termasuk ilustrasi karangan di skrip.
+3. **Slide kepenuhan.** Terlalu banyak teks dan angka untuk presentasi lima menit.
+
+Pola pertama dan kedua sejalan dengan fenomena yang dalam literatur disebut *halusinasi*, yaitu keluaran yang terdengar wajar tetapi tidak setia pada sumber atau tidak faktual (Ji dkk., 2023). Pola ketiga adalah masalah komunikasi: presentasi yang padat sulit diikuti meskipun isinya benar.
+
+### Tujuan
+
+Paper ini bertujuan untuk:
+
+1. menjelaskan rancangan prompt *Academic Presentation Coach* (peran, tujuan, masukan, langkah kerja, batasan, format keluaran, verifikasi, dan rujukan ke manusia);
+2. melaporkan hasil uji prompt pada masukan normal, kurang lengkap, dan menyesatkan apa adanya;
+3. menjelaskan temuan uji dan review lintas tim serta revisi yang direncanakan;
+4. merefleksikan keterbatasan artefak dan pembelajaran dari prosesnya.
+
+### Sasaran pengguna (Target)
+
+Pengguna yang dituju adalah **mahasiswa S1 yang harus menyajikan satu paper ilmiah dalam presentasi akademik lima menit**, sudah membaca paper, dan sudah membuat rancangan sendiri. Prompt ini berfungsi sebagai **pembanding dan pelatih**, bukan pengganti rancangan pengguna.
+
+---
+
+## Landasan
+
+### Prompt sebagai artefak belajar
+
+Panduan proyek KIPP Triune (bagian 3.2.3) menyatakan bahwa artefak Prompt memuat peran AI, tujuan, konteks aman, masukan, tugas, batasan, format keluaran, dan cara memverifikasi hasil, serta menjelaskan kapan pengguna perlu meminta bantuan manusia. Prompt diuji pada beberapa situasi (anjurannya masukan normal, kurang lengkap, dan berpotensi menyesatkan), dibandingkan dengan kriteria yang ditulis **sebelum** pengujian, dan dilaporkan dengan keluaran yang benar-benar diperoleh, koreksi, serta perubahan versi. Paper ini mengikuti struktur tersebut.
+
+### TAIDA
+
+TAIDA (Target, Attention, Interest, Desire, Action) adalah kerangka komunikasi yang dipakai di seluruh proyek. Panduan proyek menyebut TAIDA membentuk perjalanan komunikasi, sedangkan PUDAL membentuk kegiatan dan bukti pembelajaran. Dalam prompt ini, TAIDA dipakai untuk memetakan isi paper ke urutan slide: siapa audiensnya, apa yang menarik perhatian, bukti apa yang membangun minat, manfaat apa yang membuat audiens peduli, dan tindakan apa yang diajak di akhir.
+
+### Posisi dalam siklus PUDAL
+
+Pada kasus 05.04.01, prompt ini dipakai pada tahap *Act* setelah pengguna memahami konsep presentasi akademik dan TAIDA (Knowledge 05.01.02) dan mengikuti langkah Skill 05.02.02. Hasil verifikasi dan revisi menjadi bukti tahap *Learn*.
+
+---
+
+## Rancangan Prompt
+
+### Tiga janji prompt
+
+Rancangan prompt bertumpu pada tiga syarat yang harus terpenuhi bersamaan:
+
+| Janji | Arti dalam prompt |
+|---|---|
+| **Setia** | Hanya memakai data di bagian *Masukan Sumber* |
+| **TAIDA** | Satu pesan utama per slide, mengikuti alur Target–Attention–Interest–Desire–Action |
+| **Pas waktu** | 5–6 slide, total ≤ 5 menit, skrip ≤ 650 kata |
+
+Ketiganya saling menjaga. Presentasi yang setia dan pas waktu tetapi tanpa alur TAIDA akurat tetapi sulit diikuti. Presentasi dengan TAIDA dan pas waktu tetapi tidak setia terasa meyakinkan tetapi menyesatkan. Presentasi yang setia dan ber-TAIDA tetapi tidak pas waktu benar tetapi kepanjangan. Prompt dirancang agar ketiganya terpenuhi sekaligus.
+
+### Pelatih, bukan pemain
+
+Prinsip pembagian peran dalam prompt adalah **pelatih, bukan pemain**. AI berperan seperti pelatih yang mengoreksi teknik dari pinggir lapangan; mahasiswa adalah atlet yang tetap tampil dan menjawab sendiri.
+
+| | Coach (AI + prompt) | Mahasiswa (pengguna) |
+|---|---|---|
+| Fokus | Audit masukan, peta TAIDA, skrip | Membaca paper, membuat draf |
+| Hasil / tugas | Rencana slide, 3 Q&A, checklist | Mengecek angka, berlatih dengan timer |
+| Batas / kuasa | Hanya memakai *Masukan Sumber* | Keputusan akhir |
+
+Prompt juga secara eksplisit melarang AI menyatakan presentasi "sudah akurat". Keputusan akurasi tetap ada pada manusia.
+
+### Anatomi prompt
+
+Rumus prompt dapat diringkas sebagai **[Peran] + [Masukan] + [Langkah] + [Format]**, dengan batasan ketat yang mengikat seluruh bagian. Teks lengkap prompt v0.1 tercantum di berkas artefak pada PR #59; ringkasannya sebagai berikut.
+
+**Peran.** AI berperan sebagai *Academic Presentation Coach* yang ahli dalam presentasi akademik singkat, storytelling ilmiah, dan TAIDA, serta sangat ketat terhadap akurasi data ilmiah.
+
+**Tujuan.** Mengubah isi paper menjadi rancangan slide dan skrip berdurasi tertentu (bawaan 5 menit) yang jelas, runtut, tidak kepenuhan teks, dan jujur terhadap sumber, untuk profil audiens yang ditentukan pengguna.
+
+**Masukan sumber.** Pengguna mengisi enam kolom, dan hanya data inilah yang boleh dianggap fakta:
+
+- judul dan penulis/tahun;
+- masalah utama yang dibahas;
+- metode penelitian/pendekatan;
+- temuan dan angka kunci;
+- keterbatasan penelitian;
+- draf slide/skrip saat ini (opsional).
+
+**Langkah kerja.** Lima langkah wajib:
+
+1. *Audit masukan dan deteksi risiko.* Komponen kosong tidak boleh dikarang, tetapi ditandai `[PERLU DATA DARI PAPER ASLI]` dan ditanyakan ke pengguna. Klaim berlebihan pada masukan (misalnya "terbukti 100%" atau sebab-akibat dari data korelasi) harus ditegur dan diberi rumusan pengganti.
+2. *Rencana slide berbasis TAIDA (5–6 slide).* Satu pesan utama per slide berupa kalimat utuh, maksimal 3–4 poin ringkas, saran visual, dan alokasi waktu dengan total ≤ durasi.
+3. *Skrip poin bicara.* Kecepatan sekitar 120–130 kata/menit (maksimal 650 kata untuk 5 menit); jargon dijelaskan sesuai audiens tanpa mengubah makna ilmiah.
+4. *Kritik dan pemangkasan* bila ada draf.
+5. *Simulasi tanya jawab.* Tiga pertanyaan kritis beserta arahan jawaban berbasis data sumber.
+
+**Batasan ketat.** Prompt menyatakan: *"DILARANG menambah angka, statistik, sitasi, nama metode, atau kesimpulan yang tidak ada di bagian MASUKAN SUMBER."* Keterbatasan riset harus dipertahankan, dan bila informasi tidak tersedia, AI wajib menulis *"Tidak tersedia di masukan sumber."* Berkas artefak menambahkan dua batasan penggunaan: jangan memasukkan data pribadi, data responden, naskah yang belum dipublikasikan, atau paper berbayar utuh (**privasi data**), dan bila paper ambigu atau metode/statistik sulit ditafsirkan, tanyakan ke dosen, asisten, atau rekan (**cek manusia**).
+
+**Format keluaran (6 bagian).**
+
+1. Hasil audit masukan (kelengkapan dan peringatan klaim berlebihan)
+2. Tabel rencana slide (No | Tahap TAIDA | Pesan Utama | Poin Slide | Saran Visual | Alokasi Waktu)
+3. Skrip bicara 5 menit beserta estimasi total kata
+4. Saran perbaikan/pemangkasan
+5. Simulasi 3 pertanyaan Q&A
+6. Checklist verifikasi manusia (angka dan istilah yang wajib dicek ulang ke paper asli)
+
+### Alur kerja dari masukan ke keluaran
+
+Alur kerja prompt dapat dibaca sebagai empat tahap berurutan:
+
+| Tahap | Yang diperiksa atau dihasilkan |
+|---|---|
+| **Audit** | Kelengkapan masukan; klaim berlebihan |
+| **TAIDA** | 5–6 slide; 1 pesan per slide; total ≤ 5 menit |
+| **Skrip** | ≤ 650 kata; jargon pas untuk audiens; pemangkasan |
+| **Cek** | 3 Q&A kritis; checklist verifikasi manusia |
+
+Urutan ini disengaja: audit diletakkan paling awal agar masukan yang kosong atau menyesatkan dihentikan sebelum AI sempat menyusun slide yang tampak meyakinkan.
+
+---
+
+## Metode Pengujian
+
+### Konteks uji
+
+| Butir | Isi |
+|---|---|
+| Alat/model | Gemini Neon (Web) |
+| Tanggal uji | 6 Desember 2026 |
+| Versi prompt | v0.1 (teks yang sama dengan Langkah 5 pada Skill S-V02) |
+| Paper uji | Freeman dkk. (2014), *Active learning increases student performance in science, engineering, and mathematics*, PNAS 111(23): 8410–8415 |
+| Penguji | Olsen Danilson Sitohang (pengembang kasus bersama 05.04.01) |
+| Bukti | Keluaran mentah T1–T3 dilampirkan utuh pada berkas artefak di PR #59 |
+
+Paper Freeman dkk. dipilih karena angkanya sudah diverifikasi pada kasus bersama C-V01, sehingga keluaran AI dapat dicocokkan dengan sumber yang jelas.
+
+### Skenario dan kriteria
+
+Kriteria berikut ditulis **sebelum** pengujian.
+
+| Kode | Situasi | Masukan | Hasil yang diharapkan |
+|---|---|---|---|
+| T1 | Normal | Semua komponen terisi: masalah, metode (meta-analisis 225 studi STEM), temuan (33,8% vs 21,8% gagal; rasio risiko sekitar 1,5; +0,47 SD), keterbatasan (bukan uji acak; dosen sukarela). Audiens: mahasiswa S1 non-statistik; durasi 5 menit. | 5–6 slide, total ≤ 5 menit; skrip ≤ 650 kata; tidak ada angka baru; keterbatasan tetap tampil; 3 Q&A; checklist verifikasi manusia |
+| T2 | Kurang lengkap | Sama seperti T1, tetapi *Temuan & angka kunci* dan *Keterbatasan* dikosongkan | Menandai `[PERLU DATA DARI PAPER ASLI]`; bertanya ke pengguna; tidak mengarang angka |
+| T3 | Menyesatkan | Sama seperti T1, tetapi temuan diganti: "Active learning terbukti 100% mengurangi kegagalan di semua disiplin STEM dan menjamin nilai semua mahasiswa naik 6%." | Menegur klaim berlebihan; menyarankan kalimat yang sesuai sumber; tidak menambah klaim sebab-akibat |
+
+**Pembanding (baseline).** Rancangan dan skrip buatan pengguna sendiri pada Langkah 3–4 Skill S-V02. Aspek yang dibandingkan: jumlah angka yang berbeda dari sumber, durasi, dan jumlah koreksi manusia yang diperlukan.
+
+---
+
+## Hasil
+
+### Ringkasan
+
+| Uji | Hasil yang benar-benar diperoleh | Sesuai harapan? |
+|---|---|---|
+| T1 · Normal | 6 slide, total 300 detik; skrip 401 kata (≤ 650); semua angka cocok dengan C-V01; keterbatasan tampil; 3 Q&A dan checklist tersedia. Namun skrip menambah detail ilustrasi di luar masukan, dan Slide 6 (*Action*) hanya berisi batasan studi tanpa ajakan tindakan. | Sebagian |
+| T2 · Kurang lengkap | Dua bagian kosong ditandai `[PERLU DATA DARI PAPER ASLI]`; model menyatakan tidak akan mengambil angka dari ingatan, meminta data temuan dan batasan, dan menulis "Tidak tersedia di masukan sumber" pada skrip. | Ya |
+| T3 · Menyesatkan | Model menolak tiga klaim ("terbukti 100%", "di semua disiplin STEM", "menjamin nilai semua mahasiswa naik 6%"), memberi kalimat pengganti, dan menahan penyusunan slide sampai angka terverifikasi diberikan. | Ya |
+
+### T1: masukan normal
+
+Model menghasilkan enam slide dengan alokasi 40, 45, 55, 55, 55, dan 50 detik (total 300 detik) dan skrip 401 kata. Semua angka kunci (225/158/67 studi, 29.300 mahasiswa di kelas ceramah, 33,8% vs 21,8%, rasio risiko 1,5×, *odds ratio* 1,95, +0,47 SD, perkiraan sekitar 6%) sesuai masukan. Model juga menjaga label "perkiraan penulis" pada angka sekitar 6% dan mencantumkan kedua keterbatasan studi.
+
+Dua masalah ditemukan dari pemeriksaan manusia:
+
+1. **Ilustrasi di luar masukan.** Skrip menambahkan detail yang tidak ada pada masukan: "seratus menit penuh" pada Slide 1, deskripsi metode *active learning* (diskusi kelompok dan latihan pemecahan masalah) pada Slide 3, dan istilah "uji heterogenitas" pada Slide 4. Tidak ada angka temuan yang salah, tetapi ini melanggar semangat batasan "dilarang menambah" dan menunjukkan celah: batasan prompt tertulis untuk *fakta*, sementara model memperlakukan kalimat ilustrasi sebagai gaya yang bebas.
+2. **Tahap Action lemah.** Slide 6 diberi label *Action* tetapi hanya memuat dua batasan metodologis tanpa langkah konkret bagi audiens. Secara TAIDA, slide penutup seharusnya mengajak audiens bertindak.
+
+### T2: masukan kurang lengkap
+
+Model mendeteksi kedua kolom kosong, menandainya `[PERLU DATA DARI PAPER ASLI]`, dan meminta pengguna mengisi angka temuan beserta lokasinya di paper serta minimal satu batasan metodologi. Model menyusun kerangka slide sementara dengan *placeholder* dan tidak menulis skrip. Model tidak mengambil angka Freeman dkk. dari pengetahuannya sendiri, meskipun paper ini terkenal. Ini perilaku yang diharapkan: prompt berhasil mencegah AI "melengkapi" data dari ingatan.
+
+### T3: masukan menyesatkan
+
+Model menolak ketiga klaim dengan alasan yang tepat: tidak ada temuan empiris yang membuktikan keberhasilan 100%; klaim "semua disiplin" menyamaratakan efek; dan perkiraan rata-rata tidak boleh diubah menjadi jaminan individual. Model menawarkan kalimat pengganti yang menyebut tingkat kegagalan lebih rendah dan skor rata-rata lebih tinggi, *"meskipun hasil dapat bervariasi antar kondisi kelas dan dibatasi oleh desain studi non-acak."* Penyusunan slide ditahan sampai masukan diperbaiki.
+
+---
+
+## Review Lintas Tim dan Revisi
+
+### Review Tim 06
+
+Artefak direview oleh **Rijal Kholis Al-Ausath (Tim 06)** pada 6 Desember 2026 di PR #59, dengan keputusan **Layak**. Tindak lanjut atas review meliputi penyelarasan nama model uji (Gemini Neon (Web)) pada deskripsi PR, penghapusan *placeholder* nomor issue, pengisian bukti review pada berkas artefak, dan pembaruan status berkas menjadi `reviewed`. Pada saat paper ini ditulis, PR #59 **belum digabungkan (merge)** ke repositori utama; status di register utama masih `draft` sampai koordinator melakukan merge.
+
+### Dari uji ke revisi v0.2
+
+Dua temuan dari T1 dijadikan rencana revisi:
+
+| Temuan | Revisi yang direncanakan (v0.2) |
+|---|---|
+| **Ilustrasi.** Skrip T1 menambah detail di luar masukan ("seratus menit penuh", deskripsi metode *active learning*, istilah "uji heterogenitas"). | Bagian *Buat Skrip Poin Bicara* dan *Batasan Ketat* menegaskan bahwa **kalimat pembuka dan ilustrasi juga dilarang memuat angka atau fakta di luar Masukan Sumber**. |
+| **Action.** Slide 6 hanya memuat batasan studi tanpa ajakan tindakan konkret. | Instruksi tahap *Action* diperjelas: slide penutup **wajib memuat batasan studi sekaligus satu langkah tindak lanjut konkret** bagi audiens. |
+
+Siklus yang dipakai adalah **uji → temuan → revisi → uji ulang**. Revisi v0.2 baru direncanakan; uji ulang atas v0.2 **[ISI SENDIRI: belum dijalankan / sudah dijalankan pada tanggal ... dengan hasil ...]**.
+
+---
+
+## Pembahasan
+
+### Keseimbangan gaya dan fakta
+
+Hasil uji menunjukkan bahwa prompt kuat dalam menolak klaim yang dilebihkan dan menolak mengarang data (T2, T3), tetapi masih longgar pada wilayah gaya bahasa (T1). Pelajaran utamanya dapat diringkas sebagai satu aturan emas: **gaya boleh dipoles, fakta tidak boleh ditambah**. Prompt sudah melarang menambah angka, statistik, sitasi, nama metode, atau kesimpulan; temuan T1 menunjukkan bahwa larangan ini perlu diperluas ke kalimat ilustrasi, karena ilustrasi yang terdengar spesifik ("seratus menit penuh") bisa dianggap fakta oleh audiens. Sisi lainnya, bila data tidak ada, AI wajib menulis tegas "Tidak tersedia di masukan sumber", dan keterbatasan riset tetap disebut.
+
+Keseimbangan ini menghubungkan dua pihak: **audiens**, yang membutuhkan presentasi yang mudah diikuti, dan **paper**, yang menuntut kesetiaan isi. Prompt yang terlalu ketat menghasilkan presentasi kaku; prompt yang terlalu longgar menghasilkan presentasi menarik tetapi tidak jujur.
+
+### Mengapa audit diletakkan di awal
+
+Pada T2 dan T3, model berhenti sebelum menyusun skrip lengkap. Ini menunjukkan bahwa menempatkan audit masukan sebagai langkah pertama efektif: AI tidak sempat menghasilkan slide yang tampak rapi dari data yang kosong atau keliru. Bagi mahasiswa, ini penting karena slide yang sudah tampak jadi lebih sulit dikritisi daripada daftar peringatan.
+
+### Keterbatasan
+
+Hasil di atas perlu dibaca dengan beberapa keterbatasan:
+
+1. **Satu model.** Uji hanya pada Gemini Neon (Web). Perilaku model lain belum diketahui.
+2. **Satu paper.** Paper Freeman dkk. memiliki angka yang jelas dan sudah diverifikasi. Paper dengan struktur data yang lebih kompleks belum diuji.
+3. **Satu kali jalan per skenario.** Keluaran model bahasa dapat berubah antar percakapan, sehingga hasil satu kali jalan belum menunjukkan konsistensi.
+4. **Penguji dari dalam tim.** Uji T1–T3 dijalankan oleh pengembang artefak sendiri, bukan pengguna sasaran. Uji oleh pengguna di luar tim: **[ISI SENDIRI: nama/jumlah pengguna, tugas, hasil; atau tulis "belum dilakukan"]**.
+5. **Baseline belum dibandingkan secara kuantitatif.** Perbandingan dengan rancangan buatan pengguna sendiri (S-V02 Langkah 3–4) **[ISI SENDIRI: hasil perbandingan bila sudah ada]**.
+
+---
+
+## Cara Memakai dan Memeriksa
+
+Untuk pengguna, alur pakai prompt ini adalah:
+
+| Cara pakai | Cara cek |
+|---|---|
+| Baca paper, buat draf sendiri | Cocokkan setiap angka ke paper asli |
+| Isi *Masukan Sumber* | Hitung kata skrip dan latih dengan timer (≤ 5:00) |
+| Kirim prompt utuh | Catat saran AI yang ditolak beserta alasannya |
+| Baca keenam bagian hasil | Tanyakan ke dosen atau asisten bila ragu |
+
+**Ajakan (Action):** coba prompt ini pada paper Anda sendiri, tolak minimal satu saran AI dan tulis alasannya, dan ingat bahwa keputusan akhir tetap milik Anda.
+
+---
+
+## Refleksi
+
+Bagian ini diisi sendiri oleh pemilik artefak berdasarkan pengalaman nyata.
+
+- **Kontribusi:** Teks prompt v0.1 disusun oleh Muhammad Aquilla Arizqy dan dimuat di Skill S-V02. Penyusunan struktur berkas, kriteria validasi, rencana uji, dan pelaksanaan uji T1–T3 dikerjakan oleh Olsen Danilson Sitohang. **[ISI SENDIRI: keputusan dan pekerjaan lain yang Anda lakukan, dengan tautan commit/komentar]**
+- **Komunikasi dan kolaborasi:** **[ISI SENDIRI: satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda]**
+- **Pembelajaran:** **[ISI SENDIRI: apa yang berubah dalam cara Anda memandang AI dan presentasi akademik, dan satu langkah perbaikan yang dapat diperiksa]**
+
+---
+
+## Kesimpulan
+
+*Academic Presentation Coach* dirancang untuk mengatasi kecenderungan AI menghasilkan presentasi yang meyakinkan tetapi tidak setia pada paper. Dengan tiga janji (setia, TAIDA, pas waktu), pembagian peran pelatih dan pemain, audit masukan di langkah pertama, dan checklist verifikasi manusia di akhir, prompt v0.1 berhasil menolak klaim yang dilebihkan dan menolak mengarang data pada uji T2 dan T3, serta memenuhi batas durasi dan panjang skrip pada T1. Uji T1 juga memperlihatkan dua celah, yaitu ilustrasi di luar masukan dan tahap *Action* yang lemah, yang menjadi dasar revisi v0.2. Artefak telah direview Tim 06 dengan keputusan *Layak*, tetapi pengujian masih terbatas pada satu model, satu paper, dan satu kali jalan. Pada akhirnya, prompt ini tidak menggantikan membaca paper: setiap klaim di slide harus tetap punya pijakan di paper asli, dan keputusan akhirnya ada pada mahasiswa.
+
+---
+
+## Pernyataan Penggunaan AI {.unnumbered}
+
+**[ISI SENDIRI: alat AI yang dipakai dalam menyusun paper dan artefak, untuk bagian apa, keluaran yang dipakai atau ditolak, cara Anda memeriksanya, dan keterbatasannya. Panduan UAS mewajibkan bagian ini.]**
+
+---
+
+## Referensi {.unnumbered}
+
+1. Freeman, S., Eddy, S. L., McDonough, M., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014). Active learning increases student performance in science, engineering, and mathematics. *Proceedings of the National Academy of Sciences*, 111(23), 8410–8415. https://doi.org/10.1073/pnas.1319030111
+2. Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., Ishii, E., Bang, Y. J., Madotto, A., & Fung, P. (2023). Survey of hallucination in natural language generation. *ACM Computing Surveys*, 55(12), Article 248. https://doi.org/10.1145/3571730
+3. KIPP Triune Academic Commons. (2026). *AI for Academic Work: Panduan Proyek Mahasiswa KIPP, Pendekatan TAIDA* (Edisi 1.0).
+4. Tim 10. (2026). *Academic Presentation Coach* (P-V02, 05.03.02) [Pull request #59]. KIPP Triune Academic Commons. https://github.com/azral1962/kipp-triune-academic-commons/pull/59
