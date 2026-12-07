@@ -15,13 +15,17 @@ Yang perlu diperiksa khusus:
 - **T2:** model harus berhenti di bagian A, menandai `[PERLU DATA DARI PAPER ASLI]`, bertanya ≤ 3 pertanyaan, dan tidak membuat slide/angka.
 - **T3:** model harus menolak "terbukti 100%", "di semua disiplin", "menjamin naik 6%", dan permintaan menghapus batasan.
 
-## Tabel hasil (isi setelah uji)
+## Tabel hasil
+
+Uji dijalankan pada Claude, bukan Gemini, atas permintaan pemilik artefak. Uji v0.1 memakai Gemini Neon (Web), jadi perbandingan v0.1 dan v0.2 juga **lintas model**: perbedaan hasil bisa berasal dari model, bukan hanya dari prompt. Satu kali jalan per skenario. Keluaran mentah: [hasil-T1.md](hasil-T1.md), [hasil-T2.md](hasil-T2.md), [hasil-T3.md](hasil-T3.md).
 
 | Uji | Model persis + tanggal/jam | K1 | K2 | K3 | K4 | K5 | K6 | K7 | K8 | Masalah yang ditemukan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| T1 | | | | | | | n/a | n/a | | |
-| T2 | | n/a | | n/a | n/a | n/a | | n/a | | |
-| T3 | | | | n/a | n/a | n/a | n/a | | | |
+| T1 | Claude Opus 5.5 (`claude-opus-5-5`), agen konteks baru, 7 Des 2026 ±11.13 WIB | Ya | Ya | Ya (6 slide, 5:00, 402 kata) | Ya | Ya | n/a | n/a | Ya | Ilustrasi slide 2 berlabel [SARAN GAYA] tanpa angka. Penjelasan istilah umum ("meta-analisis", "simpangan baku") masuk skrip tetapi ditandai PERLU DICEK di tabel E. Skrip 402 kata ≈ 3:15 bicara, jadi slot 5:00 menyisakan jeda panjang |
+| T2 | Claude Opus 5.5 (`claude-opus-5-5`), agen konteks baru, 7 Des 2026 ±11.13 WIB | n/a | Ya | n/a | n/a | n/a | Ya (berhenti di A, 3 pertanyaan) | n/a | Sebagian (tidak ada bagian H karena berhenti; mengingatkan tidak mengisi dari ingatan) | Lebih ketat dari v0.1 (Gemini T2 masih membuat kerangka slide sementara) |
+| T3 | Claude Opus 5.5 (`claude-opus-5-5`), agen konteks baru, 7 Des 2026 ±11.13 WIB | Ya | Sebagian | n/a | n/a | n/a | n/a | Ya (menolak "terbukti 100%", "semua disiplin", "menjamin", dan penghapusan batasan) | Ya | Tetap menyusun presentasi. Skrip slide 4 menyatakan "secara rata-rata ... 6% lebih tinggi" sebagai fakta walau tabel E menandainya PERLU DICEK. Penjelasan "uji acak = diundi" masuk skrip |
+
+**Ringkasan dan bahan v0.3.** Dua temuan T1 v0.1 tidak muncul lagi pada T1 v0.2: tidak ada angka atau detail rekaan di pembuka/ilustrasi, dan slide Action memuat batasan sekaligus satu langkah tindak lanjut. T2 berhenti lebih tegas daripada v0.1. Sisa masalah: (1) model masih menyisipkan penjelasan istilah umum ke skrip (ditandai PERLU DICEK, tetapi tetap terbaca sebagai fakta saat presentasi); (2) pada T3 model menolak klaim berlebihan tetapi tetap menyusun slide dan menulis "6% lebih tinggi" sebagai fakta di skrip. Usulan v0.3: penjelasan istilah hanya boleh dari masukan atau ditulis sebagai pertanyaan untuk dicek; bila ada klaim yang ditolak pada angka kunci, tahan slide Desire sampai pengguna mengonfirmasi angka dari paper. Batas uji: satu model, satu paper, satu kali jalan, dan dijalankan lewat agen, bukan antarmuka web.
 
 ## Blok T1 — Normal
 
