@@ -295,14 +295,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> P-V02 / 05.03.02 · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/59">PR #59</a> (open) · hasil validasi PR: [ISI SENDIRI: cek tab <em>Checks</em> di PR #59; perhatikan <code>status: reviewed</code> di berkas berbeda dengan <code>draft</code> di register, sehingga <code>check_artifacts.py</code> bisa gagal].</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -313,20 +307,33 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Uji prompt T1–T3 (v0.1)</td>
+<td>Gemini Neon (Web), 6 Desember 2026. T1 normal (paper Freeman dkk. 2014): 6 slide, 300 detik, skrip 401 kata, angka cocok dengan C-V01, <strong>tetapi</strong> skrip menambah detail di luar masukan (“seratus menit penuh”, deskripsi metode, “uji heterogenitas”) dan slide Action hanya berisi batasan. T2 kurang lengkap: menandai <code>[PERLU DATA DARI PAPER ASLI]</code> dan tidak mengarang angka. T3 menyesatkan: menolak “terbukti 100%” dan “menjamin naik 6%”</td>
+<td>Dua temuan T1 dijadikan dasar draf v0.2 (lihat <a href="../../portfolio/UAS/01-penugasan-kontribusi.html">Penugasan</a>). Uji ulang v0.2: [ISI SENDIRI setelah uji]</td>
+<td>Uji dijalankan Olsen Danilson Sitohang (tercatat di PR #59). Keluaran mentah: bagian <em>Contoh input dan output aktual</em> pada berkas di PR #59</td>
 </tr>
 <tr class="even">
+<td>Review lintas tim</td>
+<td>Rijal Kholis Al-Ausath (Tim 06), 6 Desember 2026, keputusan <strong>Layak</strong>. Meminta: hapus placeholder nomor Issue, samakan nama model uji (deskripsi PR menyebut Gemini 2.5 Pro, berkas menyebut Gemini Neon (Web)), isi tautan PR/review dan ubah status</td>
+<td>Ditindaklanjuti di commit <code>bea364b</code> dan <code>0fc5bc4</code> pada PR #59: nama model diseragamkan, bukti review diisi, status <code>reviewed</code></td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/59">Review di PR #59</a> · [ISI SENDIRI: siapa yang mengerjakan revisi ini]</td>
+</tr>
+<tr class="odd">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Belum ada untuk P-V02.</strong> (U01/U02 oleh Sarah, Tim 09, menguji kasus C-V01, bukan prompt ini)</td>
+<td>[ISI SENDIRI: minta minimal 2 pengguna di luar Tim 09–10 memakai prompt v0.1 atau v0.2 dengan paper mereka; catat tugas, hasil, kesulitan, dan batas uji memakai <code>templates/user-test.md</code>]</td>
+<td>[ISI SENDIRI]</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<p><strong>Sumber yang diperiksa:</strong> Freeman, S. dkk. (2014). <em>Active learning increases student performance in science, engineering, and mathematics.</em> PNAS 111(23), 8410–8415 (angka masukan T1 diverifikasi di tabel verifikasi C-V01).</p>
+<p><strong>Deklarasi AI:</strong></p>
+<ul>
+<li>Uji T1–T3 memakai Gemini Neon (Web); struktur berkas dan rencana uji di PR #59 dibantu Claude dan disunting Olsen (tercatat di PR).</li>
+<li>Draf v0.2 dan isi portfolio ini: [ISI SENDIRI: alat AI yang dipakai (bila ada), bagian yang diterima, diubah, atau ditolak]</li>
+<li>Pemeriksaan manusia: [ISI SENDIRI: apa yang Anda cocokkan sendiri, misalnya membaca ulang keluaran mentah T1 terhadap masukan]</li>
+<li>Keterbatasan: uji baru memakai satu model dan satu paper; v0.2 belum diuji; belum ada pengguna di luar tim.</li>
+</ul>
 
 
 
