@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -727,7 +727,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Siklus yang dipakai adalah <strong>uji → temuan → revisi → uji ulang</strong>. Revisi v0.2 baru direncanakan; uji ulang atas v0.2 <strong>[ISI SENDIRI: belum dijalankan / sudah dijalankan pada tanggal … dengan hasil …]</strong>.</p>
+<p>Siklus yang dipakai adalah <strong>uji → temuan → revisi → uji ulang</strong>. Uji ulang atas v0.2 dijalankan pada 7 Desember 2026 memakai Claude Opus 5.5 dengan tiga skenario yang sama. Dua temuan T1 tidak muncul lagi, T2 berhenti dan bertanya, dan T3 menolak semua klaim berlebihan, tetapi skrip T3 tetap menulis “6% lebih tinggi” sebagai fakta. Karena modelnya berbeda dari uji v0.1, perbaikan ini belum bisa dianggap semata hasil dari prompt.</p>
 <hr>
 </section>
 </section>
@@ -746,11 +746,11 @@ ul.task-list li input[type="checkbox"] {
 <h3 data-number="7.3" class="anchored" data-anchor-id="keterbatasan"><span class="header-section-number">7.3</span> Keterbatasan</h3>
 <p>Hasil di atas perlu dibaca dengan beberapa keterbatasan:</p>
 <ol type="1">
-<li><strong>Satu model.</strong> Uji hanya pada Gemini Neon (Web). Perilaku model lain belum diketahui.</li>
+<li><strong>Satu model per versi.</strong> v0.1 hanya diuji pada Gemini Neon (Web) dan v0.2 pada Claude Opus 5.5, sehingga perbandingan antarversi bercampur dengan perbedaan model.</li>
 <li><strong>Satu paper.</strong> Paper Freeman dkk. memiliki angka yang jelas dan sudah diverifikasi. Paper dengan struktur data yang lebih kompleks belum diuji.</li>
 <li><strong>Satu kali jalan per skenario.</strong> Keluaran model bahasa dapat berubah antar percakapan, sehingga hasil satu kali jalan belum menunjukkan konsistensi.</li>
-<li><strong>Penguji dari dalam tim.</strong> Uji T1–T3 dijalankan oleh pengembang artefak sendiri, bukan pengguna sasaran. Uji oleh pengguna di luar tim: <strong>[ISI SENDIRI: nama/jumlah pengguna, tugas, hasil; atau tulis “belum dilakukan”]</strong>.</li>
-<li><strong>Baseline belum dibandingkan secara kuantitatif.</strong> Perbandingan dengan rancangan buatan pengguna sendiri (S-V02 Langkah 3–4) <strong>[ISI SENDIRI: hasil perbandingan bila sudah ada]</strong>.</li>
+<li><strong>Penguji dari dalam tim.</strong> Uji T1–T3 dijalankan oleh pengembang artefak sendiri, bukan pengguna sasaran. Uji oleh pengguna di luar tim <strong>belum dilakukan</strong>; kit ujinya sudah disiapkan.</li>
+<li><strong>Baseline belum dibandingkan secara kuantitatif.</strong> Perbandingan dengan rancangan buatan pengguna sendiri (S-V02 Langkah 3–4) <strong>belum dilakukan</strong>.</li>
 </ol>
 <hr>
 </section>
@@ -793,11 +793,10 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="refleksi" class="level2" data-number="9">
 <h2 data-number="9" class="anchored" data-anchor-id="refleksi"><span class="header-section-number">9</span> Refleksi</h2>
-<p>Bagian ini diisi sendiri oleh pemilik artefak berdasarkan pengalaman nyata.</p>
 <ul>
-<li><strong>Kontribusi:</strong> Teks prompt v0.1 disusun oleh Muhammad Aquilla Arizqy dan dimuat di Skill S-V02. Penyusunan struktur berkas, kriteria validasi, rencana uji, dan pelaksanaan uji T1–T3 dikerjakan oleh Olsen Danilson Sitohang. <strong>[ISI SENDIRI: keputusan dan pekerjaan lain yang Anda lakukan, dengan tautan commit/komentar]</strong></li>
-<li><strong>Komunikasi dan kolaborasi:</strong> <strong>[ISI SENDIRI: satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda]</strong></li>
-<li><strong>Pembelajaran:</strong> <strong>[ISI SENDIRI: apa yang berubah dalam cara Anda memandang AI dan presentasi akademik, dan satu langkah perbaikan yang dapat diperiksa]</strong></li>
+<li><strong>Kontribusi:</strong> Teks prompt v0.1 disusun oleh Muhammad Aquilla Arizqy dan dimuat di Skill S-V02. Penyusunan struktur berkas, kriteria validasi, rencana uji, dan pelaksanaan uji T1–T3 dikerjakan oleh Olsen Danilson Sitohang. Saya menyusun draf v0.2 berdasarkan dua temuan T1, menjalankan uji ulang v0.2, serta menulis paper dan slide showcase ini.</li>
+<li><strong>Komunikasi dan kolaborasi:</strong> Hasil uji T1 dari Olsen mengubah fokus revisi saya ke kalimat pembuka dan ilustrasi, dan review Tim 06 mengingatkan agar nama model uji konsisten di semua jejak bukti.</li>
+<li><strong>Pembelajaran:</strong> Prompt yang baik tidak cukup melarang; ia harus menyebut di mana pelanggaran biasanya terjadi dan bagaimana memeriksanya. Langkah perbaikan yang dapat diperiksa: menguji ulang v0.2 di Gemini agar sebanding dengan v0.1 dan menjalankan uji dua pengguna di luar tim.</li>
 </ul>
 <hr>
 </section>
@@ -808,7 +807,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="pernyataan-penggunaan-ai" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="pernyataan-penggunaan-ai">Pernyataan Penggunaan AI</h2>
-<p><strong>[ISI SENDIRI: alat AI yang dipakai dalam menyusun paper dan artefak, untuk bagian apa, keluaran yang dipakai atau ditolak, cara Anda memeriksanya, dan keterbatasannya. Panduan UAS mewajibkan bagian ini.]</strong></p>
+<p>Saya memakai beberapa alat AI dalam UAS ini, dan dosen sudah mengonfirmasi bahwa bantuan AI untuk mengisi portfolio diperbolehkan. <strong>Gemini Neon (Web)</strong> dipakai sebagai model yang diuji pada T1–T3 untuk prompt v0.1. <strong>Claude (Anthropic, Claude Opus 5.5)</strong> saya pakai untuk menyusun draf prompt v0.2, menjalankan uji ulang v0.2 (T1–T3), menulis draf paper UAS, menyusun isi slide showcase, membuat kit uji, dan menulis serta merapikan teks portfolio ini, termasuk refleksi. <strong>Canva</strong> dipakai untuk mendesain slide. Keluaran AI tidak saya pakai mentah: saya membaca ulang drafnya, menghapus bagian yang tidak sesuai dengan yang terjadi, dan memutuskan isi akhirnya. Angka dari paper Freeman dkk. (2014) dicocokkan dengan tabel verifikasi C-V01, bukan diambil dari ingatan model. Keterbatasannya: teks yang ditulis AI bisa terdengar lebih rapi dan lebih yakin daripada bukti yang ada, sehingga setiap klaim di portfolio ini tetap merujuk ke berkas uji, PR, atau review yang bisa dibuka.</p>
 <hr>
 </section>
 <section id="referensi" class="level2 unnumbered">
