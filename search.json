@@ -1606,34 +1606,89 @@
   {
     "objectID": "portfolio/week-06.html",
     "href": "portfolio/week-06.html",
-    "title": "Penilaian Target-Attention Challenge",
+    "title": "Target-Attention Challenge",
     "section": "",
-    "text": "1. Target map dan alasan memilih satu target: - Konteks: Tim pengembang aplikasi kepanitiaan sering mengalami keterlambatan rilis karena desain antarmuka (UI) sering direvisi di tengah siklus coding (sprint). - Peta Target: - Andi (Project Manager): Pengambil keputusan utama. Berorientasi pada kepuasan pengguna akhir, sering meminta perubahan mendadak, jarang membaca laporan panjang. - Sarah (Lead Programmer): Sangat peduli pada struktur kode yang rapi. Sering mengeluh kelelahan karena harus merombak kode tiap ada perubahan desain. - Bima (UI/UX Lead): Kreatif, tapi fleksibel mengikuti kemauan Andi tanpa memikirkan beban tim programmer. - Pilihan Target: Sarah (Lead Programmer). - Alasan: Sarah paling merasakan dampak langsung (pain point) dari masalah ini. Jika saya membidik Andi secara langsung, kemungkinan besar ditolak karena dia pro-fleksibilitas. Membangun koalisi dengan Sarah yang memiliki pengaruh teknis lebih aman dan berpeluang lebih besar untuk disetujui.\n2. Problem/opportunity pitch serta evidence: - Pitch (Pesan WA ke Sarah): “Halo Kak Sarah. Aku perhatiin dari board Trello kita [Tautan Board], di 3 sprint terakhir tiket dev selalu overdue karena desain UI dari tim Bima berubah pas kita udah jalan ngoding. Gimana kalau kita usulin kebijakan ‘Design Freeze’ H-2 sebelum sprint dimulai? Jadi tim dev nggak perlu bongkar pasang kodingan lagi dan progres kita bisa lebih cepat.”\n3. Response, state sesudah pitch, dan adaptation: - Respons (Sarah): “Bener banget Aquilla, jujur aku capek banget revisi code terus. Ide bagus, tapi aku takut Andi nolak karena dia pasti pengen kita tetap lincah nerima feedback dadakan dari panitia inti.” - State sesudah pitch: Target mengakui isu sangat relevan (Setuju/Attention tercapai), namun berada dalam state hesitant/ragu terkait potensi penolakan struktural (dari Andi). - Adaptation (Balasan Mahasiswa): “Iya paham Kak. Gimana kalau kita ngga usulkan freeze 100%? Kita tawarkan ‘Design Freeze’ tapi kasih celah kuota revisi minor maksimal 10% pas mid-sprint. Jadi Andi tetap merasa kita lincah, tapi batasannya jelas buat tim dev. Biar aku yang susun draft aturannya buat kita pelajari bareng.” - Respons Lanjutan (Sarah): “Wah make sense itu. Coba kamu buatin draft kasarnya, besok malam kita call berdua buat matengin sebelum dibawa ke Andi.”",
+    "text": "Memilih target berdasarkan person, character, situasi, pengaruh, dan kemampuan bertindak, lalu memperoleh Attention yang dibuktikan oleh respons target.",
     "crumbs": [
       "Beranda",
-      "Penilaian Target-Attention Challenge"
+      "Target-Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#kompetensi-target",
+    "href": "portfolio/week-06.html#kompetensi-target",
+    "title": "Target-Attention Challenge",
+    "section": "",
+    "text": "Memilih target berdasarkan person, character, situasi, pengaruh, dan kemampuan bertindak, lalu memperoleh Attention yang dibuktikan oleh respons target.",
+    "crumbs": [
+      "Beranda",
+      "Target-Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#konteks-performance",
+    "href": "portfolio/week-06.html#konteks-performance",
+    "title": "Target-Attention Challenge",
+    "section": "Konteks performance",
+    "text": "Konteks performance\nSetting: Tim pengembang aplikasi kepanitiaan. Rilis sering terlambat karena desain UI direvisi di tengah sprint. Komunikasi lewat WhatsApp, lalu call Discord.\nPersons: Andi (Project Manager), Sarah (Lead Programmer), Bima (UI/UX Lead), dan aku sebagai anggota tim dev.\nObjective: Mendapat Attention dari satu target yang tepat atas masalah revisi UI di tengah sprint, lalu membawanya ke pengambil keputusan.",
+    "crumbs": [
+      "Beranda",
+      "Target-Attention Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#evidence-mahasiswa",
     "href": "portfolio/week-06.html#evidence-mahasiswa",
-    "title": "Penilaian Target-Attention Challenge",
-    "section": "",
-    "text": "1. Target map dan alasan memilih satu target: - Konteks: Tim pengembang aplikasi kepanitiaan sering mengalami keterlambatan rilis karena desain antarmuka (UI) sering direvisi di tengah siklus coding (sprint). - Peta Target: - Andi (Project Manager): Pengambil keputusan utama. Berorientasi pada kepuasan pengguna akhir, sering meminta perubahan mendadak, jarang membaca laporan panjang. - Sarah (Lead Programmer): Sangat peduli pada struktur kode yang rapi. Sering mengeluh kelelahan karena harus merombak kode tiap ada perubahan desain. - Bima (UI/UX Lead): Kreatif, tapi fleksibel mengikuti kemauan Andi tanpa memikirkan beban tim programmer. - Pilihan Target: Sarah (Lead Programmer). - Alasan: Sarah paling merasakan dampak langsung (pain point) dari masalah ini. Jika saya membidik Andi secara langsung, kemungkinan besar ditolak karena dia pro-fleksibilitas. Membangun koalisi dengan Sarah yang memiliki pengaruh teknis lebih aman dan berpeluang lebih besar untuk disetujui.\n2. Problem/opportunity pitch serta evidence: - Pitch (Pesan WA ke Sarah): “Halo Kak Sarah. Aku perhatiin dari board Trello kita [Tautan Board], di 3 sprint terakhir tiket dev selalu overdue karena desain UI dari tim Bima berubah pas kita udah jalan ngoding. Gimana kalau kita usulin kebijakan ‘Design Freeze’ H-2 sebelum sprint dimulai? Jadi tim dev nggak perlu bongkar pasang kodingan lagi dan progres kita bisa lebih cepat.”\n3. Response, state sesudah pitch, dan adaptation: - Respons (Sarah): “Bener banget Aquilla, jujur aku capek banget revisi code terus. Ide bagus, tapi aku takut Andi nolak karena dia pasti pengen kita tetap lincah nerima feedback dadakan dari panitia inti.” - State sesudah pitch: Target mengakui isu sangat relevan (Setuju/Attention tercapai), namun berada dalam state hesitant/ragu terkait potensi penolakan struktural (dari Andi). - Adaptation (Balasan Mahasiswa): “Iya paham Kak. Gimana kalau kita ngga usulkan freeze 100%? Kita tawarkan ‘Design Freeze’ tapi kasih celah kuota revisi minor maksimal 10% pas mid-sprint. Jadi Andi tetap merasa kita lincah, tapi batasannya jelas buat tim dev. Biar aku yang susun draft aturannya buat kita pelajari bareng.” - Respons Lanjutan (Sarah): “Wah make sense itu. Coba kamu buatin draft kasarnya, besok malam kita call berdua buat matengin sebelum dibawa ke Andi.”",
+    "title": "Target-Attention Challenge",
+    "section": "EVIDENCE MAHASISWA",
+    "text": "EVIDENCE MAHASISWA\n1. Target map dan alasan memilih satu target: - Konteks: Tim pengembang aplikasi kepanitiaan sering mengalami keterlambatan rilis karena desain antarmuka (UI) sering direvisi di tengah siklus coding (sprint). - Peta Target: - Andi (Project Manager): Pengambil keputusan utama. Berorientasi pada kepuasan pengguna akhir, sering meminta perubahan mendadak, jarang membaca laporan panjang. - Sarah (Lead Programmer): Sangat peduli pada struktur kode yang rapi. Sering mengeluh kelelahan karena harus merombak kode tiap ada perubahan desain. - Bima (UI/UX Lead): Kreatif, tapi fleksibel mengikuti kemauan Andi tanpa memikirkan beban tim programmer. - Pilihan Target: Sarah (Lead Programmer). - Alasan: Sarah paling merasakan dampak langsung (pain point) dari masalah ini. Jika saya membidik Andi secara langsung, kemungkinan besar ditolak karena dia pro-fleksibilitas. Membangun koalisi dengan Sarah yang memiliki pengaruh teknis lebih aman dan berpeluang lebih besar untuk disetujui.\n2. Problem/opportunity pitch serta evidence: - Pitch (Pesan WA ke Sarah): “Halo Kak Sarah. Aku perhatiin dari board Trello kita [Tautan Board], di 3 sprint terakhir tiket dev selalu overdue karena desain UI dari tim Bima berubah pas kita udah jalan ngoding. Gimana kalau kita usulin kebijakan ‘Design Freeze’ H-2 sebelum sprint dimulai? Jadi tim dev nggak perlu bongkar pasang kodingan lagi dan progres kita bisa lebih cepat.”\n3. Response, state sesudah pitch, dan adaptation: - Respons (Sarah): “Bener banget Aquilla, jujur aku capek banget revisi code terus. Ide bagus, tapi aku takut Andi nolak karena dia pasti pengen kita tetap lincah nerima feedback dadakan dari panitia inti.” - State sesudah pitch: Target mengakui isu sangat relevan (Setuju/Attention tercapai), namun berada dalam state hesitant/ragu terkait potensi penolakan struktural (dari Andi). - Adaptation (Balasan Mahasiswa): “Iya paham Kak. Gimana kalau kita ngga usulkan freeze 100%? Kita tawarkan ‘Design Freeze’ tapi kasih celah kuota revisi minor maksimal 10% pas mid-sprint. Jadi Andi tetap merasa kita lincah, tapi batasannya jelas buat tim dev. Biar aku yang susun draft aturannya buat kita pelajari bareng.” - Respons Lanjutan (Sarah): “Wah make sense itu. Coba kamu buatin draft kasarnya, besok malam kita call berdua buat matengin sebelum dibawa ke Andi.”\n\n4. Tindak lanjut: call Discord dengan Sarah - Persiapan: aku mengirim draf kasar aturan Design Freeze ke Sarah 2 jam sebelum call, supaya ia bisa membaca lebih dulu. - Call: keesokan malamnya, sekitar 30 menit lewat Discord. - Respons Sarah: sepakat dengan kerangka utamanya, tapi memberi catatan bahwa istilah “revisi minor maksimal 10%” masih terlalu abstrak dan rawan diperdebatkan saat eksekusi. - Adaptasi kedua (definisi operasional yang kami sepakati):\n\n\n\n\n\n\n\n\nJenis revisi\nDefinisi\nPerlakuan\n\n\n\n\nMinor\nPerubahan kosmetik (teks/copywriting, warna, ikon, jarak padding), estimasi di bawah 1 jam, tidak mengubah struktur komponen\nBoleh masuk di tengah sprint, maksimal 2 tiket per sprint\n\n\nMayor\nPerubahan alur halaman, layout besar, atau penambahan fitur/data baru yang menyentuh backend\nOtomatis masuk sprint berikutnya\n\n\n\n5. Framing untuk Andi dan hasilnya - Bersama Sarah, kami menyepakati framing yang sesuai dengan karakter Andi yang pro-fleksibilitas. Kami tidak menonjolkan kata “larangan revisi”, tapi menekankan bahwa aturan ini membuat tim tetap bisa menampung masukan mendadak dari panitia inti tanpa membuat jadwal rilis terus molor. - Keesokan harinya, draf final kami bawa ke Andi bersama Bima (UI/UX Lead). - Hasil: Andi setuju menerapkan kebijakan ini sebagai uji coba selama 2 sprint ke depan.",
     "crumbs": [
       "Beranda",
-      "Penilaian Target-Attention Challenge"
+      "Target-Attention Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-06.html#hasil-penilaian-assessor",
-    "href": "portfolio/week-06.html#hasil-penilaian-assessor",
-    "title": "Penilaian Target-Attention Challenge",
-    "section": "HASIL PENILAIAN ASSESSOR",
-    "text": "HASIL PENILAIAN ASSESSOR\n\nRingkasan keputusan\n\nMinggu dan tugas: Minggu 6 - Target–Attention Challenge\nStatus evidence: Lengkap\nKeputusan rekomendasi: Tercapai\nTotal dan tingkat: 15/20 - Kompeten\nRingkasan satu kalimat: Muhammad Aquilla Arizqy berhasil memetakan pain point target dengan akurat untuk meraih atensi, dan beradaptasi sangat baik saat target menunjukkan keraguan struktural.\n\n\n\nPemeriksaan evidence wajib\n\n\n\n\n\n\n\n\nEvidence wajib\nStatus (Ada/Parsial/Tidak ada/Tidak dapat diverifikasi)\nDasar pemeriksaan\n\n\n\n\nTarget map dan alasan memilih satu target.\nAda\nTerdapat peta 3 individu (Andi, Sarah, Bima) dengan analisis situasional yang mendasari pemilihan Sarah sebagai target.\n\n\nProblem/opportunity pitch serta evidence.\nAda\nTerdapat kutipan pitch via WA dengan menyebutkan bukti spesifik (Trello board dan delay 3 sprint terakhir).\n\n\nResponse, state sesudah pitch, dan adaptation.\nAda\nRespons Sarah tercatat, state dianalisis (setuju namun ragu), serta balasan adaptasi ditunjukkan secara konkret.\n\n\n\n\n\nSkor rubrik\n\n\n\n\n\n\n\n\n\nDimensi\nSkor (1-4/N/A)\nEvidence spesifik\nAlasan terhadap descriptor rubrik\n\n\n\n\nPerson & Character\n3\nPemetaan karakter Andi (pro-fleksibilitas) vs Sarah (struktur/kelelahan merombak kode) memicu pilihan target.\nKompeten: memetakan person, character, dan relationship dengan sangat jeli untuk menghindari resistensi pengambil keputusan utama.\n\n\nObjective & State\n3\n“Target… Setuju/Attention tercapai, namun berada dalam state hesitant/ragu.”\nKompeten: objective dari pitch jelas, dan current state Sarah sesudah dipitch diidentifikasi dengan akurat.\n\n\nRepertoire, Language & AI\n3\n“Gimana kalau kita usulin kebijakan ‘Design Freeze’… Jadi tim dev nggak perlu bongkar pasang kodingan.”\nKompeten: repertoire relevan, membingkai bahasa dengan keuntungan langsung untuk kesejahteraan kerja target.\n\n\nResponse & Adaptation\n3\nSarah ragu Andi akan menolak, diadaptasi dengan: “Gimana kalau kita ngga usulkan freeze 100%? … kasih celah kuota revisi minor maksimal 10%”.\nKompeten: menggunakan response target untuk beradaptasi dengan menurunkan risiko (merancang kompromi) yang bisa diterima oleh karakter penolak (Andi).\n\n\nAgreement, Action & Relationship\n3\nSarah: “Coba kamu buatin draft kasarnya, besok malam kita call berdua…”\nKompeten: agreement eksplisit (sepakat merevisi sistem) dan action spesifik (menulis draft dan telponan besok malam) terbentuk dengan hubungan yang kooperatif.\n\n\n\n\n\nKekuatan berbasis evidence\n\nPilihan rute influence tidak linear namun efektif. Alih-alih membidik bos besar (Andi) yang berisiko menolak, Anda memilih membentuk aliansi dengan Lead Programmer (Sarah) yang memiliki pain point sama (terlihat dari “alasan memilih target”).\nBukti pitch kuat dan relevan. Merujuk pada “3 sprint terakhir tiket dev selalu overdue” menggeser opini menjadi fakta operasional.\nAdaptasi yang menunjukkan negosiasi win-win. Saat target ragu bos akan menolak, usulan disesuaikan dengan memberikan “kuota revisi minor 10%”, yang langsung mengatasi keraguan target.\n\n\n\nSaran perbaikan\n\nPrioritas utama: Eksekusi kesepakatan tindak lanjut. Pada langkah berikutnya, buktikan bahwa action (pembuatan draft kasaran dan call besok malam dengan Sarah) benar-benar terjadi. Kumpulkan lampiran atau catatan diskusi saat draft tersebut dibahas. Indikator keberhasilan: draft final disetujui Sarah untuk diserahkan kepada Andi.\nSaran tambahan: Saat pitching ulang ke Andi nanti bersama Sarah, pastikan kalimat pembuka menonjolkan nilai “lincah dan fleksibel” terlebih dahulu agar relevan dengan character Andi.\n\n\n\nPertanyaan atau evidence yang masih dibutuhkan\n\nApakah draft kasar aturan Design Freeze tersebut berhasil Anda selesaikan sebelum jadwal call bersama Sarah?\nBagaimana bentuk konkret dari batasan “revisi minor maksimal 10%” agar tidak memicu kerancuan saat dieksekusi kelak?\n\n\n\nCatatan integritas assessment\nPenilaian dilakukan berdasarkan teks evidence yang diserahkan. Tidak terindikasi penggunaan AI yang berlebihan dalam interaksi pesan WA.\n```",
+    "objectID": "portfolio/week-06.html#analisis-komunikasi",
+    "href": "portfolio/week-06.html#analisis-komunikasi",
+    "title": "Target-Attention Challenge",
+    "section": "Analisis komunikasi",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPemilihan target\nSarah dipilih karena paling merasakan dampak (pain point) dan punya pengaruh teknis. Andi, sebagai pengambil keputusan, kemungkinan menolak kalau didatangi langsung. Bima mengikuti kemauan Andi.\n\n\nAttention pitch\nSingkat (satu pesan WA) dan ditopang bukti yang proporsional: board Trello dan tiket yang overdue di 3 sprint terakhir.\n\n\nBukti Attention\nSarah mengakui isunya relevan dengan kata-katanya sendiri (“Bener banget… jujur aku capek banget revisi code terus”), bukan cuma membaca pesan.\n\n\nState assessment\nSetelah pitch, Sarah setuju tapi ragu (takut ditolak Andi). Setelah call, keraguannya bergeser ke soal kejelasan definisi, tanda ia sudah masuk ke tahap memikirkan pelaksanaan.\n\n\nAdaptation\nDua kali beradaptasi mengikuti respons: (1) dari freeze 100% ke kuota revisi minor; (2) dari “10%” yang abstrak ke definisi operasional 2 tiket per sprint.\n\n\nHasil dan relationship\nSarah jadi rekan pengusul, Bima ikut dilibatkan, dan Andi menyetujui uji coba 2 sprint. Tidak ada pihak yang dilangkahi.",
     "crumbs": [
       "Beranda",
-      "Penilaian Target-Attention Challenge"
+      "Target-Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#penggunaan-ai",
+    "href": "portfolio/week-06.html#penggunaan-ai",
+    "title": "Target-Attention Challenge",
+    "section": "Penggunaan AI",
+    "text": "Penggunaan AI\nTidak menggunakan AI untuk pesan ke Sarah, draf aturan, maupun pertemuan dengan Andi. AI (Claude) dipakai kemudian untuk merapikan catatan aku ke dalam format portfolio ini. Kutipan dan urutan kejadian berasal dari catatan aku.",
+    "crumbs": [
+      "Beranda",
+      "Target-Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
+    "href": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
+    "title": "Target-Attention Challenge",
+    "section": "Feedback dan tindak lanjut",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Sarah menilai “10%” terlalu abstrak, dan masukan ini langsung mengubah draf. Andi menerima framing “tetap lincah tanpa jadwal molor”.\nBatas evidence: Hasil uji coba 2 sprint belum ada di halaman ini. Persetujuan Andi membuktikan Attention dan kesepakatan uji coba, belum membuktikan rilis jadi lebih tepat waktu.\nNext practice: Sejak draf pertama, menulis aturan dalam definisi yang bisa diukur (jumlah tiket, estimasi jam), bukan persentase abstrak.",
+    "crumbs": [
+      "Beranda",
+      "Target-Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#self-assessment",
+    "href": "portfolio/week-06.html#self-assessment",
+    "title": "Target-Attention Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nTiga orang dipetakan; pilihan target dan framing untuk Andi mengikuti karakter masing-masing.\n\n\nObjective & State\n4\nState Sarah dilacak dari ragu, ke detail pelaksanaan, sampai jadi rekan pengusul.\n\n\nRepertoire, Language & AI\n3\nPitch singkat dengan bukti Trello; definisi 10% di awal masih abstrak.\n\n\nResponse & Adaptation\n4\nDua adaptasi yang mengikuti respons Sarah.\n\n\nAgreement, Action & Relationship\n3\nUji coba 2 sprint disetujui; hasil uji coba belum tercatat.\n\n\n\nTotal: 18/20.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Target-Attention Challenge"
     ]
   },
   {
@@ -6708,7 +6763,7 @@
     "href": "portfolio/week-03.html",
     "title": "Relationship Conversation",
     "section": "",
-    "text": "CatatanIdentitas Mahasiswa\n\n\n\nNama: Muhammad Aquilla Arizqy\nFokus: Penerapan active listening, perumusan batasan (boundary), penyampaian permintaan (request), serta pemulihan hubungan (repair) dalam dinamika kerja sama rekan sebaya.",
+    "text": "CatatanIdentitas Mahasiswa\n\n\n\nNama: Muhammad Aquilla Arizqy\nFokus: Mendengarkan sahabat tanpa langsung memperbaiki (listening without fixing), validasi tanpa persetujuan otomatis, dan menanyakan kebutuhan sebelum menawarkan bantuan.",
     "crumbs": [
       "Beranda",
       "Relationship Conversation"
@@ -6719,29 +6774,29 @@
     "href": "portfolio/week-03.html#konteks-dan-relationship-state",
     "title": "Relationship Conversation",
     "section": "Konteks dan relationship state",
-    "text": "Konteks dan relationship state\nSelama dua minggu pengerjaan proyek, rekan satu tim saya, “B”, memiliki kebiasaan mengirim pesan koordinasi teknis mendesak dan panggilan suara via Discord setelah pukul 23.00. Saya merasa tertekan dan cemas setiap mendengar notifikasi ponsel menjelang tidur, lalu merespons secara pasif-agresif dengan hanya membalas singkat atau mendiamkan pesan hingga siang keesokan harinya.\nState sebelum percakapan: Hubungan pertemanan dan profesionalitas kerja mulai merenggang. Muncul keengganan untuk membuka kanal obrolan proyek, dengan tingkat ketegangan subjektif berada pada angka 7/10.\nObjective: Mengomunikasikan kebutuhan waktu istirahat secara asertif, menyepakati kanal komunikasi asinkron, dan menetapkan batas waktu interaksi langsung tanpa memutus ritme produktivitas B.",
+    "text": "Konteks dan relationship state\nPerson dan relationship: D (inisial), sahabat dekat saya sejak SMA. Hubungan kami dekat dan saling percaya, tetapi ada satu pola lama dari saya: setiap D bercerita, saya cenderung langsung memberi solusi, misalnya menyuruhnya membuat jadwal belajar.\nSetting: Percakapan suara malam hari, saat D menghubungi saya untuk bercerita. Tanggal pastinya tidak saya catat.\nSituasi D: D sedang sangat tertekan dan lelah secara mental karena nilai beberapa mata kuliahnya turun semester ini. Saat menelepon rumah, orang tuanya terus membandingkan pencapaiannya dengan kakaknya.\nState awal: Nada suara D rendah dan defensif. Dari pola sebelumnya, saya membaca bahwa saran yang datang terlalu cepat bisa terasa seperti tuntutan tambahan, sama seperti yang ia dapat dari rumah.\nObjective saya: Membuat D merasa didengar dan dipahami lebih dulu, bukan memperbaiki masalahnya malam itu. Saya juga ingin menahan kebiasaan saya langsung memberi solusi.",
     "crumbs": [
       "Beranda",
       "Relationship Conversation"
     ]
   },
   {
-    "objectID": "portfolio/week-03.html#potongan-transcript",
-    "href": "portfolio/week-03.html#potongan-transcript",
+    "objectID": "portfolio/week-03.html#potongan-percakapan",
+    "href": "portfolio/week-03.html#potongan-percakapan",
     "title": "Relationship Conversation",
-    "section": "Potongan transcript",
-    "text": "Potongan transcript\n\nAku: “B, ada waktu sepuluh menit sebelum kelas? Aku mau ngomong alur koordinasi tugas kita beberapa hari terakhir.”\nB: “Boleh, ada bagian tugas yang bermasalah?”\nAku: “Bukan soal kode atau fungsinya, melainkan jam komunikasinya. Tiga hari berturut-turut minggu ini kamu menghubungi dan mengajak sinkronisasi di atas jam 23.00. Kondisi itu membuatku sulit beristirahat karena merasa harus langsung merespons.”\nB: “Oh, maaf ya. Biasanya aku baru sempat fokus penuh malam hari setelah urusan lain beres, dan kalau ide tidak langsung kutulis atau dibahas, aku takut lupa paginya.”\nAku: “Jadi kamu aktif di jam malam karena itu waktu fokusmu, dan pesan-pesan itu tujuannya mencatat progres agar tidak terlewat, bukan menuntut balasan instan malam itu juga?”\nB: “Betul persis. Aku tidak maksa kamu bangun dan balas detik itu juga kok.”\nAku: “Baik, sekarang aku paham situasimu. Dari sisiku, aku membutuhkan batasan: ponselku masuk mode senyap mulai pukul 22.30. Kamu tetap boleh mengirim pembaruan atau catatan di repositori kapan pun kamu fokus, tetapi mari sepakati bahwa obrolan langsung dibatasi maksimal pukul 22.00, dan pesan malam hari baru akan kubalas mulai pukul 08.00 pagi. Bagaimana menurutmu?”\nB: “Sepakat. Nanti kalau ada catatan malam hari, aku taruh di issue board atau obrolan teks saja tanpa mention mendesak.”",
+    "section": "Potongan percakapan",
+    "text": "Potongan percakapan\nKutipan saya dan D di bawah ditulis dari ingatan segera setelah percakapan, bukan dari rekaman.\n\nD: (bercerita soal nilai yang turun dan dibanding-bandingkan dengan kakaknya saat menelepon rumah)\nAku: “Berat banget ya rasanya, D. Jadi selain capek karena nilai turun, kamu juga ngerasa usahamu selama ini kayak nggak dihargai pas dibanding-bandingin begitu? Wajar banget kamu ngerasa kehabisan tenaga.”\nD: (bercerita lebih lanjut)\nAku: “Makasih ya udah mau cerita sejujur ini. Malam ini kamu lagi pengen didengerin aja biar lega, atau butuh kita bareng-bareng mikirin langkah ke depannya?”\nD: (menghela napas panjang) “Jujur, malam ini aku cuma pengen didengerin aja. Makasih ya nggak langsung nyuruh aku bikin jadwal ini-itu kayak biasanya. Rasanya lebih lega sekarang.”\n\nSetelah itu D bercerita lebih lepas selama sekitar 25 menit. Saya lebih banyak mendengarkan dan memberi respons singkat.",
     "crumbs": [
       "Beranda",
       "Relationship Conversation"
     ]
   },
   {
-    "objectID": "portfolio/week-03.html#analisis-listening-boundary-dan-repair",
-    "href": "portfolio/week-03.html#analisis-listening-boundary-dan-repair",
+    "objectID": "portfolio/week-03.html#analisis-listening-validation-dan-kebutuhan",
+    "href": "portfolio/week-03.html#analisis-listening-validation-dan-kebutuhan",
     "title": "Relationship Conversation",
-    "section": "Analisis listening, boundary, dan repair",
-    "text": "Analisis listening, boundary, dan repair\n\nListening & Paraphrase: Saya mengawali dialog dengan observasi konkret tanpa tuduhan moral (“tiga hari berturut-turut di atas jam 23.00”, bukan “kamu egois”). Parafrasa saya mengklarifikasi bahwa B adalah seorang night owl yang berfokus mendokumentasikan ide, bukan berniat mengganggu waktu tidur rekan.\nBoundary & Request: Batasan (boundary) dinyatakan tegas: ponsel masuk mode senyap setelah pukul 22.30. Permintaan (request) dialihkan menjadi skema kerja asinkron yang adil B bebas bekerja di malam hari, namun respons interaktif baru diberikan pada pagi hari.\nRepair: Pada akhir sesi, saya melakukan repair atas sikap pasif-agresif sebelumnya:\n&gt; “Aku juga minta maaf karena dua hari lalu sempat membalas sangat singkat dan terkesan dingin di grup. Seharusnya aku menyampaikan kebutuhan istirahatku lebih awal secara langsung.”\nB menerima permintaan maaf tersebut dengan santai, mencairkan ketegangan yang sempat mengendap.",
+    "section": "Analisis listening, validation, dan kebutuhan",
+    "text": "Analisis listening, validation, dan kebutuhan\n\n\n\n\n\n\n\n\nLangkah\nYang saya lakukan\nKenapa\n\n\n\n\nMenahan dorongan memperbaiki\nTidak menyarankan jadwal belajar atau cara menjawab orang tua, padahal itu kebiasaan lama saya\nSolusi terlalu cepat bisa terdengar seperti “kamu kurang usaha”, pesan yang sama dengan perbandingan dari rumah\n\n\nParafrasa makna, bukan hanya fakta\n“selain capek karena nilai turun, kamu juga ngerasa usahamu… nggak dihargai”\nMenangkap dua lapis: kelelahan karena nilai, dan rasa tidak dihargai karena dibandingkan\n\n\nCek pemahaman dalam bentuk pertanyaan\nParafrasa saya akhiri dengan tanda tanya\nMemberi D ruang mengoreksi kalau tafsiran saya salah\n\n\nValidasi tanpa approval\n“Wajar banget kamu ngerasa kehabisan tenaga”\nSaya memvalidasi perasaannya, tanpa menilai orang tuanya salah atau menyetujui bahwa ia “gagal”. Saya tidak ikut menjelekkan keluarganya\n\n\nMenanyakan kebutuhan\n“pengen didengerin aja… atau butuh mikirin langkah ke depan?”\nD yang memilih jenis bantuan, bukan saya yang menentukan\n\n\n\nUnderstanding ≠ agreement: Saya memahami kenapa D merasa tidak dihargai, tetapi saya tidak menyimpulkan apa pun tentang niat orang tuanya. Fokus saya ada pada pengalaman D, bukan menghakimi pihak yang tidak ada di percakapan.\nKenapa tidak memakai boundary atau repair: Pada kasus ini tidak ada pelanggaran batas di antara kami. Yang dibutuhkan adalah mendengarkan, jadi saya tidak memaksakan teknik lain.",
     "crumbs": [
       "Beranda",
       "Relationship Conversation"
@@ -6752,7 +6807,18 @@
     "href": "portfolio/week-03.html#relationship-outcome-dan-evidence",
     "title": "Relationship Conversation",
     "section": "Relationship outcome dan evidence",
-    "text": "Relationship outcome dan evidence\n\nEvidence konkret: Ringkasan tertulis alur kerja yang disematkan (pinned message) pada grup koordinasi proyek mengenai aturan quiet hours (pukul 22.30–07.30).\nHasil evaluasi relasi: Ketegangan subjektif turun dari 7/10 menjadi 2/10. Tidak ada lagi rasa was-was saat membuka aplikasi pesan di malam hari.\nTindak lanjut 7 hari: B tetap membagikan pembaruan modul pada pukul 00.30 via teks, dan saya membalasnya secara runut pada pukul 08.15 pagi hari tanpa ada friksi atau perasaan bersalah.\nEtika dan privasi: Dialog di atas menyangkut ranah interpersonal. Seluruh ringkasan refleksi ditulis langsung secara mandiri tanpa memasukkan transkrip mentah atau identitas personal ke platform AI pihak ketiga.",
+    "text": "Relationship outcome dan evidence\n\n\n\n\n\n\n\n\nSinyal\nSebelum\nSesudah\n\n\n\n\nNada suara D\nRendah dan defensif\nMelunak; D menghela napas panjang\n\n\nUcapan D\nBercerita dengan tertahan\n“Rasanya lebih lega sekarang”\n\n\nKeterbukaan\nCerita sepotong-sepotong\nBercerita lebih lepas selama sekitar 25 menit\n\n\nFeedback tentang cara saya\n—\n“Makasih ya nggak langsung nyuruh aku bikin jadwal ini-itu kayak biasanya”\n\n\n\nTindak lanjut 3 hari: Setelah emosinya lebih tenang, D sendiri yang menghubungi saya lebih dulu untuk meminta pendapat soal pembagian waktu belajar. Saran yang dulu biasa saya paksakan di awal, sekarang justru diminta D sendiri saat ia siap.\nEtika dan privasi: Nama sahabat saya ditulis dengan inisial. Detail keluarganya hanya saya tulis seperlunya untuk konteks.",
+    "crumbs": [
+      "Beranda",
+      "Relationship Conversation"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-03.html#feedback-ai-dan-refleksi",
+    "href": "portfolio/week-03.html#feedback-ai-dan-refleksi",
+    "title": "Relationship Conversation",
+    "section": "Feedback, AI, dan refleksi",
+    "text": "Feedback, AI, dan refleksi\nFeedback: Feedback paling jelas datang dari D sendiri. Ia menyebut perbedaan cara saya dibanding biasanya (“nggak langsung nyuruh… kayak biasanya”).\nAI: Tidak menggunakan AI saat percakapan. AI (Claude) dipakai kemudian untuk merapikan catatan saya ke dalam tabel portfolio ini. Kutipan dan urutan kejadian berasal dari ingatan saya.\nRefleksi: Saya belajar bahwa niat membantu dengan solusi bisa terasa seperti tekanan tambahan bagi orang yang sedang lelah, apalagi kalau ia sedang dibandingkan oleh keluarganya. Pertanyaan “mau didengar atau mau dicarikan solusi?” membuat D tetap memegang kendali. Batasnya, ini satu percakapan dengan sahabat yang sudah percaya pada saya. Belum tentu cara yang sama langsung berhasil dengan orang yang hubungannya belum sedekat ini.\nNext practice: Saat seseorang bercerita, saya akan menunggu sampai setidaknya satu parafrasa saya dikonfirmasi sebelum menawarkan saran apa pun.",
     "crumbs": [
       "Beranda",
       "Relationship Conversation"
@@ -6763,7 +6829,7 @@
     "href": "portfolio/week-03.html#self-assessment",
     "title": "Relationship Conversation",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMengakui perbedaan ritme kerja pribadi lawan bicara tanpa stereotip negatif\n\n\nObjective & State\n3\nMengubah ketegangan (7/10) menjadi kejelasan batas kerja (2/10) secara terukur\n\n\nRepertoire, Language & AI\n3\nMenggunakan observation, paraphrasing, boundary statement, dan repair\n\n\nResponse & Adaptation\n3\nMengakomodasi kebutuhan dokumentasi malam Rendy lewat kesepakatan komunikasi asinkron\n\n\nAgreement, Action & Relationship\n4\nBatasan jam, kanal pencatatan alternatif, dan perbaikan sikap dinyatakan secara eksplisit\n\n\n\nTotal: 16/20 — Kompeten. (Belum mencapai skor sempurna 20 karena belum menganalisis skenario mitigasi darurat jika terdapat sistem down yang memang memerlukan penanganan mendesak di luar jam kerja normal).\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMembaca D sebagai sahabat yang lelah dan sedang dibandingkan, dan menyadari pola lama saya sendiri yang suka memberi solusi.\n\n\nObjective & State\n4\nObjective didengar dulu; state berubah dari defensif ke “lebih lega”, lalu D menghubungi duluan 3 hari kemudian.\n\n\nRepertoire, Language & AI\n4\nParafrasa dua lapis, validasi tanpa approval, dan pertanyaan kebutuhan. AI hanya untuk dokumentasi.\n\n\nResponse & Adaptation\n3\nMengikuti pilihan D untuk “didengerin aja”; detail respons saya selama 25 menit itu tidak tercatat.\n\n\nAgreement, Action & Relationship\n3\nRelasi menguat dan D meminta bantuan atas inisiatifnya sendiri; tidak ada kesepakatan tindakan eksplisit, karena memang bukan tujuan percakapan ini.\n\n\n\nTotal: 18/20.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Relationship Conversation"
