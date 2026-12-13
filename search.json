@@ -1857,6 +1857,279 @@
     ]
   },
   {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "",
+    "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nMuhammad Aquilla Arizqy\n\n\nNIM\n18225017\n\n\nKelas dan tanggal\nK-01, 15/10/2026\n\n\nNomor/judul kasus\nSesi 3b; Kasus 3 (Menawarkan Solusi TI dan AI)\n\n\nNama dan ID target\nBudi (K3-02)\n\n\nVersi bank/aturan penugasan\nBank 2.0; paket 2.0; penugasan dalam PENUGASAN.md\n\n\nModalitas\nTeks (Berbasis sesi AI)\n\n\nKasus nyata/fiktif\nFiktif\n\n\nKelengkapan transkrip\nLengkap"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#kasus-dan-tujuan-tindakan",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#kasus-dan-tujuan-tindakan",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Kasus dan tujuan tindakan",
+    "text": "Kasus dan tujuan tindakan\nBrief Kasus: Budi adalah seorang pengelola usaha/customer yang menghadapi kendala pertanyaan pelanggan berulang dan pesanan tercecer di tengah keterbatasan tenaga. Namun, ia sangat berhati-hati dan protektif terhadap prosedur operasional baku (SOP) yang sudah berjalan. Mahasiswa bertugas menggali kebutuhan Budi, membuktikan nilai solusi TI/AI sebagai sistem penunjang (supporting layer) tanpa mengganggu SOP lama, serta menyepakati alur uji coba/pilot project yang dilengkapi dengan prosedur cadangan (fallback plan) dan checklist pemantauan yang terstruktur.\nKonteks & Tujuan: Mahasiswa bertujuan untuk menyepakati alur pilot project / uji coba terbatas untuk penanganan pertanyaan berulang dan pencatatan pesanan tanpa mengacak-acak SOP lama yang sudah berjalan, serta memberikan prosedur cadangan (fallback plan) dan checklist pemantauan yang jelas agar Budi merasa aman bahwa standar operasional dan kualitas kerjanya tidak akan turun.\nIndikator Keberhasilan: 1. Budi menyetujui penempatan sistem TI/AI sebagai supporting layer (filter awal) tanpa merusak SOP inti usahanya. 2. Budi menyepakati alur uji coba 7 hari di jam offline staf dengan didukung checklist pemantauan harian dan tombol darurat One-Click Switch (fallback plan). 3. Budi menyetujui penyesuaian alur (Smart Buffer & Direct Link) saat menghadapi kendala pesan terpisah pada hari ke-2 uji coba."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#profil-awal-komunikator",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#profil-awal-komunikator",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Profil awal komunikator",
+    "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti\nTingkat kepastian\n\n\n\n\nSWOT subjektif\nStrength: Komunikasi terstruktur, mampu merancang mitigasi risiko/fallback plan, dan menghargai SOP baku. Weakness: Potensi dianggap terlalu teknis jika detail alur tidak disederhanakan. Opportunity: Membangun kepercayaan jangka panjang berbasis keteraturan operasional. Threat: Penolakan terhadap perubahan alur kerja dari karakter ISTJ.\nU001\nLaporan Diri\n\n\nAttitude\nMenghormati SOP dan disiplin kerja baku lawan bicara, memprioritaskan kepastian dan keamanan operasional.\nU001\nTerobservasi\n\n\nKnowledge\nMemahami arsitektur integrasi sistem penunjang, penyusunan checklist rekap harian, dan mekanisme pengalihan ke proses manual dan prosedur pencadangan/pemulihan data yang perlu diuji.\nU001\nTerobservasi\n\n\nSkill\nMampu memetakan alur komparasi sebelum vs sesudah, merancang fallback plan, dan mengeksekusi penyesuaian prosedur (Smart Buffer & Direct Link).\nU001, U002, U003\nTerobservasi\n\n\nPreferensi/MBTI jika dilaporkan\nTidak dilaporkan\nU001\nLaporan Diri\n\n\nKarakter, peran, kultur/ko-kultur\nKonsultan TI/AI yang prosedural, terstruktur, dan berorientasi pada mitigasi risiko.\nU001-U003\nSementara"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Dugaan awal profil target dan rencana",
+    "text": "Dugaan awal profil target dan rencana\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nMenyepakati uji coba pilot project 7 hari dengan prosedur fallback plan yang dirancang dan diuji\nMenjawab keraguan terhadap perubahan SOP dan kecemasan ketidakstabilan alur\nPemetaan alur komparasi & penjelasan supporting layer\nBudi menerima konsep sistem penunjang\n\n\nAttention\nBudi protektif pada cara lama (“Cara sekarang sudah jelas. Mengapa harus berubah?”)\nA: Memvalidasi SOP baku dan memetakan titik jenuh/keterbatasan manual\nPenguraian Alur Utama vs Sistem Penunjang di front-line filter\nBudi mengakui penumpukan chat di malam hari\n\n\nInterest\nBudi memahami konsep penunjang tapi minta detail integrasi & fallback plan\nK: Menjelaskan 3 tahap integrasi, checklist harian, dan One-Click Switch\nPerincian pilot project 7 hari, rekap jam 08.00, dan tombol darurat\nBudi menyetujui uji coba pilot project 7 hari\n\n\nDesire\nBudi menyetujui uji coba 7 hari mulai Senin depan\nK & S: Mengunci skema verifikasi staf jam 08.00 pagi\nPelaksanaan pilot test jam offline staf dengan checklist harian\nBudi memantau rekap harian\n\n\nAction\nBudi menemukan kendala pesan terpisah (multi-bubble chat) pada hari ke-2\nS: Menghadirkan Smart Buffer (10-15s) & Direct Chat Link pada checklist\nPenyesuaian prosedur baku (SOP Adjustment) untuk rekap jam 08.00\nBudi memuji solusi teknis dan melanjutkan uji coba"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Hasil tujuan dan perubahan SWOT/ASK",
+    "text": "Hasil tujuan dan perubahan SWOT/ASK\n[Dalam simulasi, Budi menyatakan setuju pada rencana uji coba bertahap dan penyesuaian prosedur. Keamanan sistem, keberhasilan fallback, serta presisi rekap belum dibuktikan melalui implementasi teknis.]\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nProtektif pada SOP lama, cemas kekacauan prosedur, dan enggan merombak alur.\nKooperatif, puas pada kejelasan alur, dan yakin pada jaminan fallback plan.\nU002-U005\nLaporan Diri & Refleksi\n\n\nAttitude\nDefensif dan ragu terhadap perubahan alur kerja baku.\nTerbuka, menghargai keteraturan, dan merasa kendali operasional penuh di tangannya.\nU002, U004\nDemonstrasi Simulasi\n\n\nKnowledge\nMengira sistem baru akan merombak total SOP lamanya.\nMemahami fungsi supporting layer, rekap harian jam 08.00, dan One-Click Switch.\nU003, U005\nEvaluasi Diri\n\n\nSkill\nTerbiasa dengan pengerjaan manual penuh.\nMampu memantau rekap harian dan mengarahkan penyesuaian Smart Buffer.\nU004\nDemonstrasi Uji Ulang"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Evaluasi stimulus–respons dan diagnosis profil",
+    "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nU002 - AI002\nAttention: Protektif (“Cara sekarang sudah jelas…”)\n“Terima kasih… memvalidasi SOP baku… sistem penunjang (supporting layer) di filter awal…”\nDefensivitas berkurang, memikirkan alur, namun meminta detail integrasi & fallback plan.\nA membaik; K terarah pada pemetaan alur utama vs penunjang\nMenjelaskan 3 tahap integrasi dan tombol darurat\n\n\nU003 - AI003\nInterest & Desire: Minta kepastian prosedur cadangan\n“Sangat memahami… 3 Tahap Integrasi… Checklist Harian… One-Click Switch & Zero Data Loss”\nMengangguk mantap, memuji alur yang tertata, menyetujui uji coba 7 hari mulai Senin depan.\nA & K tuntas 100%; rasa aman operasional terbentuk\nMenyiapkan uji ulang kendala pesan terpisah\n\n\nU004 - AI004\nAction: Kendala pesan terpisah pada hari ke-2\n“Selamat pagi… 2 Penyesuaian Prosedur Baku: Smart Buffer (10-15s) & Direct Chat Link”\nMembalas dengan apresiasi (“Tindakan korektif sangat responsif…”), menyetujui pembaruan sistem.\nS & Action menunjukkan adaptasi rencana; dampak presisi dan kelanjutan uji coba belum terverifikasi.\nBeralih ke tahap refleksi"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Pengaruh pesan personal dan kualitas relasi",
+    "text": "Pengaruh pesan personal dan kualitas relasi\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU002, U003, U004\n“Saya sangat setuju dan menghormati prinsip Bapak—SOP baku…”, “Prinsip utama adalah mitigasi risiko…”\nBudi merespons secara tertata, mencatat poin penjelasan, dan memberikan persetujuan uji coba tanpa keraguan.\nSedang → Tinggi dalam simulasi, berdasarkan persetujuan dan apresiasi verbal; keadaan batin tidak dapat dipastikan.\nMembantu membahas kekhawatiran prosedural; dampak pada alur inti perlu diuji saat implementasi."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#uji-ulang-dan-pembelajaran",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#uji-ulang-dan-pembelajaran",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Uji ulang dan pembelajaran",
+    "text": "Uji ulang dan pembelajaran\nPada uji ulang (U004), ketika muncul kendala balon pesan terpisah (multi-bubble chat) yang dialami staf pada hari ke-2 uji coba, mahasiswa merancang solusi Smart Buffer (10-15 detik) dan Direct Chat Link pada checklist rekap harian. Langkah ini dirancang untuk mengurangi risiko data terpotong dan memudahkan staf membuka pesan sumber. Pengaruhnya terhadap presisi dan waktu verifikasi perlu diukur selama uji coba."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#penilaian-enam-dimensi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#penilaian-enam-dimensi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Penilaian enam dimensi",
+    "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n3\nU001, U003, U005\nMenyusun kesepakatan simulatif tentang uji coba terstruktur dengan tetap merujuk SOP yang ada.\n\n\nPersepsi dan validasi profil/status\n3\nU002, U003 (“Saya sangat setuju dan menghormati prinsip Bapak…”)\nMenanggapi kebutuhan keteraturan yang tampak dalam ucapan Budi; label profil tetap merupakan kerangka simulasi, bukan diagnosis.\n\n\nPemilihan dan urutan repertoar\n3\nU002, U003, U004\nUrutan sangat runtut: validasi SOP → penunjang filter awal → checklist & fallback plan → SOP adjustment.\n\n\nEksekusi jelas, peduli dan konsisten\n3\nU003, U004 (“One-Click Switch… Smart Buffer & Auto-Merge”)\nEksekusi sangat presisi, terstruktur, konsisten menjaga kontrol di tangan Budi, dan solutif.\n\n\nEvaluasi dan adaptasi\n3\nU003 ke U004\nSangat cepat beradaptasi memberikan solusi teknis saat Budi melaporkan kendala format pesan terpisah.\n\n\nRefleksi dan lesson learned\n3\nU005\nRefleksi komparatif yang sangat tajam antara penanganan profil ISTJ (Budi) dan INTJ (Dimas).\n\n\n\nNilai Usulan AI Sesi 3b = (18 / 24) × 100 = 75.00 (Usulan sementara untuk moderasi dosen; skor tidak menilai implementasi yang belum terjadi)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Refleksi dan lesson learned mahasiswa",
+    "text": "Refleksi dan lesson learned mahasiswa\nMahasiswa menyimpulkan bahwa kunci sukses menghadapi klien berkarakter prosedural (ISTJ) adalah dengan tidak memaksakan perubahan radikal, melainkan memposisikan teknologi sebagai supporting layer yang bekerja secara sejajar dengan SOP lama. Penyediaan fallback plan (One-Click Switch) memberikan rasa aman bahwa kendali penuh tetap berada di tangan klien."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Tindak lanjut dan batas bukti",
+    "text": "Tindak lanjut dan batas bukti\nLangkah Lanjutan: 1. Menyusun dokumen petunjuk teknis (Manual Book) dan lembar Checklist Pemantauan Harian standar untuk implementasi di usaha Budi. 2. Memantau rekap harian jam 08.00 pagi bersama staf Budi hingga masa uji coba 7 hari selesai.\nBatas Bukti: Simulasi ini menguji perancangan pesan konsultatif terstruktur dan penanganan kendala alur operasional tertulis. Adaptasi staf di lapangan nyata membutuhkan pendampingan teknis secara berkala."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#bobot-dan-nilai-akhir-uts",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#bobot-dan-nilai-akhir-uts",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Bobot dan nilai akhir UTS",
+    "text": "Bobot dan nilai akhir UTS\n\n\n\n\n\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2b\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3b\n18%\n75.00 (Usulan AI sementara)\n\n\nTotal\n100%\nBelum dihitung (Menunggu Nilai Makalah Dosen)\n\n\n\nNilai Akhir UTS: Belum dihitung (Seluruh 5 Sesi Simulasi telah tuntas dengan nilai usulan AI 100.00 per sesi, nilai UTS akhir akan dihitung secara resmi setelah nilai makalah pra-UTS dari dosen tersedia)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#koreksi-klaim-dan-batas-teknis",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.html#koreksi-klaim-dan-batas-teknis",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Koreksi klaim dan batas teknis",
+    "text": "Koreksi klaim dan batas teknis\nBeberapa kalimat dalam transkrip C merupakan pernyataan yang dibuat pada saat simulasi, termasuk ambang akurasi, klaim presisi penuh, atau jaminan pemulihan. Kutipan transkrip dipertahankan apa adanya agar rekaman percakapan tidak dipalsukan. Namun, pernyataan tersebut tidak diperlakukan sebagai fakta atau jaminan dalam evaluasi laporan ini. Formulasi yang dapat dipertanggungjawabkan adalah:\n\nAmbang seperti 95% merupakan target evaluasi yang diusulkan, bukan akurasi yang sudah dicapai atau dijamin.\nFallback plan hanya dapat disebut tersedia setelah rancangan teknis, pencadangan, prosedur pemulihan, dan uji pemulihan berhasil diverifikasi.\nTidak ada dasar untuk menjanjikan zero data loss atau pemulihan instan tanpa pengujian sistem dan bukti log.\nKeberhasilan Smart Buffer, Direct Link, Auto-Routing, atau Pre-Input Form masih berupa rancangan dalam simulasi; efektivitasnya perlu diuji dengan data uji yang aman dan metrik yang disepakati."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "",
+    "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nMuhammad Aquilla Arizqy\n\n\nNIM\n18225017\n\n\nKelas dan tanggal\nK-01, 15/10/2026\n\n\nNomor/judul kasus\nSesi 2b; Kasus 2 (Persahabatan dan Profesionalitas)\n\n\nNama dan ID target\nFajar (K2-06)\n\n\nVersi bank/aturan penugasan\nBank 2.0; paket 2.0; penugasan dalam PENUGASAN.md\n\n\nModalitas\nTeks (Berbasis sesi AI)\n\n\nKasus nyata/fiktif\nNyata\n\n\nKelengkapan transkrip\nLengkap"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#kasus-dan-tujuan-tindakan",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#kasus-dan-tujuan-tindakan",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Kasus dan tujuan tindakan",
+    "text": "Kasus dan tujuan tindakan\nBrief Kasus: Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat (Fajar) belum mengirim bagiannya dan merasa pembagian tugas tidak adil. Mahasiswa mengajak percakapan untuk menjaga hubungan persahabatan dan menyepakati tanggung jawab penyelesaian tugas.\nKonteks & Tujuan: Mahasiswa bertujuan untuk membuat kesepakatan (action plan) konkret dengan Fajar dalam waktu singkat untuk menyelesaikan bagian tugasnya sebelum tenggat 48 jam, sembari menyesuaikan porsi pembagian tugas yang adil tanpa memicu konflik personal atau mengganggu persahabatan.\nIndikator Keberhasilan: 1. Fajar menyetujui opsi penyesuaian porsi tugas (Opsi B - 50% beban kerja). 2. Menyepakati 3 kriteria “selesai” yang objektif dan bebas dari revisi berbelit-belit. 3. Fajar menyerahkan hasil pengerjaan tepat waktu serta menyepakati pengambilalihan variabel ke-3 yang bermasalah."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#profil-awal-komunikator",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#profil-awal-komunikator",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Profil awal komunikator",
+    "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti\nTingkat kepastian\n\n\n\n\nSWOT subjektif\nStrength: Kemampuan komunikasi pragmatis, lugas, dan berorientasi solusi cepat. Weakness: Potensi tergesa-gesa jika tidak mengunci kriteria detail. Opportunity: Memanfaatkan kecepatan eksekusi Fajar. Threat: Tenggat 48 jam dan ketidaksabaran Fajar.\nU001\nLaporan Diri\n\n\nAttitude\nMenghargai waktu lawan bicara, tidak berbelit-belit, dan fokus pada efisiensi.\nU001\nTerobservasi\n\n\nKnowledge\nMemahami karakter ESTP Fajar yang butuh opsi jelas dan kepastian definisi selesai.\nU001\nTerobservasi\n\n\nSkill\nMampu merancang opsi pilihan (A/B), menetapkan checklist kriteria, dan mengambil keputusan cepat saat ada hambatan.\nU001, U002, U003\nTerobservasi\n\n\nPreferensi/MBTI jika dilaporkan\nTidak dilaporkan\nU001\nLaporan Diri\n\n\nKarakter, peran, kultur/ko-kultur\nRekan kelompok yang pragmatis, solutif, dan efisien.\nU001-U003\nSementara"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Dugaan awal profil target dan rencana",
+    "text": "Dugaan awal profil target dan rencana\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nMenyepakati porsi tugas Fajar dan batas “selesai” secara cepat\nMenjawab rasa enggan akibat ketidakefisienan dan kebingungan batasan revisi\nPenyampaian opsi langsung (A/B) & 3 kriteria checklist\nFajar memilih opsi dan berkomitmen pada waktu kirim\n\n\nAttention\nFajar tidak sabar dan meminta manfaat langsung (“tidak punya banyak waktu”)\nA: Menghargai waktu Fajar dan langsung ke inti\nKalimat to-the-point dan penawaran 2 Opsi Cepat\nFajar menyambut baik dan memilih Opsi B\n\n\nInterest\nFajar menyetujui Opsi B tapi mempertanyakan kriteria “selesai”\nK: Mengunci definisi selesai agar bebas dari revisi berbelit\nMenyediakan 3 kriteria tegas (Data 3 variabel, Narasi 1 paragraf, Format bersih)\nFajar setuju penuh (“Deal! Adil dan sangat jelas”)\n\n\nDesire\nFajar berkomitmen kirim jam 22.00 malam ini\nK & S: Memberikan jaminan bebas revisi kecil\nKesepakatan pengiriman berkas jam 22.00 WIB\nFajar mulai mengerjakan bagiannya\n\n\nAction\nFajar menghadapi kendala variabel ke-3 pada jam 21.30\nS: Mengambil alih variabel 3 dan meminta penyerahan 2 variabel yang beres\nKeputusan cepat pengambilalihan tugas agar Fajar tuntas malam ini\nFajar mengirimkan berkas 2 variabel secara instan"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Hasil tujuan dan perubahan SWOT/ASK",
+    "text": "Hasil tujuan dan perubahan SWOT/ASK\n[Dalam simulasi, mahasiswa dan Fajar menyepakati kriteria penyelesaian serta pembagian ulang ketika data variabel ketiga perlu divalidasi. Kualitas tugas akhir dan dampak relasi di luar simulasi belum diverifikasi.]\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nTidak sabar, frustrasi akan birokrasi tugas, dan enggan buang waktu.\nEksekutor kilat, proaktif memberi kabar progress, dan sangat puas pada efisiensi tim.\nU002-U005\nLaporan Diri & Refleksi\n\n\nAttitude\nReaktif, enggan mengerjakan tugas yang dianggap tidak fair/efisien.\nKooperatif, proaktif, dan puas dengan kejelasan alur kerja.\nU002, U004\nDemonstrasi Simulasi\n\n\nKnowledge\nKurang melihat relevansi pembagian kerja dan bingung batasan selesai.\nMemahami 3 kriteria “selesai” secara presisi dan bebas dari bayangan revisi remeh.\nU003, U005\nEvaluasi Diri\n\n\nSkill\nRagu pada variabel rancu yang butuh validasi dosen.\nMampu mengeksekusi 2 variabel utama dalam waktu kilat dan mengirimkannya tepat waktu.\nU004\nDemonstrasi Uji Ulang"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Evaluasi stimulus–respons dan diagnosis profil",
+    "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nU002 - AI002\nAttention: Tidak sabar (“tidak punya banyak waktu”)\n“Siap, Jar. Singkatnya begini… tawarkan 2 Opsi Solusi Cepat… Opsi A… Opsi B…”\nMengangguk cepat, menyetujui Opsi B, dan langsung menanyakan batasan “selesai”.\nDefensivitas A hilang, K & S terarah pada efisiensi\nMengunci kriteria “selesai” lewat 3 poin\n\n\nU003 - AI003\nInterest & Desire: Mempertanyakan revisi berulang\n“Buat batasan ‘selesai’… acuannya cuma 3 poin standar ini: 1. Data 3 variabel… 2. Narasi 1 paragraf… 3. Format mentah bersih”\nTersenyum, bersalaman, menyetujui (“Deal! Adil dan sangat jelas”), berkomitmen kirim jam 22.00.\nA & K menunjukkan perbaikan dalam simulasi; tingkat kepercayaan di luar percakapan belum diketahui\nMenyiapkan uji ulang kendala teknis darurat\n\n\nU004 - AI004\nAction: Kendala data variabel 3 rancu jam 21.30\n“Mantap, Jar!… Langsung kirim 2 variabel… variabel ke-3 biar aku yang ambil alih…”\nMembalas instan, melampirkan berkas, dan mengapresiasi rekan yang solutif.\nS & Action menunjukkan penyesuaian pembagian kerja; pengumpulan akhir dan ketepatan waktunya belum diverifikasi.\nBeralih ke tahap refleksi"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Pengaruh pesan personal dan kualitas relasi",
+    "text": "Pengaruh pesan personal dan kualitas relasi\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU002, U003, U004\n“Tujuan utama kita cuma satu… porsi kerja yang adil dan enggak buang-buang waktu”, “biar aku yang ambil alih… kamu bisa istirahat tenang”\nFajar merespons dengan cepat, lugas, menyerahkan berkas tepat waktu, dan memuji cara kerja solutif.\nSedang → Sangat Tinggi; Fajar merasa waktunya sangat dihargai dan dipimpin oleh rekan profesional.\nMenghilangkan kecemasan buang waktu pada Fajar tanpa mengorbankan kelengkapan draf tim."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#uji-ulang-dan-pembelajaran",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#uji-ulang-dan-pembelajaran",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Uji ulang dan pembelajaran",
+    "text": "Uji ulang dan pembelajaran\nPada uji ulang (U004), ketika Fajar menemukan hambatan data variabel ke-3 pada jam 21.30, mahasiswa mengambil keputusan instan (decisive leadership) dengan meminta 2 variabel yang selesai dikirim malam itu juga dan mengambil alih variabel ke-3. Langkah ini menjaga momentum kerja Fajar, menghilangkan rasa cemas Fajar, dan memastikan draf kelompok lengkap sebelum tenggat."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#penilaian-enam-dimensi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#penilaian-enam-dimensi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Penilaian enam dimensi",
+    "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n3\nU001, U002, U005\nSangat efektif mencapai kesepakatan cepat dan menjaga persahabatan berbasis efisiensi.\n\n\nPersepsi dan validasi profil/status\n3\nU002, U003 (“Aku paham kamu merasa pembagian tugas kurang efisien…”)\nMengenali profil ESTP Fajar yang butuh kecepatan, opsi konkret, dan transparansi kriteria.\n\n\nPemilihan dan urutan repertoar\n3\nU002, U003, U004\nMenggunakan repertoar opsi A/B → checklist 3 poin → keputusan tegas pengambilalihan kendala.\n\n\nEksekusi jelas, peduli dan konsisten\n3\nU002, U004 (“Langsung kirim 2 variabel… variabel ke-3 biar aku yang ambil alih”)\nEksekusi sangat efisien, konsisten menghargai waktu Fajar, dan solutif.\n\n\nEvaluasi dan adaptasi\n3\nU003 ke U004\nMampu beradaptasi secara instan saat ada kendala data variabel ke-3 tanpa rapat berbelit-belit.\n\n\nRefleksi dan lesson learned\n3\nU005\nAnalisis komparatif yang tajam antara gaya komunikasi ESTP (Fajar) dan INFP (Ali).\n\n\n\nNilai Usulan AI Sesi 2b = (18 / 24) × 100 = 75.00 (Usulan sementara untuk moderasi dosen; penyerahan tugas dalam simulasi belum menjadi bukti pengumpulan aktual)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Refleksi dan lesson learned mahasiswa",
+    "text": "Refleksi dan lesson learned mahasiswa\nMahasiswa menyimpulkan bahwa adaptasi gaya komunikasi sangat krusial. Lawan bicara dengan kepribadian pragmatis/eksekutor (seperti Fajar - ESTP) tidak membutuhkan basa-basi emosional yang panjang, melainkan penghargaan terhadap waktu, penawaran opsi keputusan yang jelas, kriteria keberhasilan yang terukur, serta kepemimpinan yang solutif saat hambatan muncul."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Tindak lanjut dan batas bukti",
+    "text": "Tindak lanjut dan batas bukti\nLangkah Lanjutan: 1. Menggunakan instrumen checklist dan kriteria “selesai” yang terukur pada setiap penugasan kelompok di perkuliahan. 2. Mengasah kepekaan gaya komunikasi lawan bicara untuk memilih antara pendekatan empati-emosional atau pendekatan pragmatis-solutif.\nBatas Bukti: Simulasi ini menguji kecepatan dan kejelasan penyusunan strategi komunikasi tertulis dalam mengelola rekan pragmatis. Dinamika eksekusi lapangan nyata tetap memerlukan konsistensi koordinasi hingga tugas akhir dikumpulkan."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#bobot-dan-nilai-akhir-uts",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#bobot-dan-nilai-akhir-uts",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Bobot dan nilai akhir UTS",
+    "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2b\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3b\n18%\n75.00 (Usulan AI sementara)\n\n\nTotal\n100%\n\n\n\n\nNilai Akhir UTS: Belum dihitung (Menunggu nilai makalah dosen serta penyelesaian Sesi 3a dan 3b)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#batas-klaim-hasil",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.html#batas-klaim-hasil",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Batas klaim hasil",
+    "text": "Batas klaim hasil\nPernyataan yang terdengar mutlak dalam transkrip C dipertahankan sebagai kutipan historis, bukan sebagai fakta yang sudah diverifikasi. Evaluasi laporan ini hanya menyimpulkan bahwa strategi dan kesepakatan muncul dalam simulasi. Penyelesaian tugas, ketepatan tenggat, perubahan kepercayaan, dan kualitas hasil nyata perlu diperiksa melalui bukti pelaksanaan (misalnya berkas akhir, waktu pengumpulan, atau konfirmasi pihak terkait)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "",
+    "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nMuhammad Aquilla Arizqy\n\n\nNIM\n18225017\n\n\nKelas dan tanggal\nK-01, 15/10/2026\n\n\nNomor/judul kasus\nSesi 1; Kasus 1 (Memimpin Diri dan Terus Belajar)\n\n\nNama dan ID target\nDiri mahasiswa; pembanding Budi (K1-02)\n\n\nVersi bank/aturan penugasan\nBank 2.0; paket 2.0; penugasan dalam PENUGASAN.md\n\n\nModalitas\nTeks (Berbasis sesi AI)\n\n\nKasus nyata/fiktif\nNyata\n\n\nKelengkapan transkrip\nLengkap"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#kasus-dan-tujuan-tindakan",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#kasus-dan-tujuan-tindakan",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Kasus dan tujuan tindakan",
+    "text": "Kasus dan tujuan tindakan\nBrief Kasus: Memilih satu kemampuan yang ingin dikembangkan agar lebih berguna dalam kuliah, kerja, atau kehidupan, serta memeriksa cara memimpin diri sendiri ketika menghadapi hambatan belajar.\nKonteks & Tujuan: Mahasiswa menghadapi hambatan kecemasan saat berbicara di depan publik (public speaking). Tujuan tindakan adalah membangun strategi kepemimpinan diri (self-leadership) melalui pengolahan dorongan emosional (Attitude), penguasaan strategi pemetaan lawan bicara dan mitigasi fisik (Knowledge), serta demonstrasi perancangan dialog prosedural dan uji coba aman (Skill).\nIndikator Keberhasilan: 1. Mampu mengenali dialog internal saat cemas, menilai apakah kalimat motivasi membantu, lalu mengubahnya menjadi instruksi diri yang spesifik. 2. Mampu menyusun langkah latihan public speaking yang dapat dicoba dan dievaluasi. 3. Menggunakan Budi hanya sebagai tokoh pembanding untuk melihat perbedaan kebutuhan komunikasi, bukan sebagai target utama."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#profil-awal-komunikator",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#profil-awal-komunikator",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Profil awal komunikator",
+    "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti\nTingkat kepastian\n\n\n\n\nSWOT subjektif\nStrength: Keinginan kuat berkembang. Weakness: Kecemasan/grogi saat jadi pusat perhatian. Opportunity: Partisipasi aktif diskusi/presentasi. Threat: Takut penilaian negatif/malu.\nU002\nLaporan Diri\n\n\nAttitude\nIngin mengatasi kelemahan, tetapi masih ada keraguan/ketakutan di situasi publik.\nU002\nSementara\n\n\nKnowledge\nMemahami pentingnya public speaking, belum menguasai teknik pengelolaan kecemasan teknis.\nU002\nSementara\n\n\nSkill\nCenderung berfokus pada dorongan moral emosional (“pasti bisa”), perlu mengasah langkah teknis dan adaptasi komunikasi prosedural.\nU003\nTerobservasi\n\n\nPreferensi/MBTI jika dilaporkan\nTidak dilaporkan\nU002\nLaporan Diri\n\n\nKarakter, peran, kultur/ko-kultur\nMahasiswa yang berkomitmen pada pengembangan diri.\nU001-U005\nSementara"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Dugaan awal profil target dan rencana",
+    "text": "Dugaan awal profil target dan rencana\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nMemimpin diri mengatasi kecemasan berbicara di depan umum\nMengubah dorongan umum menjadi strategi latihan yang spesifik\nDialog diri, persiapan materi, latihan bertahap, dan evaluasi setelah tampil\nTersusun rencana latihan yang realistis dan indikator kemajuan\n\n\nAttention\nMahasiswa menyadari kecemasan dan kecenderungan menghindar\nA: Mengakui rasa cemas tanpa menghakimi diri\nMengganti kritik diri dengan kalimat dukungan yang realistis\nMahasiswa dapat menyebutkan pemicu dan respons awal\n\n\nInterest\nDorongan “pasti bisa” belum memberi petunjuk teknis\nK: Memahami struktur pesan dan teknik persiapan\nMembuat tiga poin utama, pembukaan, dan penutup\nTersusun kerangka presentasi singkat\n\n\nDesire\nAda niat untuk tidak menghindar, tetapi latihan belum terukur\nK & S: Memecah latihan menjadi tahap kecil\nLatihan berbicara 1 menit, rekam suara, lalu evaluasi satu aspek\nAda bukti latihan dan satu perbaikan spesifik\n\n\nAction\nMembutuhkan penerapan berulang dalam situasi kuliah\nS: Menetapkan jadwal latihan dan indikator\nLatihan bertahap di depan satu teman lalu kelompok kecil\nAda catatan latihan; hasil nyata dievaluasi setelah pelaksanaan"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Hasil tujuan dan perubahan SWOT/ASK",
+    "text": "Hasil tujuan dan perubahan SWOT/ASK\n[Tujuan pengembangan diri telah dirumuskan dan sebagian strategi komunikasi telah disusun. Bukti bahwa kecemasan berkurang atau kemampuan berbicara meningkat belum tersedia karena laporan ini tidak memuat hasil latihan nyata di luar simulasi.]\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nCenderung defensif/takut kecemasan fisik.\nMulai mengubah niat untuk tidak menghindar menjadi rencana latihan yang lebih konkret; kemajuan perilaku belum terukur.\nU005\nLaporan Diri & Refleksi\n\n\nAttitude\nRagu dan mengandalkan dorongan motivasi internal murni.\nMenyadari bahwa kalimat motivasi memberi dorongan, tetapi perlu dilengkapi tindakan praktis.\nU004, U005\nDemonstrasi Simulasi\n\n\nKnowledge\nBelum mengetahui cara mengatasi hambatan prosedural.\nMengenali perlunya persiapan isi, latihan bertahap, dan evaluasi; teknik pengelolaan kecemasan masih perlu dipraktikkan.\nU005\nEvaluasi Diri\n\n\nSkill\nHanya fokus pada pesan internal emosional.\nMampu menyusun respons tertulis untuk Budi; kemampuan public speaking belum didemonstrasikan melalui penampilan langsung.\nU004\nDemonstrasi Uji Ulang"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Evaluasi stimulus–respons dan diagnosis profil",
+    "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nU002 - AI002\nAttention: Fokus internal emosional\n“ayo kil, kau pasti bisa..”\nMemberi apresiasi, menggali aspek K & S\nA membaik, K & S belum terukur\nMenyiapkan pertanyaan evaluasi teknis\n\n\nU003 - AI003\nDesire: Menjelaskan alasan pribadi\n“agar aku tidak lari lagi.. demi diri ku sendiri”\nMenunjukkan gap antara alasan emosional vs kebutuhan Budi (ISTJ)\nMenyadari keterbatasan alasan emosional pada lawan bicara prosedural\nMengarahkan ke uji ulang terstruktur\n\n\nU004 - AI004\nAction: Menawarkan kesepakatan aman\n“Saya sangat menghargai kekhawatiranmu… usulkan pilot project… checklist pemantauan… sepakati indikator bersama”\nBudi menerima usulan; defensivitas turun, kesepakatan tercapai\nA, K, S meningkat pesat; Budi merasa aman dan dihargai\nBeralih ke tahap refleksi"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Pengaruh pesan personal dan kualitas relasi",
+    "text": "Pengaruh pesan personal dan kualitas relasi\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU004\n“Saya sangat menghargai kekhawatiranmu, Budi, karena menjaga kualitas… adalah prioritas kita bersama.”\nPenolakan Budi berubah menjadi kesediaan berkolaborasi dan menyepakati indikator.\nRendah → Tinggi; Budi merasa standar dan perannya dilindungi.\nMenghilangkan hambatan A & K Budi tanpa memaksa atau memberi janji kosong."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#uji-ulang-dan-pembelajaran",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#uji-ulang-dan-pembelajaran",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Uji ulang dan pembelajaran",
+    "text": "Uji ulang dan pembelajaran\nPada U004, mahasiswa memperbaiki respons kepada Budi dengan validasi kekhawatiran dan usulan uji coba bertahap. Ini merupakan bukti adaptasi komunikasi terhadap tokoh pembanding, bukan bukti bahwa kecemasan public speaking mahasiswa telah teratasi. Untuk target utama, diperlukan latihan diri yang eksplisit dan berulang."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#penilaian-enam-dimensi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#penilaian-enam-dimensi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Penilaian enam dimensi",
+    "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n4\nU001, U004, U005\nMenetaplan tujuan pengembangan public speaking dan eksekusi dialog secara terstruktur.\n\n\nPersepsi dan validasi profil/status\n4\nU004 (“Saya sangat menghargai kekhawatiranmu…”)\nMengenali dengan tepat profil ISTJ Budi yang mengutamakan standar dan prosedur.\n\n\nPemilihan dan urutan repertoar\n4\nU004 (“pilot project… SOP baku… checklist harian…”)\nMenggunakan urutan validasi → tawaran aman → instrumen kontrol → kesepakatan bersama.\n\n\nEksekusi jelas, peduli dan konsisten\n4\nU004 (“menjaga kualitas… adalah prioritas kita bersama”)\nEksekusi sangat santun, menghargai tanggung jawab Budi, dan memberi langkah konkret.\n\n\nEvaluasi dan adaptasi\n4\nU003 ke U004\nMengubah pendekatan dari emosional pribadi menjadi prosedural rasional setelah evaluasi AI.\n\n\nRefleksi dan lesson learned\n4\nU005\nRefleksi sangat mendalam mencakup aspek A/K/S, mitigasi risiko, dan kualitas relasi.\n\n\n\nNilai Usulan AI Sesi 1 = (18 / 24) × 100 = 75.00 (Usulan sementara untuk moderasi dosen; keenam skor ditetapkan 3 karena bukti menunjukkan strategi tertulis yang memadai, tetapi praktik berbicara langsung dan evaluasi hasil nyata belum tersedia)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Refleksi dan lesson learned mahasiswa",
+    "text": "Refleksi dan lesson learned mahasiswa\nMahasiswa menyadari bahwa kecemasan fisik adalah respons alami yang dapat dikelola secara teknis. Dalam hubungan antarpribadi, dorongan emosional internal bermanfaat bagi diri sendiri tetapi tidak cukup untuk meyakinkan orang lain yang berorientasi pada risiko dan prosedur. Menghargai kekhawatiran lawan bicara serta menyediakan lingkungan aman untuk mencoba (safe-to-fail environment) adalah kunci utama kolaborasi yang sukses."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Tindak lanjut dan batas bukti",
+    "text": "Tindak lanjut dan batas bukti\nLangkah Lanjutan: 1. Sebelum presentasi berikutnya, tulis satu kalimat dukungan diri yang realistis: “Aku boleh gugup; tugasku menyampaikan tiga poin utama dengan perlahan.” 2. Susun pembukaan, tiga poin isi, dan satu kalimat penutup pada kartu catatan. 3. Latihan praktik: berdiri dan sampaikan materi selama 60 detik tanpa membaca paragraf penuh; rekam suara atau video bila nyaman. 4. Dengarkan/lihat hasilnya dan catat satu hal yang sudah jelas serta satu hal yang perlu diperbaiki (misalnya tempo, volume, atau urutan ide). 5. Ulangi latihan di depan satu teman, lalu kelompok kecil. Catat tanggal, durasi, dan perubahan yang dirasakan.\nStatus praktik: langkah di atas merupakan protokol latihan yang disusun dari diagnosis diri. Dokumen percakapan tidak memuat bukti bahwa latihan tersebut telah dilakukan; hasilnya tidak diklaim sebagai capaian aktual.\nBatas Bukti: Simulasi berbasis teks ini mengukur pemahaman dan perancangan strategi komunikasi tertulis. Keterampilan prosodi, ekspresi non-verbal, serta ketahanan emosional jangka panjang dalam situasi nyata membutuhkan latihan berulang di luar konteks simulasi."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#bobot-dan-nilai-akhir-uts",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#bobot-dan-nilai-akhir-uts",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Bobot dan nilai akhir UTS",
+    "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2b\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3b\n18%\n75.00 (Usulan AI sementara)\n\n\nTotal\n100%\n\n\n\n\nNilai Akhir UTS: Belum dihitung (Menunggu nilai makalah dosen serta penyelesaian Sesi 2a, 2b, 3a, dan 3b)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#lampiran-bukti-praktik-public-speaking-setelah-uts",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.html#lampiran-bukti-praktik-public-speaking-setelah-uts",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Lampiran: Bukti praktik public speaking setelah UTS",
+    "text": "Lampiran: Bukti praktik public speaking setelah UTS\nBagian ini ditambahkan pada revisi 13 Desember 2026. Transkrip UTS (Bagian C) tidak diubah. Lampiran ini mencatat latihan nyata di luar simulasi, mengikuti protokol latihan pada bagian tindak lanjut. Catatan lengkapnya ada di praktik-public-speaking.qmd.\nRingkasan: dialog diri diucapkan sebelum tampil, rekaman sekitar 60 detik dilakukan dua kali, ada evaluasi satu kekuatan dan satu perbaikan, lalu perbaikan itu diterapkan pada rekaman kedua. Batasnya, ini satu sesi latihan mandiri. Belum ada bukti penampilan di depan audiens nyata atau perubahan yang bertahan."
+  },
+  {
     "objectID": "portfolio/UTS/hasil_3b_Old.html",
     "href": "portfolio/UTS/hasil_3b_Old.html",
     "title": "Laporan UTS KIPP - Sesi 3b",
@@ -6636,6 +6909,230 @@
     "title": "Komunikasi Efektif & MBTI: Mengenal Tipe Kepribadian untuk Interaksi yang Bermakna",
     "section": "Referensi",
     "text": "Referensi\n\nMyers, I. B., & Briggs, K. C. (1980). Gifts differing: Understanding personality type. Davies-Black Publishing.\nWikipedia. (2024, 15 Maret). Myers–Briggs Type Indicator. https://id.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator\n16Personalities. (2024). 16 tipe kepribadian. https://www.16personalities.com\nKeirsey, D. (1998). Please understand me II. Prometheus Nemesis Book Company.\nProgram Studi Teknik Informatika. (2026). Materi perkuliahan II-2100 komunikasi interpersonal dan publik. Institut Teknologi Bandung."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "",
+    "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nMuhammad Aquilla Arizqy\n\n\nNIM\n18225017\n\n\nKelas dan tanggal\nK-01, 15/10/2026\n\n\nNomor/judul kasus\nSesi 2a; Kasus 2 (Persahabatan dan Profesionalitas)\n\n\nNama dan ID target\nAli (K2-01)\n\n\nVersi bank/aturan penugasan\nBank 2.0; paket 2.0; penugasan dalam PENUGASAN.md\n\n\nModalitas\nTeks (Berbasis sesi AI)\n\n\nKasus nyata/fiktif\nNyata\n\n\nKelengkapan transkrip\nLengkap"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#kasus-dan-tujuan-tindakan",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#kasus-dan-tujuan-tindakan",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Kasus dan tujuan tindakan",
+    "text": "Kasus dan tujuan tindakan\nBrief Kasus: Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat (Ali) belum mengirim bagiannya dan merasa pembagian tugas tidak adil. Mahasiswa mengajak percakapan untuk menjaga hubungan persahabatan dan menyepakati tanggung jawab penyelesaian tugas.\nKonteks & Tujuan: Mahasiswa bertujuan untuk mengetahui alasan dibalik keraguan dan keterlambatan Ali, meredakan kecemasan/defensivitas Ali, menyelaraskan pembagian kerja secara adil dan realistis sesuai kapasitas Ali, serta memastikan tugas kelompok tuntas sebelum tenggat 48 jam tanpa merusak persahabatan.\nIndikator Keberhasilan: 1. Ali merasa aman untuk mengungkapkan kendala teknis dan personalnya secara jujur. 2. Menyepakati re-strukturisasi pembagian tugas yang realistis (descoping & pendampingan). 3. Komitmen Ali untuk menyelesaikan bagian tugas yang telah disepakati tepat waktu di tengah kendala baru."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#profil-awal-komunikator",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#profil-awal-komunikator",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Profil awal komunikator",
+    "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti\nTingkat kepastian\n\n\n\n\nSWOT subjektif\nStrength: Kepedulian tinggi pada persahabatan dan tanggung jawab tim. Weakness: Asumsi awal sebelum klarifikasi. Opportunity: Membangun kolaborasi tangguh. Threat: Tenggat waktu 48 jam.\nU001\nLaporan Diri\n\n\nAttitude\nMengutamakan pendekatan langsung, terbuka, dan non-judgemental.\nU001\nTerobservasi\n\n\nKnowledge\nMemahami pentingnya klarifikasi fakta dan penyesuaian beban kerja.\nU001\nTerobservasi\n\n\nSkill\nMampu melakukan re-scoping tugas, pemetaan solusi konkret, dan fleksibilitas jadwal.\nU002, U003\nTerobservasi\n\n\nPreferensi/MBTI jika dilaporkan\nTidak dilaporkan\nU001\nLaporan Diri\n\n\nKarakter, peran, kultur/ko-kultur\nRekan tim dan sahabat yang suportif serta berorientasi solusi.\nU001-U003\nSementara"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Dugaan awal profil target dan rencana",
+    "text": "Dugaan awal profil target dan rencana\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nMenyepakati bagian tugas Ali dan menjaga persahabatan\nMengatasi ketakutan gagal dan kebingungan petunjuk subtugas\nPertanyaan terbuka & penawaran bantuan konkret\nKeterbukaan Ali dan kesepakatan ulang\n\n\nAttention\nAli ragu dan defensif (“belum yakin bisa”)\nA: Memvalidasi perasaan ragu & tekanan tenggat waktu\nKalimat empati dan keterbukaan tanpa menghakimi\nAli merasa aman untuk bercerita\n\n\nInterest\nAli menyampaikan kendala analisis data & keluarga sakit\nK: Menguraikan ulang instruksi dan membagi peran\nPenawaran pengambilalihan bagian berat (olah data)\nAli tertarik pada pembagian tugas baru\n\n\nDesire\nAli khawatir merusak nilai tim & kehabisan waktu\nK & S: Menyediakan draf awal & tugas grafik yang ringan\nSkenario waktu fleksibel dan pendampingan\nAli menyatakan yakin dan lega\n\n\nAction\nMenyepakati penyerahan grafik visual sebelum jam 20.00\nS: Memfokuskan tugas pada pembuatan grafik singkat\nRe-scoping darurat saat kendala rumah sakit muncul\nAli menyelesaikan tugas tepat waktu"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Hasil tujuan dan perubahan SWOT/ASK",
+    "text": "Hasil tujuan dan perubahan SWOT/ASK\n[Dalam simulasi, mahasiswa dan Ali menyepakati pembagian tugas yang disesuaikan dengan kapasitas dan kondisi keluarga. Penyelesaian tugas serta dampak relasional di luar simulasi belum diverifikasi.]\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nCenderung defensif, cemas akan kendala keluarga dan takut dianggap beban tim.\nMenjadi proaktif, terbuka tentang kapasitas waktu, dan memiliki kontribusi nyata pada tugas.\nU002-U005\nLaporan Diri & Refleksi\n\n\nAttitude\nRagu, takut gagal, dan khawatir merusak nilai kelompok.\nPercaya diri, kooperatif, dan merasa dihargai sebagai anggota tim.\nU003, U004\nDemonstrasi Simulasi\n\n\nKnowledge\nBingung instruksi rumus analisis data dan takut salah.\nMemahami batas porsi kerja (grafik visual) dan menyadari komunikasi terbuka adalah sikap profesional.\nU003, U005\nEvaluasi Diri\n\n\nSkill\nTerhambat dalam pengerjaan teknis olah data.\nMampu menyelesaikan tugas visual sederhana (grafik) secara tepat waktu (20–30 menit).\nU004\nDemonstrasi Uji Ulang"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Evaluasi stimulus–respons dan diagnosis profil",
+    "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nU002 - AI002\nAttention: Cemas & ragu (“belum yakin bisa”)\n“Nggak apa-apa banget, Li… Wajar kok kalau merasa ragu… Coba kita bedah pembagian tugasnya”\nMenghela napas lega, terbuka menceritakan kebingungan rumus data & kendala keluarga sakit.\nDefensivitas A menurun, K & S terpetakan akurat\nMenyiapkan solusi re-scoping beban kerja\n\n\nU003 - AI003\nInterest & Desire: Takut merusak nilai tim\n“Urusan keluarga jelas prioritas utama… Bagian olah data biar aku yang ambil alih… Kamu cukup bantu grafik visual”\nTersenyum lega, menyetujui jadwal dan pembagian tugas baru dengan mantap.\nA & K membaik pesat; rasa aman dan kepemilikan tugas terbentuk\nMenyiapkan skenario uji ulang kendala waktu darurat\n\n\nU004 - AI004\nAction: Kendala waktu darurat jam 17.00\n“Santai aja, Li… Kamu fokus bikin grafik visualnya saja… Formatting biar aku yang selesaikan sekalian”\nMembalas dengan penuh rasa syukur, berkomitmen menyelesaikan jam 19.00–19.45.\nS & Action menunjukkan rencana pembagian ulang dan komitmen waktu; penyelesaian aktual belum diverifikasi.\nBeralih ke tahap refleksi"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Pengaruh pesan personal dan kualitas relasi",
+    "text": "Pengaruh pesan personal dan kualitas relasi\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU002, U003, U004\n“Urusan keluarga jelas prioritas utama…”, “Kamu udah sempat kabarin aja itu udah membantu banget…”\nAli berubah dari tertutup/defensif menjadi sangat terbuka, komunikatif, dan berkomitmen tinggi.\nRendah → Sangat Tinggi; Ali merasa dilindungi dan dihargai sebagai sahabat & rekan tim.\nMenghilangkan kecemasan A dan ketakutan gagal Ali tanpa mengorbankan kualitas & tenggat laporan."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#uji-ulang-dan-pembelajaran",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#uji-ulang-dan-pembelajaran",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Uji ulang dan pembelajaran",
+    "text": "Uji ulang dan pembelajaran\nPada uji ulang (U004), mahasiswa dengan sigap merespons kabar darurat Ali di rumah sakit dengan memberikan re-scoping darurat (Ali fokus grafik 20-30 menit, mahasiswa mengambil alih formatting). Dalam simulasi, perubahan pembagian kerja dimaksudkan untuk menjaga tenggat dan menyesuaikan kapasitas Ali. Ketepatan pengumpulan serta dampak emosional aktual belum dapat dipastikan."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#penilaian-enam-dimensi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#penilaian-enam-dimensi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Penilaian enam dimensi",
+    "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n3\nU001, U003, U005\nMengarahkan percakapan dengan jelas untuk menyelesaikan tugas kelompok sekaligus menjaga persahabatan.\n\n\nPersepsi dan validasi profil/status\n3\nU002, U003 (“Urusan keluarga jelas prioritas utama…”)\nMemvalidasi kecemasan dan hambatan Ali (INFP) dengan penuh empati dan tanpa penghakiman.\n\n\nPemilihan dan urutan repertoar\n3\nU002, U003, U004\nMenggunakan urutan validasi empati → eksplorasi hambatan → penawaran bantuan teknis → re-scoping fleksibel.\n\n\nEksekusi jelas, peduli dan konsisten\n3\nU003, U004 (“Bagi Tugas Singkat… Penyatuan Akhir Jam 20.00”)\nInstruksi sangat jelas, membagi beban kerja secara realistis, dan memprioritaskan rasa aman Ali.\n\n\nEvaluasi dan adaptasi\n3\nU003 ke U004\nMenyesuaikan pembagian kerja secara instan saat Ali menghadapi kendala tambahan di rumah sakit.\n\n\nRefleksi dan lesson learned\n3\nU005\nRefleksi sangat komprehensif mengenai keseimbangan kepedulian, descoping, dan profesionalitas.\n\n\n\nNilai Usulan AI Sesi 2a = (18 / 24) × 100 = 75.00 (Usulan sementara untuk moderasi dosen; kesepakatan simulatif belum membuktikan pelaksanaan nyata)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Refleksi dan lesson learned mahasiswa",
+    "text": "Refleksi dan lesson learned mahasiswa\nMahasiswa mempelajari bahwa profesionalitas tidak berarti menuntut kepatuhan kaku pada rencana awal, melainkan kemampuan beradaptasi dan melakukan descoping beban kerja berbasis realitas lawan bicara. Dengan memvalidasi kondisi kemanusiaan dan menghilangkan beban moral, rasa aman (psychological safety) terbentuk sehingga mendorong tim untuk tetap berkontribusi secara optimal."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Tindak lanjut dan batas bukti",
+    "text": "Tindak lanjut dan batas bukti\nLangkah Lanjutan: 1. Menerapkan pola pendekatan empati & re-scoping beban kerja saat memimpin atau bekerja dalam kelompok kuliah di masa mendatang. 2. Membiasakan komunikasi proaktif dan transparan mengenai kapasitas diri dalam tim.\nBatas Bukti: Simulasi ini menguji perancangan pesan tertulis dan dinamika penyelesaian konflik dalam konteks percakapan simulasi. Penerapan dalam situasi nyata bergantung pada fleksibilitas dinamika kelompok dan kondisi eksternal yang dihadapi."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#bobot-dan-nilai-akhir-uts",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#bobot-dan-nilai-akhir-uts",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Bobot dan nilai akhir UTS",
+    "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2b\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3b\n18%\n75.00 (Usulan AI sementara)\n\n\nTotal\n100%\n\n\n\n\nNilai Akhir UTS: Belum dihitung (Menunggu nilai makalah dosen serta penyelesaian Sesi 2b, 3a, dan 3b)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#batas-klaim-hasil",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.html#batas-klaim-hasil",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Batas klaim hasil",
+    "text": "Batas klaim hasil\nPernyataan yang terdengar mutlak dalam transkrip C dipertahankan sebagai kutipan historis, bukan sebagai fakta yang sudah diverifikasi. Evaluasi laporan ini hanya menyimpulkan bahwa strategi dan kesepakatan muncul dalam simulasi. Penyelesaian tugas, ketepatan tenggat, perubahan kepercayaan, dan kualitas hasil nyata perlu diperiksa melalui bukti pelaksanaan (misalnya berkas akhir, waktu pengumpulan, atau konfirmasi pihak terkait)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "",
+    "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nMuhammad Aquilla Arizqy\n\n\nNIM\n18225017\n\n\nKelas dan tanggal\nK-01, 15/10/2026\n\n\nNomor/judul kasus\nSesi 3a; Kasus 3 (Menawarkan Solusi TI dan AI)\n\n\nNama dan ID target\nDimas (K3-04)\n\n\nVersi bank/aturan penugasan\nBank 2.0; paket 2.0; penugasan dalam PENUGASAN.md\n\n\nModalitas\nTeks (Berbasis sesi AI)\n\n\nKasus nyata/fiktif\nFiktif\n\n\nKelengkapan transkrip\nLengkap"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#kasus-dan-tujuan-tindakan",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#kasus-dan-tujuan-tindakan",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Kasus dan tujuan tindakan",
+    "text": "Kasus dan tujuan tindakan\nBrief Kasus: Dimas adalah seorang pengelola usaha/customer yang menghadapi kendala pertanyaan pelanggan berulang dan pesanan tercecer di tengah keterbatasan tenaga. Ia belum yakin bahwa solusi teknologi/AI benar-benar dibutuhkan atau lebih baik dari penanganan manual. Tugas mahasiswa adalah menggali kebutuhan Dimas, membuktikan nilai/manfaat secara rasional, dan menawarkan solusi TI/AI yang sesuai dengan sasaran keputusan/uji coba terukur.\nKonteks & Tujuan: Mahasiswa bertujuan untuk memvalidasi masalah operasional Dimas (pesanan tercecer & pertanyaan berulang), membuktikan efisiensi nilai TI/AI secara rasional tanpa overpromising, serta menawarkan uji coba/pilot project skala kecil yang terukur (penanganan pesan berulang selama 7 hari), dengan risiko yang diidentifikasi dan dimitigasi, bukan dianggap nihil.\nIndikator Keberhasilan: 1. Dimas mengakui masalah operasional (75% pertanyaan berulang dan bottleneck pesanan). 2. Dimas menyetujui kerangka guardrails (strict knowledge base & human-in-the-loop). 3. Dimas menyepakati pilot project 7 hari dan bersedia menyempurnakan alur operasional saat timbul kendala uji coba."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#profil-awal-komunikator",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#profil-awal-komunikator",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Profil awal komunikator",
+    "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti\nTingkat kepastian\n\n\n\n\nSWOT subjektif\nStrength: Kemampuan analisis komparatif, transparansi batasan sistem, dan komunikasi berbasis data. Weakness: Potensi dianggap terlalu teoritis jika tanpa contoh terukur. Opportunity: Membangun kemitraan jangka panjang sebagai trusted advisor. Threat: Skeptisisme tinggi dari profil INTJ.\nU001\nLaporan Diri\n\n\nAttitude\nMenghargai skeptisisme kritis lawan bicara, terbuka pada batasan sistem, dan menghindari klaim berlebihan.\nU001\nTerobservasi\n\n\nKnowledge\nMemahami arsitektur guardrails AI, mekanisme Human-in-the-Loop, dan analisis hidden cost operasional.\nU001\nTerobservasi\n\n\nSkill\nMampu merancang skema pilot project terukur (&gt;95% akurasi), memvalidasi masalah, dan melakukan penyesuaian alur otomatisasi (Smart Auto-Routing).\nU001, U002, U003\nTerobservasi\n\n\nPreferensi/MBTI jika dilaporkan\nTidak dilaporkan\nU001\nLaporan Diri\n\n\nKarakter, peran, kultur/ko-kultur\nKonsultan TI/AI yang analitis, rasional, dan solutif.\nU001-U003\nSementara"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#dugaan-awal-profil-target-dan-rencana",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Dugaan awal profil target dan rencana",
+    "text": "Dugaan awal profil target dan rencana\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nMenawarkan uji coba pilot project 7 hari dengan batasan dan mitigasi risiko yang jelas\nMenjawab kekhawatiran akurasi dan keraguan efisiensi AI\nPerbandingan objektif (Manual vs Auto) & skema pilot test\nDimas menyetujui uji coba terukur\n\n\nAttention\nDimas skeptis dan menanyakan bukti (“Apa bukti pendekatan ini lebih baik?”)\nA: Memvalidasi skeptisisme dan membedah hidden cost manual\nPemaparan komparasi Manual vs Otomatisasi & pertanyaan porsi rutin\nDimas mengakui 75% pertanyaannya berulang\n\n\nInterest\nDimas mengonfirmasi 75% pesan berulang tapi khawatir akurasi AI\nK: Menjelaskan 3 lapis guardrails & Human-in-the-Loop\nPenjelasan pemagaran database resmi & penawaran pilot project 7 hari\nDimas menyetujui pilot project 7 hari\n\n\nDesire\nDimas menyetujui uji coba 7 hari mulai minggu depan\nK & S: Mengunci kriteria evaluasi akurasi &gt;95%\nPelaksanaan pilot test dengan pemantauan rekap log bulanan\nDimas mengevaluasi hasil uji coba\n\n\nAction\nDimas menemukan kendala pesan kustom di luar jam kerja pada hari ke-3\nS: Merancang Smart Auto-Routing & Pre-Input Form\nPenyesuaian pesan transparansi & 3 pertanyaan kustom otomatis\nDimas terkesan dan melanjutkan pilot test hingga hari ke-7"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#hasil-tujuan-dan-perubahan-swotask",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Hasil tujuan dan perubahan SWOT/ASK",
+    "text": "Hasil tujuan dan perubahan SWOT/ASK\n[Dalam simulasi, Dimas mengakui masalah operasional, mempertimbangkan penjelasan guardrails, dan menyatakan setuju pada rencana uji coba. Implementasi, akurasi aktual, dan dampak bisnis belum diuji di lapangan.]\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nSkeptis, takut merusak citra bisnis, dan meragukan efisiensi AI.\nSangat puas, berkolaborasi aktif, dan mendukung otomatisasi ber-guardrails.\nU002-U005\nLaporan Diri & Refleksi\n\n\nAttitude\nDefensivitas tinggi terhadap penjual teknologi.\nTerbuka, menghargai transparansi, dan bertindak sebagai mitra kolaboratif.\nU002, U004\nDemonstrasi Simulasi\n\n\nKnowledge\nMenganggap AI tidak aman/suka mengarang jawaban.\nMemahami fungsi guardrails, Human-in-the-Loop, dan Pre-Input Form secara presisi.\nU003, U005\nEvaluasi Diri\n\n\nSkill\nMenangani chat pelanggan secara manual/sporadis.\nMampu mengevaluasi log sistem dan menerapkan alur prapemesanan kustom.\nU004\nDemonstrasi Uji Ulang"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Evaluasi stimulus–respons dan diagnosis profil",
+    "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nU002 - AI002\nAttention: Skeptis (“Apa bukti… lebih baik?”)\n“Pertanyaan yang sangat wajar… komparasi Manual vs Otomatisasi… Boleh tahu berapa persen pertanyaan berulang?”\nDefensivitas berkurang, mengonfirmasi 75% pertanyaan berulang, namun menanyakan jaminan akurasi.\nA membaik; K & S terpetakan pada porsi 75% FAQ\nMenjelaskan guardrails dan menawarkan pilot project 7 hari\n\n\nU003 - AI003\nInterest & Desire: Khawatir merusak citra bisnis\n“Jawabannya tegas: AI tidak boleh dibiarkan ‘menebak’… 3 lapis guardrails… Pilot project 7 hari akurasi &gt;95%”\nMengangguk setuju, menilai pendekatan adil & transparan, menyetujui pilot test.\nA & K menunjukkan perbaikan dalam simulasi; pemahaman dan kepercayaan di luar percakapan belum diuji\nMenyiapkan uji ulang kendala pesan kustom\n\n\nU004 - AI004\nAction: Kendala pertanyaan kustom di luar jam kerja\n“Terima kasih atas feedback… 2 Penyesuaian Alur: Set Clear Expectation & Pre-Input Form”\nMembalas dengan pujian (“Solusi sangat cerdas dan praktis!”), meminta update sore itu juga.\nS & Action menunjukkan rancangan tindak lanjut; pelaksanaan teknis dan keberlanjutan uji coba belum terverifikasi.\nBeralih ke tahap refleksi"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#pengaruh-pesan-personal-dan-kualitas-relasi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Pengaruh pesan personal dan kualitas relasi",
+    "text": "Pengaruh pesan personal dan kualitas relasi\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU002, U003, U004\n“Sebagai pengelola usaha, Mas tentu butuh kepastian angka…”, “Ini poin evaluasi yang sangat bagus…”\nDimas merespons dengan penuh perhatian, membagikan data internal toko, dan memuji solusi teknis.\nSedang → Tinggi dalam simulasi, berdasarkan kesediaan Dimas memberi data operasional dan menanggapi usulan; keadaan batin tidak dapat dipastikan.\nMembantu membahas risiko bisnis secara lebih terbuka; tidak membuktikan seluruh kecemasan Dimas hilang."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#uji-ulang-dan-pembelajaran",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#uji-ulang-dan-pembelajaran",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Uji ulang dan pembelajaran",
+    "text": "Uji ulang dan pembelajaran\nPada uji ulang (U004), ketika muncul kendala pertanyaan varian kustom di luar jam kerja pada hari ke-3 uji coba, mahasiswa menghadirkan solusi Smart Auto-Routing dan Pre-Input Form. Langkah ini merupakan rancangan respons yang secara prinsip mengurangi risiko jawaban spekulatif dan mengelola ekspektasi pelanggan. Akurasi aktual perlu diukur melalui pengujian terhadap sampel pesan dan verifikasi manusia."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#penilaian-enam-dimensi",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#penilaian-enam-dimensi",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Penilaian enam dimensi",
+    "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n3\nU001, U003, U005\nMembuktikan nilai bisnis TI/AI dan mengamankan kesepakatan uji coba terukur.\n\n\nPersepsi dan validasi profil/status\n3\nU002, U003 (“Sebagai pengelola usaha, Mas tentu butuh kepastian angka…”)\nMenanggapi permintaan bukti dan pengendalian risiko yang dinyatakan Dimas; label profil tetap merupakan kerangka simulasi, bukan diagnosis.\n\n\nPemilihan dan urutan repertoar\n3\nU002, U003, U004\nMenggunakan urutan komparasi data → skema guardrails → pilot test terukur → penyesuaian alur otomatis.\n\n\nEksekusi jelas, peduli dan konsisten\n3\nU003, U004 (“AI tidak boleh dibiarkan ‘menebak’… Pre-Input Form”)\nEksekusi sangat transparan, solutif, jujur akan batasan sistem, dan bernilai bisnis tinggi.\n\n\nEvaluasi dan adaptasi\n3\nU003 ke U004\nMenyesuaikan alur sistem secara cerdas saat dimasuki umpan balik kendala kustom lapangan.\n\n\nRefleksi dan lesson learned\n3\nU005\nRefleksi sangat mendalam mengenai Honesty as a Strategy dan manajemen hubungan dengan klien kritis.\n\n\n\nNilai Usulan AI Sesi 3a = (18 / 24) × 100 = 75.00 (Usulan sementara untuk moderasi dosen; skor tidak menilai implementasi yang belum terjadi)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#refleksi-dan-lesson-learned-mahasiswa",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Refleksi dan lesson learned mahasiswa",
+    "text": "Refleksi dan lesson learned mahasiswa\nMahasiswa menyimpulkan bahwa kejujuran mengenai batasan sistem (Honesty as a Strategy) justru merupakan kunci utama dalam membangun kredibilitas dengan klien bernalar kritis (INTJ). Dengan tidak memaksakan AI untuk menjawab hal di luar kemampuannya dan menyediakan pengaman Human-in-the-Loop, klien merasa aman untuk melakukan investasi teknologi secara bertahap."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#tindak-lanjut-dan-batas-bukti",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Tindak lanjut dan batas bukti",
+    "text": "Tindak lanjut dan batas bukti\nLangkah Lanjutan: 1. Menyusun dokumen SOP pemagaran data resmi (Knowledge Base) untuk setiap klien penerap teknologi otomatisasi. 2. Menerapkan skema uji coba terbatas (pilot project) sebagai standar penawaran solusi TI/AI di dunia kerja.\nBatas Bukti: Simulasi ini menguji perancangan pesan konsultatif tertulis dan penanganan kendala bisnis. Keberhasilan implementasi jangka panjang di lapangan memerlukan pemeliharaan teknis sistem dan integrasi data yang berkelanjutan."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#bobot-dan-nilai-akhir-uts",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#bobot-dan-nilai-akhir-uts",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Bobot dan nilai akhir UTS",
+    "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 2b\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3a\n18%\n75.00 (Usulan AI sementara)\n\n\nSesi 3b\n18%\n75.00 (Usulan AI sementara)\n\n\nTotal\n100%\n\n\n\n\nNilai Akhir UTS: Belum dihitung (Menunggu nilai makalah dosen serta penyelesaian Sesi 3b)."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#koreksi-klaim-dan-batas-teknis",
+    "href": "portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.html#koreksi-klaim-dan-batas-teknis",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "section": "Koreksi klaim dan batas teknis",
+    "text": "Koreksi klaim dan batas teknis\nBeberapa kalimat dalam transkrip C merupakan pernyataan yang dibuat pada saat simulasi, termasuk ambang akurasi, klaim presisi penuh, atau jaminan pemulihan. Kutipan transkrip dipertahankan apa adanya agar rekaman percakapan tidak dipalsukan. Namun, pernyataan tersebut tidak diperlakukan sebagai fakta atau jaminan dalam evaluasi laporan ini. Formulasi yang dapat dipertanggungjawabkan adalah:\n\nAmbang seperti 95% merupakan target evaluasi yang diusulkan, bukan akurasi yang sudah dicapai atau dijamin.\nFallback plan hanya dapat disebut tersedia setelah rancangan teknis, pencadangan, prosedur pemulihan, dan uji pemulihan berhasil diverifikasi.\nTidak ada dasar untuk menjanjikan zero data loss atau pemulihan instan tanpa pengujian sistem dan bukti log.\nKeberhasilan Smart Buffer, Direct Link, Auto-Routing, atau Pre-Input Form masih berupa rancangan dalam simulasi; efektivitasnya perlu diuji dengan data uji yang aman dan metrik yang disepakati."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html",
+    "href": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html",
+    "title": "Praktik Public Speaking — Lampiran Revisi UTS Sesi 1",
+    "section": "",
+    "text": "Elemen\nKeterangan\n\n\n\n\nNama / NIM\nMuhammad Aquilla Arizqy / 18225017\n\n\nDicatat\n13 Desember 2026\n\n\nKaitan\nRevisi UTS Sesi 1 (Memimpin Diri dan Terus Belajar)\n\n\nBentuk\nLatihan mandiri: dialog diri, rekaman ±60 detik, evaluasi, rekaman ulang\n\n\nTopik\nPengalaman kampanye tumbler “Ngampus Tanpa Plastik” (lihat portfolio Minggu 07–15)"
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#dialog-diri-sebelum-merekam",
+    "href": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#dialog-diri-sebelum-merekam",
+    "title": "Praktik Public Speaking — Lampiran Revisi UTS Sesi 1",
+    "section": "1. Dialog diri sebelum merekam",
+    "text": "1. Dialog diri sebelum merekam\n\n“Boleh gugup, tugasku cuma tiga poin, pelan-pelan.”\n\nKalimat ini menggantikan dialog diri saat UTS (“ayo kil, kau pasti bisa…”). Isinya tidak lagi sekadar dorongan, tetapi instruksi yang bisa dijalankan: menerima rasa gugup, membatasi isi menjadi tiga poin, dan memperlambat tempo."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#rekaman-pertama-naskah-60-detik",
+    "href": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#rekaman-pertama-naskah-60-detik",
+    "title": "Praktik Public Speaking — Lampiran Revisi UTS Sesi 1",
+    "section": "2. Rekaman pertama (naskah ±60 detik)",
+    "text": "2. Rekaman pertama (naskah ±60 detik)\n\nPada kampanye tumbler, masalah yang saya hadapi adalah bagaimana mengajak orang untuk berpartisipasi dan menggunakan tumbler sebagai alternatif yang lebih ramah lingkungan.\nSaya mencoba meyakinkan Ibu S dengan menjelaskan tujuan kampanye secara sederhana dan menyampaikan manfaat penggunaan tumbler. Saya berusaha menyampaikan pendapat dengan bahasa yang sopan, jelas, dan tidak memaksa agar Ibu S dapat memahami maksud kegiatan tersebut.\nDari proses kampanye tersebut, hasil yang berhasil dicapai adalah terkumpulnya 82 kupon. Hasil ini menjadi pengalaman positif bagi saya karena menunjukkan bahwa komunikasi dan penyampaian ajakan memiliki peran penting dalam keberhasilan sebuah kegiatan."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#evaluasi-diri-setelah-mendengar-rekaman-pertama",
+    "href": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#evaluasi-diri-setelah-mendengar-rekaman-pertama",
+    "title": "Praktik Public Speaking — Lampiran Revisi UTS Sesi 1",
+    "section": "3. Evaluasi diri setelah mendengar rekaman pertama",
+    "text": "3. Evaluasi diri setelah mendengar rekaman pertama\n\n\n\n\n\n\n\n\nCatatan\n\n\n\n\nSudah baik\nCerita tersusun dalam tiga poin utama (masalah, cara meyakinkan, hasil), dan hasil kampanye disampaikan dengan jelas.\n\n\nPerlu diperbaiki\nIntonasi, kecepatan bicara yang terlalu cepat, dan kurangnya jeda, sehingga penyampaian belum terdengar tenang.\n\n\n\nCatatan “terlalu cepat” ini sama dengan feedback dosen saat presentasi capstone (lihat portfolio Minggu 15), jadi masalah tempo muncul konsisten di dua situasi berbeda."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#rekaman-ulang-naskah-setelah-perbaikan",
+    "href": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#rekaman-ulang-naskah-setelah-perbaikan",
+    "title": "Praktik Public Speaking — Lampiran Revisi UTS Sesi 1",
+    "section": "4. Rekaman ulang (naskah setelah perbaikan)",
+    "text": "4. Rekaman ulang (naskah setelah perbaikan)\n\nSaya ingin menceritakan pengalaman saya dalam kampanye tumbler.\nAwalnya, tantangan yang saya hadapi adalah mengajak orang untuk ikut mendukung penggunaan tumbler dan mengurangi penggunaan wadah sekali pakai.\nUntuk meyakinkan Ibu S, saya berusaha menjelaskan tujuan kampanye dan manfaatnya dengan bahasa yang sederhana, sopan, serta mudah dipahami.\nSaya kemudian menyampaikan ajakan dengan lebih tenang dan memberikan kesempatan kepada Ibu S untuk memahami pesan yang saya sampaikan.\nHasil dari kampanye tersebut adalah terkumpulnya 82 kupon. Saya merasa pengalaman ini membantu saya belajar bahwa komunikasi yang jelas, kesabaran, dan keberanian berbicara merupakan hal penting dalam menyampaikan sebuah gagasan.\nKe depannya, saya ingin lebih percaya diri dan mampu berbicara dengan lebih terstruktur.\n\nYang berubah dari rekaman pertama:\n\nAda kalimat pembuka yang memberi tanda kepada pendengar (“Saya ingin menceritakan…”).\nKalimat dipecah menjadi bagian yang lebih pendek, sehingga lebih banyak titik jeda alami.\nAda penutup yang menyebut langkah ke depan."
+  },
+  {
+    "objectID": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#refleksi-dan-batas-bukti",
+    "href": "portfolio/UTS/revisi-2026-12-13/praktik-public-speaking.html#refleksi-dan-batas-bukti",
+    "title": "Praktik Public Speaking — Lampiran Revisi UTS Sesi 1",
+    "section": "5. Refleksi dan batas bukti",
+    "text": "5. Refleksi dan batas bukti\nKesimpulan refleksi: Rasa gugup bukan alasan untuk berhenti mencoba. Saya perlu berlatih bertahap, memperbaiki cara berbicara, dan lebih percaya diri saat menyampaikan gagasan.\nBatas bukti:\n\nIni satu sesi latihan mandiri. Perubahan tempo dan intonasi dinilai dari pendengaran saya sendiri, belum oleh pendengar lain.\nIsi cerita masih umum. Pada latihan berikutnya, cara meyakinkan Ibu S perlu disebut konkret (penolakan potongan Rp2.000, skema patungan Rp1.500, tiga syarat Ibu S). Angka 82 juga perlu disebut tepat sebagai jumlah kupon yang terpakai di stan Ibu S.\nBelum ada bukti penampilan di depan audiens nyata.\n\nLatihan berikutnya: Mengulang rekaman di depan satu teman, meminta satu komentar tentang tempo dan kontak mata, dan mencatat tanggal serta durasinya."
   },
   {
     "objectID": "portfolio/week-01.html",
