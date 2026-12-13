@@ -1157,7 +1157,7 @@
     "href": "portfolio/week-14.html#konteks-performance",
     "title": "AI-Mediated Communication Design",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Minggu 14 (November 2026), selama persiapan kampanye “Ngampus Tanpa Plastik”. Dua momen penggunaan AI: (1) menyusun email permohonan izin peminjaman lokasi ke bagian kemahasiswaan; (2) mencari variasi kalimat pembuka (hook) untuk pengumuman Minggu 13.\nPersons dan relationship:\n\n\n\n\n\n\n\n\n\nPerson\nCharacter dalam situasi ini\nRelationship dengan aku\nState\n\n\n\n\nBagian kemahasiswaan\nPemegang wewenang izin lokasi; mengharapkan bahasa formal dan informasi lengkap\nInstitusional, formal, belum kenal personal\nTarget: belum tahu acara\n\n\nMahasiswa (public pengumuman)\nTeman sebaya, cepat bosan dengan ceramah\nSetara, santai\nTarget/Attention\n\n\nAku\nPengusul acara dan penulis pesan\n—\n—\n\n\n\nObjective dan initial state: Objective: email izin terdengar sopan tapi tidak bertele-tele, dan hook pengumuman menarik tanpa menggurui. Initial state: aku biasanya butuh waktu lama mencari diksi yang pas, terutama untuk email formal ke pihak kampus.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1168,7 +1168,7 @@
     "href": "portfolio/week-14.html#evidence",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\n\n1. Peran AI yang dipilih\n\n\n\n\n\n\n\n\n\nMomen\nPeran AI\nAlasan memilih peran ini\nYang tetap dipegang aku\n\n\n\n\nEmail izin lokasi\nCopilot/editor awal: merapikan struktur dan nada formal\nIsi (tujuan, tanggal, estimasi peserta, jaminan kebersihan) sudah aku tentukan; yang aku butuhkan bantuan bahasa\nIsi, fakta, keputusan mengirim, dan penyuntingan akhir\n\n\nHook pengumuman\nTeman brainstorming: memberi beberapa variasi kalimat pembuka\nButuh banyak alternatif cepat untuk dibandingkan\nPemilihan hook, nada akhir, dan seluruh isi info acara\n\n\n\nAI tidak dipakai sebagai Delegate (mengirim atas nama aku) atau Mediator (berbicara langsung dengan pihak kampus).\n\n\n2. Prompt, output, dan human revision\nInput yang aku berikan ke AI (email izin): poin-poin inti, yaitu tujuan acara, tanggal, estimasi jumlah peserta, dan jaminan kebersihan lokasi, dengan permintaan untuk merapikan struktur dan membuat nadanya formal.\nOutput AI: draf email terstruktur dengan nada formal.\nRevisi aku:\n\n\n\n\n\n\n\n\nBagian output AI\nKeputusan\nAlasan\n\n\n\n\nStruktur email (pembuka, maksud, rincian, penutup)\nDipakai\nMembuat email ringkas dan mudah dibaca\n\n\nBeberapa kalimat yang terlalu kaku dan generik, terasa seperti terjemahan\nDiubah\nDisesuaikan agar natural dan sesuai budaya komunikasi di kampus aku\n\n\nFakta acara (tanggal, jumlah peserta, jaminan kebersihan)\nDiperiksa ulang oleh aku\nAI tidak boleh jadi sumber fakta; semua angka berasal dari keputusan tim\n\n\n\nHook pengumuman: AI memberi beberapa variasi kalimat pembuka. Aku memilih format pertanyaan “Tahu nggak sih…” lalu menulis ulang dengan bahasa aku sendiri (lihat teks akhir di Minggu 13).\nCatatan evidence: teks prompt dan output asli belum aku lampirkan di halaman ini. Bila diminta, aku akan menambahkan tangkapan layar percakapan AI dan email yang terkirim (dengan nama penerima disamarkan).\n\n\n3. Privacy, authority, dan risk review\n\n\n\n\n\n\n\nRisiko\nPemeriksaan\n\n\n\n\nPrivacy\nYang dimasukkan ke AI hanya informasi acara (tujuan, tanggal, estimasi peserta). Tidak ada nama, nomor HP, atau data pribadi pihak kampus maupun panitia.\n\n\nAuthority\nKeputusan izin tetap milik bagian kemahasiswaan; AI hanya membantu bahasa permohonan. Keputusan mengirim email ada di aku.\n\n\nAccuracy\nSemua fakta di email aku cek terhadap keputusan tim, bukan diambil dari output AI.\n\n\nManipulation\nHook pengumuman tidak memakai klaim menakut-nakuti atau urgensi palsu; satu klaim (“ratusan tahun”) kemudian aku tandai untuk diperhalus (Minggu 13).\n\n\nDependency\nAku tetap menyunting sendiri; tujuannya mempercepat, bukan menggantikan kemampuan menulis formal.\n\n\nRelationship\nPihak kampus berhubungan dengan aku, bukan dengan AI; suara email tetap suara aku.\n\n\n\n\n\n4. Alasan tidak menggunakan AI lebih banyak\n\nAI tidak dipakai untuk memutuskan isi acara atau negosiasi tim (Minggu 11–12), karena itu butuh membaca orang secara langsung.\nAI tidak dipakai untuk mengirim pesan atau membalas pihak kampus, karena tanggung jawab dan hubungan ada pada aku.\nOutput AI yang kaku justru menunjukkan batasnya: tanpa suntingan manusia, pesan terdengar generik dan kurang cocok dengan budaya kampus.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1179,7 +1179,7 @@
     "href": "portfolio/week-14.html#analisis-komunikasi",
     "title": "AI-Mediated Communication Design",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nDua audiens dengan karakter berbeda (institusi formal vs teman sebaya) membutuhkan peran AI dan nada berbeda.\n\n\nObjective & state\nEmail sopan dan ringkas; hook menarik tanpa menggurui.\n\n\nRepertoire & language\nAI sebagai editor awal dan teman brainstorming; aku menyunting agar natural.\n\n\nResponse & adaptation\nSaat output terasa kaku, aku tidak copy-paste tapi menulis ulang.\n\n\nAgreement/action\nEmail izin terkirim dan acara berjalan 18–19 November di lokasi yang diajukan.\n\n\nRelationship outcome\nKomunikasi dengan pihak kampus tetap dari aku secara langsung.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1190,7 +1190,7 @@
     "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nHalaman ini sendiri membahas penggunaan AI. Selain itu, AI (Claude) dipakai untuk merapikan catatan aku ke dalam tabel portfolio ini; isi pengalamannya berasal dari catatan aku.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1201,7 +1201,7 @@
     "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
     "title": "AI-Mediated Communication Design",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Belum ada feedback langsung atas email izin selain izin yang diberikan sehingga acara bisa berjalan.\nAdaptation/replay: Lain kali aku akan menyimpan prompt dan output AI beserta versi revisi akhir sejak awal, supaya perbandingannya bisa ditunjukkan sebagai evidence.\nNext practice: Menulis draf pertama sendiri dulu, baru meminta AI memberi kritik, untuk menguji apakah kemampuan menulis formal aku berkembang tanpa bergantung pada draf AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1212,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nDua audiens dibedakan dengan jelas.\n\n\nObjective & State\n3\nObjective jelas; state pihak kampus tidak banyak tergambar.\n\n\nRepertoire, Language & AI\n3\nPeran AI dipilih dan dibatasi; prompt/output asli belum dilampirkan.\n\n\nResponse & Adaptation\n3\nOutput kaku direvisi.\n\n\nAgreement, Action & Relationship\n4\nIzin didapat, acara berjalan, hubungan tetap personal.\n\n\n\nTotal: 16 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1256,7 +1256,7 @@
     "href": "portfolio/week-12.html#konteks-performance",
     "title": "Community Communication Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Minggu 12 (November 2026). Forum diskusi terbuka sekitar 90 menit untuk mematangkan pelaksanaan kampanye “Bawa Tumbler, Kurangi Plastik” yang disepakati tim inti di Minggu 11.\nPersons dan relationship: Sekitar 18 orang: anggota divisi lain, perwakilan himpunan mahasiswa, dan teman-teman komunitas peduli lingkungan kampus. Di dalamnya ada senior dan anggota baru, sehingga ada perbedaan power yang nyata. Aku bagian dari tim inti dan di tengah rapat mengambil peran moderator dadakan.\nObjective dan initial state: Objective: rapat selesai tepat waktu dengan keputusan pelaksanaan yang jelas (PIC dan tenggat) dan semua kelompok, termasuk anggota baru, ikut bersuara. Initial state: 20 menit pertama obrolan melebar (perizinan, desain spanduk, usulan guest star di luar anggaran), dan beberapa anggota baru diam karena segan memotong senior.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1267,7 +1267,7 @@
     "href": "portfolio/week-12.html#evidence",
     "title": "Community Communication Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\nSumber evidence: catatan refleksi aku dan hasil pembagian PIC/tenggat dari rapat. Rapat tidak direkam; kutipan adalah rekonstruksi dari ingatan.\nKontribusi aku: mengambil alih moderasi, merangkum setiap 15 menit, menerapkan time-boxing per topik, dan mengundang langsung peserta yang belum bersuara.\n\n1. Community person map (fact / story / value / position)\n\n\n\n\n\n\n\n\n\n\nKelompok person\nFact yang dibawa\nStory / pengalaman\nValue\nPosition\n\n\n\n\nAnggota divisi lain\nKebutuhan teknis acara (spanduk, perlengkapan)\nPengalaman acara sebelumnya\nAcara rapi dan terlihat bagus\nFokus ke desain dan perlengkapan\n\n\nPerwakilan himpunan\nProsedur perizinan kampus\nPernah berurusan dengan izin lokasi\nAcara aman secara aturan\nPerizinan harus beres dulu\n\n\nKomunitas peduli lingkungan\nKendala lapangan saat kampanye\nPengalaman kampanye serupa\nDampak nyata ke kebiasaan\nKegiatan harus praktis, bukan seremonial\n\n\nPengusul guest star\nIde menarik massa\n—\nRamai dan menarik\nUndang guest star\n\n\nAnggota baru\n(belum tersampaikan di awal)\n—\n—\nDiam karena segan ke senior\n\n\n\nCatatan: ini peta per kelompok dari pembacaan aku. Di dalam tiap kelompok, orangnya tetap berbeda-beda; aku tidak menganggap satu orang mewakili semua.\n\n\n2. Frames\n\nFrame aturan/risiko: “Tanpa izin lokasi, acara tidak bisa jalan” (himpunan).\nFrame daya tarik: “Acara harus ramai dan menarik” (usulan spanduk menarik, guest star).\nFrame dampak lapangan: “Yang penting kebiasaan mahasiswa berubah” (komunitas lingkungan).\nFrame kapasitas: “Semua harus muat di anggaran dan tenaga yang ada” (yang aku pakai saat merangkum).\n\n\n\n3. Option space\nOpsi di bawah adalah ide yang muncul di forum, aku susun ulang setelah rapat untuk analisis:\n\n\n\n\n\n\n\n\n\nOpsi\nFrame yang didukung\nDampak ke power/partisipasi\nStatus\n\n\n\n\nA. Undang guest star\nDaya tarik\nMenyedot anggaran tim\nTidak dilanjutkan, di luar anggaran\n\n\nB. Fokus perizinan dulu, sisanya menyusul\nAturan/risiko\nTopik lain tertunda\nDijadikan topik pertama yang di-time-box\n\n\nC. Spanduk dan desain visual\nDaya tarik\nMelibatkan divisi lain\nDilanjutkan dengan PIC\n\n\nD. Masukan kendala lapangan dari komunitas\nDampak lapangan\nMemberi suara ke kelompok di luar tim inti\nDipakai untuk persiapan booth\n\n\nE. Pembagian PIC per topik dengan tenggat\nKapasitas\nSemua kelompok dapat peran\nDipakai sebagai keputusan akhir\n\n\n\n\n\n4. Deliberation evidence (rekonstruksi)\n\nSetiap 15 menit aku menyela secara sopan untuk merangkum poin yang sudah disepakati dan membatasi topik berikutnya (time-boxing).\nUntuk peserta yang diam, aku bertanya langsung, misalnya:\n\n\nAku: “Dari teman-teman komunitas, kira-kira kendala lapangan apa yang paling sering kejadian?”\n\nPertanyaan langsung ini mencairkan suasana dan membuat peserta yang tadinya diam mulai bicara.\n\n\n5. Safeguard, action, dan review plan\n\nSafeguard: usulan yang di luar anggaran (guest star) tidak dilanjutkan; topik dibatasi waktunya supaya tidak ada satu kelompok yang mendominasi.\nAction: rapat selesai tepat waktu (90 menit) dengan pembagian PIC dan tenggat yang jelas.\nReview plan: progres PIC dipantau menjelang publikasi (Minggu 13) dan pelaksanaan booth 18–19 November 2026.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1278,7 +1278,7 @@
     "href": "portfolio/week-12.html#analisis-komunikasi",
     "title": "Community Communication Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nForum berisi orang dengan latar dan kekuasaan berbeda (senior vs anggota baru, himpunan vs komunitas). Aku memperhatikan siapa yang belum bicara, bukan hanya siapa yang paling keras.\n\n\nObjective & state\nDari diskusi melebar tanpa arah ke keputusan PIC dan tenggat dalam 90 menit.\n\n\nRepertoire & language\nRangkuman berkala, time-boxing, dan pertanyaan terbuka yang diarahkan ke kelompok tertentu. Bahasa sopan saat menyela agar tidak terasa memotong senior.\n\n\nResponse & adaptation\nSaat 20 menit pertama melebar, aku beralih dari peserta biasa menjadi moderator. Saat anggota baru diam, aku mengubah pola dari “siapa mau bicara” menjadi pertanyaan langsung.\n\n\nAgreement/action\nPIC dan tenggat jelas; usulan di luar anggaran disaring.\n\n\nRelationship outcome\nSuasana mencair setelah peserta diam diajak bicara; rapat berakhir tepat waktu tanpa konflik terbuka.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1289,7 +1289,7 @@
     "href": "portfolio/week-12.html#penggunaan-ai",
     "title": "Community Communication Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nTidak menggunakan AI saat forum. AI (Claude) dipakai setelahnya untuk menyusun catatan aku ke dalam tabel fact/story/value/position, frame, dan opsi. Isi tabel dibatasi pada hal yang memang muncul di rapat; pengelompokannya adalah analisis aku setelah rapat.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1300,7 +1300,7 @@
     "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
     "title": "Community Communication Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer formal. Sinyal yang teramati: peserta yang awalnya diam mulai bicara setelah ditanya langsung, dan rapat selesai tepat waktu dengan PIC jelas.\nAdaptation/replay: Jika diulang, aku akan menyiapkan agenda dan batas waktu per topik sejak awal, dan menyepakati peran moderator sebelum rapat dimulai, bukan dadakan.\nNext practice: Mencatat siapa saja yang sudah bicara selama rapat, supaya pemerataan suara tidak bergantung pada ingatan aku.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1311,7 +1311,7 @@
     "href": "portfolio/week-12.html#self-assessment",
     "title": "Community Communication Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nKelompok dipetakan, perbedaan power dikenali; peta masih per kelompok.\n\n\nObjective & State\n4\nDari melebar ke keputusan dalam 90 menit.\n\n\nRepertoire, Language & AI\n4\nTime-boxing, rangkuman, pertanyaan langsung yang efektif.\n\n\nResponse & Adaptation\n4\nAmbil peran moderator dan mengubah pola bertanya saat ada yang diam.\n\n\nAgreement, Action & Relationship\n3\nPIC dan tenggat jelas; review plan masih umum.\n\n\n\nTotal: 18 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -7181,7 +7181,7 @@
     "href": "portfolio/week-11.html#konteks-performance",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Minggu 11 (November 2026). Rapat inti tatap muka berempat untuk menentukan konsep proyek kampanye lingkungan di kampus. Kami memakai papan tulis untuk mencatat bersama.\nPersons dan relationship: Aku dan tiga rekan satu tim inti: Raka, Dinda, dan Bimo (nama panggilan). Hubungan kami setara sebagai sesama anggota tim inti; tidak ada yang punya wewenang memutuskan sendiri, jadi keputusan harus disepakati bersama.\nObjective dan initial state: Objective aku adalah memindahkan diskusi dari adu posisi (“ideku paling masuk akal”) ke kriteria bersama, lalu menghasilkan satu konsep yang realistis dan tetap mewakili kepentingan masing-masing orang. Initial state: diskusi buntu dan tegang hampir setengah jam; tiap orang mempertahankan formatnya sendiri.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7192,7 +7192,7 @@
     "href": "portfolio/week-11.html#evidence",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\nSumber evidence: catatan refleksi aku setelah rapat dan isi papan (target dan batasan) yang kami tulis bersama. Rapat tidak direkam, jadi kutipan di bawah adalah rekonstruksi dari ingatan, bukan transkrip kata per kata.\nKontribusi aku: menengahi saat diskusi buntu, mengusulkan cara menulis target utama dan batasan realistis di papan, dan membantu merumuskan jalan tengah.\n\n1. Stakeholder person map dan multi-state TAIDA\n\n\n\n\n\n\n\n\n\n\nPerson\nPosition awal\nInterest yang aku baca\nConstraint\nTAIDA state saat masuk rapat\n\n\n\n\nRaka\nSeminar formal di auditorium\nAcara terlihat megah dan kredibel\nBelum menghitung biaya sewa auditorium\nAction terburu-buru pada format sendiri\n\n\nDinda\nPop-up booth interaktif dekat kantin\nLangsung menyentuh mahasiswa di tempat mereka berkumpul\nButuh tenaga jaga booth\nDesire kuat pada idenya\n\n\nBimo\nKampanye full online di media sosial\nHemat tenaga dan anggaran\nDampak online saja belum teruji\nInterest pada efisiensi, belum melihat kelemahannya\n\n\nAku\nBelum memegang satu format\nTim bisa jalan dengan konsep yang realistis dan semua tetap terlibat\nWaktu dan dana tim terbatas\nBerperan sebagai fasilitator\n\n\n\n\n\n2. Position–interest analysis dan common ground\nKetiga posisi kelihatan bertentangan, tapi kepentingan di baliknya bisa digabung: kredibilitas (Raka), kedekatan dengan mahasiswa (Dinda), dan efisiensi (Bimo). Common ground yang kami tulis di papan adalah dua hal: target utama acara dan batasan realistis (waktu dan dana). Begitu batasan itu tertulis dalam angka, posisi bisa dinilai dengan kriteria yang sama, bukan dengan siapa yang paling ngotot.\n\n\n3. Option space dan trade-off\n\n\n\n\n\n\n\n\n\n\n\nOpsi\nKredibilitas (Raka)\nDekat ke mahasiswa (Dinda)\nHemat (Bimo)\nFeasible dengan dana/waktu?\nKeputusan\n\n\n\n\nA. Seminar di auditorium\nTinggi\nRendah\nRendah\nTidak, sewa terlalu berat\nDitolak\n\n\nB. Full online di Instagram\nSedang\nRendah, kurang terasa dampaknya\nTinggi\nYa\nDitolak sebagai format tunggal\n\n\nC. Pop-up booth saja\nSedang\nTinggi\nSedang\nYa\nDipertimbangkan\n\n\nD. Booth 2 hari di kantin + kampanye pra-acara di Instagram\nSedang–tinggi (ada materi edukasi)\nTinggi\nSedang (online dipakai untuk promosi)\nYa\nDipilih\n\n\n\n\n\n4. Cuplikan negosiasi (rekonstruksi)\n\nAku: “Gimana kalau kita berhenti dulu bandingin ide. Kita tulis dulu di papan dua hal: target utama acaranya apa, terus batasan kita apa aja, waktu dan dananya.”\n(Setelah angka batasan tertulis) Raka menyadari sendiri bahwa sewa auditorium terlalu berat untuk dana kami, dan Bimo melihat bahwa kampanye online saja kurang terasa dampaknya.\n\nTitik balik terjadi bukan karena aku membantah ide siapa pun, tapi karena kriteria bersama membuat masing-masing menilai idenya sendiri.\n\n\n5. Agreement dan dissent\n\nDisepakati: pop-up booth edukasi “Bawa Tumbler, Kurangi Plastik” selama dua hari di area kantin, didukung kampanye pra-acara di Instagram.\nKepentingan yang terwakili: Dinda (format booth), Bimo (komponen online untuk promosi), Raka (konten edukasi yang membuat acara tetap kredibel).\nDissent: tidak ada keberatan terbuka di akhir rapat. Aku mencatat bahwa “tidak ada yang menang mutlak”; Raka melepas format seminar, dan aku belum secara eksplisit menanyakan apakah ia benar-benar puas atau hanya mengalah.\n\n\n\n6. Relationship review\nRapat selesai dengan perasaan lega di semua pihak karena ide masing-masing tetap terwakili. Tim inti tetap solid untuk masuk ke tahap berikutnya (forum besar di Minggu 12).",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7203,7 +7203,7 @@
     "href": "portfolio/week-11.html#analisis-komunikasi",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nTiga rekan membawa karakter berbeda: Raka mengejar kesan megah, Dinda mengejar kedekatan, Bimo mengejar efisiensi. Aku tidak memperlakukan mereka sebagai “kubu”, tapi sebagai orang dengan kepentingan sah masing-masing.\n\n\nObjective & state\nDari buntu ~30 menit (adu posisi) ke kesepakatan satu konsep. Perubahan state terlihat saat Raka dan Bimo menilai ulang ide mereka sendiri setelah batasan tertulis.\n\n\nRepertoire & language\nRepertoire utama: menunda debat, menulis kriteria bersama secara visual, lalu menguji opsi terhadap kriteria. Bahasa yang aku pakai mengajak (“kita tulis dulu”), bukan menilai ide orang.\n\n\nResponse & adaptation\nSaat argumen verbal tidak menggerakkan siapa pun, aku mengganti strategi dari diskusi lisan ke visual dengan angka.\n\n\nAgreement/action\nKesepakatan jelas (booth 2 hari + Instagram pra-acara), lalu jadi dasar forum Minggu 12. Pembagian PIC rinci baru dibuat di Minggu 12.\n\n\nRelationship outcome\nSemua pulang lega; tidak ada yang merasa idenya dibuang.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7214,7 +7214,7 @@
     "href": "portfolio/week-11.html#penggunaan-ai",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nTidak menggunakan AI saat rapat. AI (Claude) dipakai setelahnya untuk merapikan catatan refleksi aku ke dalam format portfolio ini (tabel stakeholder, tabel opsi). Fakta, nama, urutan kejadian, dan hasil kesepakatan berasal dari catatan aku sendiri; aku memeriksa ulang bahwa tidak ada kejadian yang ditambahkan.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7225,7 +7225,7 @@
     "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer formal pada rapat ini. Sinyal yang teramati: Raka dan Bimo menilai ulang posisi mereka sendiri setelah angka batasan ditulis, dan semua anggota menerima jalan tengah.\nAdaptation/replay: Jika diulang, aku akan menulis kriteria bersama di papan sejak menit pertama, bukan setelah 30 menit buntu.\nNext practice: Di akhir kesepakatan, bertanya eksplisit ke tiap orang, “Ada yang masih mengganjal?”, supaya diam tidak otomatis dianggap setuju.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7236,7 +7236,7 @@
     "href": "portfolio/week-11.html#self-assessment",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nPeta kepentingan tiga rekan jelas, tapi berdasarkan pembacaan aku, belum dikonfirmasi ke mereka.\n\n\nObjective & State\n4\nPerubahan dari buntu ke sepakat terlihat jelas.\n\n\nRepertoire, Language & AI\n3\nTeknik kriteria bersama di papan efektif; AI hanya untuk dokumentasi.\n\n\nResponse & Adaptation\n4\nGanti strategi dari debat lisan ke visual dan angka saat buntu.\n\n\nAgreement, Action & Relationship\n3\nKesepakatan dan relasi baik; dissent belum digali eksplisit.\n\n\n\nTotal: 17 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -7280,7 +7280,7 @@
     "href": "portfolio/week-13.html#konteks-performance",
     "title": "Public Contribution Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Minggu 13 (November 2026), minggu eksekusi publikasi sebelum pop-up booth “Ngampus Tanpa Plastik” pada Rabu–Kamis, 18–19 November 2026, di selasar kantin utama kampus. Kanal: grup WhatsApp angkatan dan caption Instagram.\nPersons dan relationship: Aku sebagai penyusun teks pengumuman, mewakili tim kampanye. Public sasaran: teman-teman mahasiswa (angkatan aku dan pengikut Instagram kampanye) yang belum tentu peduli isu plastik dan tidak punya kewajiban datang.\nObjective dan initial state: Objective: pesan singkat, tidak menggurui, dan punya ajakan bertindak yang jelas (datang ke booth dengan tumbler, ikut kuis, atau daftar relawan). Initial state public: sebagian besar belum tahu ada acara ini, dan isu plastik sering terasa seperti ceramah.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7291,7 +7291,7 @@
     "href": "portfolio/week-13.html#evidence",
     "title": "Public Contribution Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\nKontribusi aku: menyusun teks pengumuman di bawah. Variasi kalimat pembuka (hook) sempat aku diskusikan dengan AI (lihat Minggu 14), tapi teks akhir aku sunting sendiri.\n\n1. Public character, target, objective, dan TAIDA map\n\n\n\n\n\n\n\n\n\n\nPerson di public\nCharacter/konteks\nTAIDA state awal\nYang dibutuhkan dari pesan\nAction yang diminta\n\n\n\n\nMahasiswa yang sering beli minum di kantin\nPraktis, sibuk saat jam istirahat\nTarget, belum sadar\nAlasan cepat untuk berhenti sejenak\nMampir ke booth\n\n\nMahasiswa yang sudah punya tumbler\nSudah peduli tapi jarang bawa\nInterest\nInsentif konkret\nBawa tumbler, dapat potongan harga\n\n\nMahasiswa yang suka kegiatan seru\nTertarik hadiah dan aktivitas singkat\nAttention\nAktivitas cepat dan hadiah\nKuis 2 menit, sticker pack dan tote bag\n\n\nCalon relawan\nIngin ikut berkontribusi\nDesire\nJalur pendaftaran jelas\nDaftar relawan harian\n\n\n\n\n\n2. Public artifact (teks yang dikirim)\n🥤 TUKAR KEBIASAANMU, DAPATKAN REWARD-NYA! 🌿\nHalo, teman-teman! Tahu nggak sih, satu gelas plastik sekali pakai yang kita beli saat jam istirahat butuh ratusan tahun buat terurai?\nYuk, ikut ambil bagian di Pop-Up Booth \"Ngampus Tanpa Plastik\"!\n\n* Tanggal: Rabu–Kamis, 18–19 November 2026\n* Waktu: 09.00 – 15.00 WIB\n* Lokasi: Selasar Kantin Utama Kampus\n\nYang bisa kamu lakukan di sana:\n\n1. Bawa tumbler pribadimu dan dapatkan potongan harga minuman di tenant kantin rekanan.\n2. Ikut kuis singkat 2 menit soal pilah sampah buat dapat sticker pack dan tote bag gratis (kuota terbatas!).\n\nInfo lengkap & pendaftaran relawan harian bisa dicek di sini: bit.ly/ngampustanpaplastik2026 (atau DM Instagram @ngampustanpaplastik)\nSampai ketemu di selasar kantin! Ajak teman satu tongkronganmu juga, ya.\nPilihan bahasa: sapaan santai (“Halo, teman-teman”, “tongkrongan”) supaya tidak terdengar menggurui; pertanyaan di awal (“Tahu nggak sih…”) sebagai attention; reward konkret (potongan harga, sticker, tote bag) sebagai interest/desire; dua aksi bernomor dan satu link sebagai action.\n\n\n3. Sumber evidence dan pemeriksaan klaim\n\n\n\n\n\n\n\n\nKlaim di pengumuman\nSumber\nStatus\n\n\n\n\nTanggal, jam, lokasi booth\nKeputusan tim (Minggu 11–12) dan izin lokasi\nFakta acara, sudah dicek\n\n\nPotongan harga dengan tumbler\nKesepakatan dengan tenant kantin rekanan\nFakta acara\n\n\nHadiah kuis, kuota terbatas\nPersediaan tim\nFakta acara\n\n\n“Gelas plastik sekali pakai butuh ratusan tahun untuk terurai”\nKlaim umum kampanye lingkungan\nPerlu koreksi kecil: angka waktu terurai plastik berbeda-beda antar sumber dan tergantung jenis plastik serta kondisi lingkungan. Kalimat ini menyederhanakan.\n\n\n\n\n\n4. Context-collapse dan reputation check\n\nPesan yang sama dibaca di grup angkatan (teman dekat) dan Instagram (publik lebih luas, bisa termasuk dosen atau pihak kampus). Nada santai masih aman untuk kedua konteks; tidak ada candaan yang bisa disalahartikan.\nNama tenant tidak disebut satu per satu supaya tidak terkesan promosi berbayar.\nRisiko reputasi: klaim “ratusan tahun” bisa dipersoalkan orang yang paham data. Koreksi yang aku usulkan untuk publikasi berikutnya: “…bisa bertahan puluhan sampai ratusan tahun di lingkungan, tergantung jenis plastiknya.” Ini tetap sederhana tapi tidak melebih-lebihkan.\n\n\n\n5. Response\nHasil kehadiran: 140 mahasiswa mampir ke booth selama dua hari (dilaporkan di presentasi capstone Minggu 15). Pengumuman ini adalah salah satu kanal promosi, jadi angka ini tidak bisa diklaim seluruhnya sebagai efek teks ini.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7302,7 +7302,7 @@
     "href": "portfolio/week-13.html#analisis-komunikasi",
     "title": "Public Contribution Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nPublic dipetakan sebagai beberapa tipe mahasiswa dengan state berbeda, bukan massa homogen.\n\n\nObjective & state\nDari belum tahu ke datang dan bertindak; tiap tipe person diberi pintu masuk berbeda (tumbler, kuis, relawan).\n\n\nRepertoire & language\nHook pertanyaan, nada santai, info acara dalam poin, dua aksi bernomor, satu link.\n\n\nResponse & adaptation\n140 pengunjung dalam dua hari; aku mengidentifikasi satu klaim yang perlu dikoreksi setelah publikasi.\n\n\nAgreement/action\nAction utama (datang dan bawa tumbler) jelas dan tidak manipulatif; insentif nyata.\n\n\nRelationship outcome\nNada mengajak menjaga hubungan dengan teman angkatan; tidak ada respons negatif yang aku catat.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7313,7 +7313,7 @@
     "href": "portfolio/week-13.html#penggunaan-ai",
     "title": "Public Contribution Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI dipakai untuk brainstorming variasi kalimat pembuka (hook); detailnya di Minggu 14. Teks akhir, data acara, dan pilihan nada adalah keputusan aku. AI (Claude) juga dipakai setelahnya untuk merapikan portfolio ini dan menandai klaim “ratusan tahun” yang perlu diperhalus.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7324,7 +7324,7 @@
     "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
     "title": "Public Contribution Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Dosen di sesi capstone Minggu 15 menyebut penggunaan data konkret, termasuk engagement pengumuman, membuat argumen tim kuat.\nAdaptation/replay: Untuk publikasi berikutnya, klaim waktu terurai plastik ditulis dengan rentang dan sumbernya.\nNext practice: Mencatat angka engagement (jumlah view, like, klik link) secara terpisah per kanal supaya efek tiap kanal bisa dibandingkan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7335,7 +7335,7 @@
     "href": "portfolio/week-13.html#self-assessment",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nPublic dipetakan ke beberapa tipe person.\n\n\nObjective & State\n4\nSatu action utama yang jelas dengan beberapa pintu masuk.\n\n\nRepertoire, Language & AI\n4\nNada tidak menggurui, struktur TAIDA rapi, AI hanya untuk brainstorming.\n\n\nResponse & Adaptation\n3\nAda data kehadiran dan koreksi klaim; data engagement per kanal belum tercatat terpisah.\n\n\nAgreement, Action & Relationship\n3\nAjakan tidak manipulatif; insentif nyata.\n\n\n\nTotal: 17 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7379,7 +7379,7 @@
     "href": "portfolio/week-15.html#konteks-performance",
     "title": "Capstone Performance Portfolio",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Minggu 15 (Desember 2026), sesi presentasi capstone di kelas II2100. Tim kami mendapat jatah 10 menit presentasi, dilanjutkan tanya jawab dengan kelompok lain dan feedback dosen.\nPersons dan relationship: Aku dan anggota tim kampanye “Ngampus Tanpa Plastik” sebagai presenter; teman sekelas (termasuk kelompok lain yang mengajukan pertanyaan kritis) sebagai audiens; dosen sebagai penilai dan pemberi feedback.\nObjective dan initial state: Objective: memaparkan perjalanan proyek secara jujur dan runtut, dari perumusan masalah, dinamika tim, strategi komunikasi publik, sampai evaluasi hasil, dan menjawab pertanyaan kritis dengan tenang. Initial state: audiens belum tahu proses di balik proyek; aku sendiri cenderung gugup saat ditanya hal kritis.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7390,7 +7390,7 @@
     "href": "portfolio/week-15.html#evidence",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\n\n1. Person/character/state map dan performance plan\n\n\n\n\n\n\n\n\n\n\nPerson\nCharacter\nState awal\nYang perlu mereka dapat\nRencana aku\n\n\n\n\nDosen\nPenilai yang memperhatikan proses, bukan hanya hasil\nAttention\nBukti proses dan refleksi jujur\nMembuka konflik Minggu 11 dan cara mengatasinya\n\n\nKelompok lain\nTeman sekelas, sebagian kritis\nTarget\nData yang bisa dicek\nMemakai angka konkret (pengunjung, engagement)\n\n\nTim aku\nRekan presenter\n—\nAlur pembagian bicara jelas\nPembagian bagian per anggota\n\n\n\nAlur presentasi (10 menit): perumusan masalah → dinamika kerja tim (konflik format di Minggu 11 dan forum besar Minggu 12) → strategi komunikasi publik (pengumuman Minggu 13, penggunaan AI Minggu 14) → evaluasi hasil (140 mahasiswa mampir ke booth selama dua hari).\n\n\n2. Rekaman/transcript dan observer feedback\nCatatan evidence: presentasi tidak direkam oleh tim. Evidence di bawah adalah catatan aku atas feedback lisan dosen setelah presentasi dan tanya jawab.\nYang diapresiasi dosen:\n\nAlur cerita runtut dan tidak sekadar memamerkan hasil akhir, tapi jujur membedah konflik awal di Minggu 11 dan cara kami mengatasinya.\nPenggunaan data konkret (jumlah pengunjung dan engagement pengumuman) membuat argumen kuat.\n\nYang perlu diperbaiki:\n\nBahasa tubuh aku saat menjawab pertanyaan kritis: tempo bicara mendadak terlalu cepat karena gugup, dan kontak mata lebih banyak ke layar proyektor dan barisan depan saja.\nTransisi antarpembicara kaku: terlalu sering memakai frasa “Selanjutnya akan dijelaskan oleh…” tanpa merangkum jembatan idenya dulu.\n\n\n\n3. Decisive adaptation\nAdaptasi yang paling menentukan terjadi sebelum presentasi, dalam pilihan isi: tim memutuskan untuk membuka konflik Minggu 11 secara jujur alih-alih hanya menampilkan keberhasilan. Pilihan inilah yang diapresiasi dosen.\nAdaptasi saat tanya jawab belum berhasil: aku belum menyesuaikan tempo dan kontak mata ketika mendapat pertanyaan kritis. Ini aku tulis apa adanya sebagai bahan perbaikan, bukan sebagai keberhasilan.\n\n\n4. Agreement/action, relationship outcome, dan AI critique\n\nAction dari proyek: booth berjalan dua hari dengan 140 pengunjung; capstone menutup proyek dengan evaluasi terbuka.\nRelationship outcome: tim tetap kompak sampai akhir; konflik awal di Minggu 11 justru menjadi bagian cerita yang diapresiasi.\nAI critique: sepanjang proyek, AI berguna sebagai editor awal dan teman brainstorming (Minggu 14), tapi tidak bisa menggantikan bagian yang paling menentukan: membaca orang di rapat, memoderasi forum, dan tampil tenang di depan audiens. Feedback dosen di sesi ini semuanya tentang kehadiran manusia (tempo, kontak mata, transisi), bagian yang tidak bisa didelegasikan ke AI.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7401,7 +7401,7 @@
     "href": "portfolio/week-15.html#analisis-komunikasi",
     "title": "Capstone Performance Portfolio",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nPresentasi dirancang untuk dosen (proses) dan teman sekelas (data).\n\n\nObjective & state\nObjective menyampaikan proses secara jujur tercapai menurut feedback dosen; objective tampil tenang saat tanya jawab belum tercapai.\n\n\nRepertoire & language\nCerita berurutan dengan data konkret; transisi antarpembicara masih memakai frasa formulaik.\n\n\nResponse & adaptation\nSaat pertanyaan kritis, aku belum beradaptasi (tempo naik, kontak mata menyempit). Ini bahan latihan berikutnya.\n\n\nAgreement/action\nProyek selesai dan dievaluasi; feedback dosen diterjemahkan jadi rencana latihan.\n\n\nRelationship outcome\nTim solid; hubungan dengan audiens positif karena keterbukaan soal konflik.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7412,7 +7412,7 @@
     "href": "portfolio/week-15.html#penggunaan-ai",
     "title": "Capstone Performance Portfolio",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI (Claude) dipakai untuk merapikan catatan refleksi aku menjadi struktur portfolio ini. Isi feedback dosen, angka 140 pengunjung, dan alur presentasi berasal dari catatan aku.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7423,7 +7423,18 @@
     "href": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
     "title": "Capstone Performance Portfolio",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Dosen mengapresiasi alur yang jujur dan data konkret; menyoroti tempo bicara yang terlalu cepat saat gugup, kontak mata yang hanya ke layar dan barisan depan, dan transisi antarpembicara yang kaku.\nAdaptation/replay: Rencana replay untuk presentasi berikutnya:\n\nSaat menerima pertanyaan kritis: jeda satu napas, ulangi inti pertanyaannya, baru menjawab.\nKontak mata dibagi ke tiga zona ruangan (kiri, tengah, kanan), termasuk barisan belakang.\nTransisi diganti dengan jembatan ide, misalnya: “Konflik tadi selesai karena kriteria bersama; kriteria itu juga yang kami pakai saat menyusun pesan publik, yang akan dijelaskan rekan berikutnya.”\n\nNext practice: Latihan tanya jawab dengan teman yang sengaja mengajukan pertanyaan kritis, sambil direkam, untuk mengecek tempo dan kontak mata.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#refleksi-semester",
+    "href": "portfolio/week-15.html#refleksi-semester",
+    "title": "Capstone Performance Portfolio",
+    "section": "Refleksi semester",
+    "text": "Refleksi semester\nKomunikasi yang baik bukan cuma soal pesan yang rapi di atas kertas, tapi juga ketenangan dan kehadiran penuh saat berhadapan langsung dengan audiens. Dari Minggu 11 sampai 15, aku belajar memindahkan diskusi dari posisi ke kriteria bersama, membagi suara di forum besar, menulis untuk public tanpa menggurui, dan membatasi peran AI. Bagian yang paling perlu aku latih adalah tetap tenang saat ditantang.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7434,7 +7445,7 @@
     "href": "portfolio/week-15.html#self-assessment",
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nAudiens dosen dan teman sekelas dipetakan.\n\n\nObjective & State\n3\nSatu objective tercapai, satu belum.\n\n\nRepertoire, Language & AI\n3\nAlur dan data kuat; transisi kaku; kritik AI jelas.\n\n\nResponse & Adaptation\n2\nAdaptasi saat tanya jawab belum berhasil; ada rencana replay.\n\n\nAgreement, Action & Relationship\n4\nProyek tuntas dengan hasil terukur dan tim solid.\n\n\n\nTotal: 15 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
