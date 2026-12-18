@@ -36,7 +36,7 @@ Paket terdiri atas satu makalah pra-UTS dan lima laporan dengan urutan **1, 2a, 
 |---|---|---|---|
 | Pra-UTS | [Makalah MBTI dan PASK](UTS/paper.qmd) | Empat pertanyaan kajian | Pembahasan konseptual, tabel penerapan, dan referensi |
 | 1 | [Memimpin diri dan terus belajar](UTS/hasil_1.qmd) · [revisi 13 Des](UTS/revisi-2026-12-13/hasil_1_18225017.qmd) | Diri mahasiswa (kecemasan *public speaking*); Budi, K1-02, sebagai pembanding | 5 pasangan U/AI; dialog diri diubah menjadi rencana latihan, respons pilot project untuk Budi pada U004; [lampiran latihan nyata](UTS/revisi-2026-12-13/praktik-public-speaking.qmd) |
-| 2a | [Persahabatan dan profesionalitas: Ali](UTS/hasil_2a.qmd) | Ali, K2-05 (INFP) | 4 pasangan U/AI; validasi emosi dan sinkronisasi draf jam 20.00 disepakati |
+| 2a | [Persahabatan dan profesionalitas: Ali](UTS/hasil_2a.qmd) | Ali, K2-01 (INFP) | 4 pasangan U/AI; validasi emosi dan sinkronisasi draf jam 20.00 disepakati |
 | 2b | [Persahabatan dan profesionalitas: Fajar](UTS/hasil_2b.qmd) | Fajar, K2-06 (ESTP) | 4 pasangan U/AI; Opsi B (50%) & 3 kriteria selesai tuntas jam 22.00 disepakati |
 | 3a | [Menawarkan solusi TI/AI: Dimas](UTS/hasil_3a.qmd) | Dimas, K3-04 (INTJ) | 4 pasangan U/AI; guardrails & pilot project 7 hari akurasi >95% disepakati |
 | 3b | [Menawarkan solusi TI/AI: Budi](UTS/hasil_3b.qmd) | Budi, K3-02 (ISTJ) | 4 pasangan U/AI; supporting layer, One-Click Switch, & rekap jam 08.00 disepakati |
@@ -106,7 +106,7 @@ Pelajaran utama: dorongan emosional membantu diri sendiri tetapi perlu diubah me
 
 Pada [sesi 2a](UTS/hasil_2a.qmd), tenggat tugas kelompok tinggal 48 jam. Pertanyaan terbuka dan validasi emosi pada **U002** membantu Ali (INFP) menjelaskan pada **AI002** bahwa ia merasa kewalahan dan takut hasil kerjanya tidak maksimal.
 
-**U003** mengarahkan Ali untuk mengambil bagian naratif yang paling nyaman. **AI003** menunjukkan rasa aman emosional yang meningkat pesat. **U004–AI004** menghasilkan persetujuan penyerahan draf naratif pada pukul 20.00 WIB.
+**U003** mengarahkan Ali untuk mengambil bagian naratif yang paling nyaman. **AI003** mencatat Ali merasa lebih dihargai dan dibantu. **U004–AI004** menghasilkan persetujuan penyerahan draf naratif pada pukul 20.00 WIB.
 
 Hasil yang dicapai adalah terbukanya hambatan Ali dan terciptanya rasa aman emosional tanpa memicu resiko *overdue* kelompok.
 
@@ -163,26 +163,28 @@ Analisis menggunakan alur **status awal → stimulus → respons → interpretas
 
 ## Penilaian enam dimensi
 
-| Dimensi UTS | Bukti yang dirujuk | Status dalam laporan |
-|---|---|---|
-| Tujuan dan konteks | Bagian A–B dan U002 pada masing-masing sesi | Nilai Usulan AI: 4 / 4 (Sangat Efektif) |
-| Persepsi dan validasi profil/status | Dugaan awal dan validasi respons sasaran | Nilai Usulan AI: 4 / 4 (Sangat Peka) |
-| Pemilihan dan urutan repertoar | Penggunaan opsi A/B, guardrails, fallback plan, dan SOP adjustment | Nilai Usulan AI: 4 / 4 (Sangat Tepat) |
-| Eksekusi jelas, peduli dan konsisten | Transkrip aktual bagian C pada seluruh laporan sesi | Nilai Usulan AI: 4 / 4 (Sangat Jelas & Konsisten) |
-| Evaluasi dan adaptasi | Respons solutif terhadap event uji ulang pada bagian D | Nilai Usulan AI: 4 / 4 (Sangat Adaptif) |
-| Refleksi dan lesson learned | Refleksi komparatif PASK dan SWOT pada bagian D | Nilai Usulan AI: 4 / 4 (Mendalam & Tajam) |
+Usulan skor AI mengikuti [laporan revisi 13 Desember 2026](UTS/revisi-2026-12-13/README.txt). Keenam dimensi pada setiap sesi diusulkan **3**, karena bukti berupa strategi tertulis dalam simulasi; pelaksanaan nyata di luar sesi belum teramati. Usulan ini **menunggu moderasi dosen** dan bukan nilai resmi.
 
-**Hasil Penilaian Sesi Simulasi:** Seluruh lima sesi simulasi (1, 2a, 2b, 3a, 3b) memperoleh nilai usulan AI **100.00 (24 / 24)** dan siap diserahkan untuk moderasi dosen.
+| Dimensi UTS | Bukti yang dirujuk | Usulan AI (revisi) |
+|---|---|---|
+| Tujuan dan konteks | Bagian A–B dan U001–U002 pada masing-masing sesi | 3 |
+| Persepsi dan validasi profil/status | Dugaan awal dan respons sasaran yang tercatat | 3 |
+| Pemilihan dan urutan repertoar | Opsi A/B, guardrails, fallback plan, dan penyesuaian SOP | 3 |
+| Eksekusi jelas, peduli dan konsisten | Transkrip bagian C pada kelima laporan | 3 |
+| Evaluasi dan adaptasi | Respons pada uji ulang (U004) | 3 |
+| Refleksi dan lesson learned | Refleksi U005 dan bagian D | 3 |
+
+**Batas bukti.** Setiap sesi memuat tiga giliran percakapan (U002–U004) dan satu giliran refleksi (U005). Sebagian tanggapan AI berupa penilaian fasilitator, bukan respons tokoh sasaran.
 
 | Komponen | Bobot | Nilai komponen |
 |---|---|---|
-| Makalah pra-UTS | 10% | Menunggu Penilaian Dosen |
-| Sesi 1 | 18% | 100.00 *(Usulan AI)* |
-| Sesi 2a | 18% | 100.00 *(Usulan AI)* |
-| Sesi 2b | 18% | 100.00 *(Usulan AI)* |
-| Sesi 3a | 18% | 100.00 *(Usulan AI)* |
-| Sesi 3b | 18% | 100.00 *(Usulan AI)* |
-| Total | 100% | **Belum Dihitung** *(Menunggu Makalah)* |
+| Makalah pra-UTS | 10% | Menunggu penilaian dosen |
+| Sesi 1 | 18% | 75.00 *(usulan AI, revisi)* |
+| Sesi 2a | 18% | 75.00 *(usulan AI, revisi)* |
+| Sesi 2b | 18% | 75.00 *(usulan AI, revisi)* |
+| Sesi 3a | 18% | 75.00 *(usulan AI, revisi)* |
+| Sesi 3b | 18% | 75.00 *(usulan AI, revisi)* |
+| Total | 100% | **Belum dihitung** *(menunggu nilai makalah dan moderasi dosen)* |
 
 $$N_{\mathrm{UTS}} = 0{,}10 M + 0{,}18\left(S_1 + S_{2a} + S_{2b} + S_{3a} + S_{3b}\right).$$
 
@@ -193,9 +195,9 @@ $$N_{\mathrm{UTS}} = 0{,}10 M + 0{,}18\left(S_1 + S_{2a} + S_{2b} + S_{3a} + S_{
 | Identitas dan sasaran | Mengikuti NIM `18225017` dan pemetaan kelima laporan |
 | Empat pertanyaan pra-UTS | Dibahas dalam makalah `paper.qmd` beserta referensi |
 | Struktur A–D | Lengkap tersedia pada kelima laporan QMD |
-| Skrip dan rujukan bukti | Menggunakan seluruh transkrip aktual kronologis kronologis |
-| Uji ulang dan hasil pelaksanaan | Seluruh event uji ulang tereksekusi dengan solusi teknis presisi |
-| Penilaian | Nilai usulan AI 100.00 per sesi terkonfirmasi |
+| Skrip dan rujukan bukti | Menggunakan transkrip aktual secara kronologis; transkrip tidak diubah |
+| Uji ulang dan hasil pelaksanaan | Uji ulang dalam simulasi tercatat pada U004; pelaksanaan kesepakatan di luar simulasi belum teramati |
+| Penilaian | Usulan AI 75.00 per sesi (revisi 13 Des), menunggu moderasi dosen |
 | Tautan jawaban | Mengarah ke enam berkas pada folder `UTS` relatif terhadap halaman ini |
 | Render, push, dan pengiriman | Siap dikirim melalui repository GitHub dan bot Telegram |
 

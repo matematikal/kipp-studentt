@@ -225,12 +225,12 @@ Pada U004, mahasiswa memperbaiki respons kepada Budi dengan validasi kekhawatira
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U004, U005 | Menetaplan tujuan pengembangan public speaking dan eksekusi dialog secara terstruktur. |
-| Persepsi dan validasi profil/status | 4 | U004 ("Saya sangat menghargai kekhawatiranmu...") | Mengenali dengan tepat profil ISTJ Budi yang mengutamakan standar dan prosedur. |
-| Pemilihan dan urutan repertoar | 4 | U004 ("pilot project... SOP baku... checklist harian...") | Menggunakan urutan validasi → tawaran aman → instrumen kontrol → kesepakatan bersama. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U004 ("menjaga kualitas... adalah prioritas kita bersama") | Eksekusi sangat santun, menghargai tanggung jawab Budi, dan memberi langkah konkret. |
-| Evaluasi dan adaptasi | 4 | U003 ke U004 | Mengubah pendekatan dari emosional pribadi menjadi prosedural rasional setelah evaluasi AI. |
-| Refleksi dan lesson learned | 4 | U005 | Refleksi sangat mendalam mencakup aspek A/K/S, mitigasi risiko, dan kualitas relasi. |
+| Tujuan dan konteks | 3 | U001, U004, U005 | Menetaplan tujuan pengembangan public speaking dan eksekusi dialog secara terstruktur. |
+| Persepsi dan validasi profil/status | 3 | U004 ("Saya sangat menghargai kekhawatiranmu...") | Mengenali dengan tepat profil ISTJ Budi yang mengutamakan standar dan prosedur. |
+| Pemilihan dan urutan repertoar | 3 | U004 ("pilot project... SOP baku... checklist harian...") | Menggunakan urutan validasi → tawaran aman → instrumen kontrol → kesepakatan bersama. |
+| Eksekusi jelas, peduli dan konsisten | 3 | U004 ("menjaga kualitas... adalah prioritas kita bersama") | Eksekusi sangat santun, menghargai tanggung jawab Budi, dan memberi langkah konkret. |
+| Evaluasi dan adaptasi | 3 | U003 ke U004 | Mengubah pendekatan dari emosional pribadi menjadi prosedural rasional setelah evaluasi AI. |
+| Refleksi dan lesson learned | 3 | U005 | Refleksi sangat mendalam mencakup aspek A/K/S, mitigasi risiko, dan kualitas relasi. |
 
 **Nilai Usulan AI Sesi 1 = (18 / 24) × 100 = 75.00** *(Usulan sementara untuk moderasi dosen; keenam skor ditetapkan 3 karena bukti menunjukkan strategi tertulis yang memadai, tetapi praktik berbicara langsung dan evaluasi hasil nyata belum tersedia).*
 
