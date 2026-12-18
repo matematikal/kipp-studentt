@@ -1,9 +1,9 @@
 student:
   name: "Muhammad Aquilla Arizqy"
-  id: "NIM"
+  id: "18225017"
   program: "Sistem dan Teknologi Informasi"
   cohort: "2025"
-  email: "18225017@maahasiswa.itb.ac.id"
+  email: "18225017@mahasiswa.itb.ac.id"
 
 course:
   code: "II2100"

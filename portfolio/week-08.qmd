@@ -2,6 +2,8 @@
 title: "Minggu 8 — Jawaban UTS KIPP 2026"
 author: "Muhammad Aquilla Arizqy (18225017)"
 week: 8
+status: "Siap dinilai"
+assessor_score: "—"
 categories: [Assessment, UTS]
 description: "Makalah pra-UTS dan lima laporan kasus: pemetaan penugasan, analisis stimulus–respons, relasi, PASK, evaluasi, dan refleksi."
 lang: id
@@ -33,7 +35,7 @@ Paket terdiri atas satu makalah pra-UTS dan lima laporan dengan urutan **1, 2a, 
 | Tahap | Berkas jawaban | Sasaran | Status bukti |
 |---|---|---|---|
 | Pra-UTS | [Makalah MBTI dan PASK](UTS/paper.qmd) | Empat pertanyaan kajian | Pembahasan konseptual, tabel penerapan, dan referensi |
-| 1 | [Memimpin diri dan terus belajar](UTS/hasil_1.qmd) | Diri mahasiswa; Fajar, K1-06, sebagai pembanding | 5 pasangan U/AI; strategi belajar active recall & time-boxing dirumuskan |
+| 1 | [Memimpin diri dan terus belajar](UTS/hasil_1.qmd) · [revisi 13 Des](UTS/revisi-2026-12-13/hasil_1_18225017.qmd) | Diri mahasiswa (kecemasan *public speaking*); Budi, K1-02, sebagai pembanding | 5 pasangan U/AI; dialog diri diubah menjadi rencana latihan, respons pilot project untuk Budi pada U004; [lampiran latihan nyata](UTS/revisi-2026-12-13/praktik-public-speaking.qmd) |
 | 2a | [Persahabatan dan profesionalitas: Ali](UTS/hasil_2a.qmd) | Ali, K2-05 (INFP) | 4 pasangan U/AI; validasi emosi dan sinkronisasi draf jam 20.00 disepakati |
 | 2b | [Persahabatan dan profesionalitas: Fajar](UTS/hasil_2b.qmd) | Fajar, K2-06 (ESTP) | 4 pasangan U/AI; Opsi B (50%) & 3 kriteria selesai tuntas jam 22.00 disepakati |
 | 3a | [Menawarkan solusi TI/AI: Dimas](UTS/hasil_3a.qmd) | Dimas, K3-04 (INTJ) | 4 pasangan U/AI; guardrails & pilot project 7 hari akurasi >95% disepakati |
@@ -77,24 +79,26 @@ Seluruh pesan yang tersedia pada masing-masing naskah sumber dicantumkan dalam l
 
 ### Tujuan dan keadaan awal
 
-Dalam [laporan sesi 1](UTS/hasil_1.qmd), tujuan pada **U002** adalah meningkatkan konsistensi dan manajemen fokus belajar saat menghadapi materi teoretis yang abstrak agar tidak prokrastinasi menjelang tenggat. Sasaran utama adalah diri sendiri; Fajar K1-06 menjadi pembanding untuk menguji penyesuaian pesan.
+Dalam [laporan sesi 1](UTS/hasil_1.qmd), kemampuan yang ingin dikembangkan pada **U001** adalah berbicara di depan orang banyak. Sasaran utama adalah diri sendiri; Budi K1-02 menjadi tokoh pembanding untuk menguji penyesuaian pesan.
 
-Pada **U003**, pesan diri menekankan ketenangan, penentuan prioritas, dan pengerjaan bagian penting secara bertahap lewat metode *active recall* dan *time-boxing* (Pomodoro 25 menit). Pesan tersebut memberikan arah bertindak secara terstruktur.
+Pada **U002**, dialog diri berupa dorongan emosional ("ayo kil, kau pasti bisa.."). **U003** masih menjawab dengan alasan pribadi ("demi diri ku sendiri"). Fasilitator mencatat bahwa kedua pesan belum memuat langkah teknis dan belum menjawab kebutuhan Budi akan prosedur dan tolok ukur.
 
 ### Momen adaptasi
 
-**AI003** menghadirkan Fajar yang meminta manfaat langsung dan tidak memiliki banyak waktu. Pada **U004**, respons disesuaikan menjadi tawaran checklist tiga langkah konkret. **AI004** menilai kecocokan pendekatan sebagai fasilitator yang sangat presisi.
+Pada uji ulang **U004**, respons kepada Budi diubah menjadi validasi kekhawatiran, usulan uji coba skala kecil yang tetap mengacu pada SOP, checklist pemantauan, dan ajakan menyepakati indikator bersama. **AI004** adalah penilaian fasilitator, bukan respons Budi, sehingga persetujuan Budi tidak teramati dalam transkrip.
 
-Pada **U005**, mahasiswa merencanakan checklist pembagian modul dan verifikasi output harian untuk tenggat berikutnya. Kata *akan* menunjukkan rencana transfer. Isi checklist, peta konsep visual, dan hasil penerapannya dicatat dalam rencana tindak lanjut.
+**U005** berisi refleksi ASK. Bagian uji ulang untuk diri sendiri (langkah konkret saat cemas) tidak dijawab secara terpisah dalam transkrip.
 
 | PASK | Bukti yang tersedia | Batas hasil |
 |---|---|---|
-| Persepsi | Penumpukan tugas teoretis dikenali sebagai hambatan cara belajar pasif | Diperiksa melalui kesadaran diri saat dialog refleksi |
-| Sikap | Pesan diri pada U003 menekankan langkah bertahap dan pemetaan konsep aktif | Komitmen diri tereksekusi dalam perencanaan sesi |
-| Keterampilan | Tawaran checklist pada U004 dan teknik Pomodoro 25 menit pada U005 | Demonstrasi kemampuan mandiri teruji dalam simulasi |
-| Pengetahuan | Kebutuhan pemetaan visual dan pengelolaan waktu dinyatakan pada U002 | Penguasaan kerangka belajar terkonfirmasi penuh |
+| Persepsi | Kecemasan saat menjadi pusat perhatian dikenali sebagai hambatan (U001) | Laporan diri |
+| Sikap | Niat untuk tidak lagi menghindar (U002–U003) | Laporan diri; belum teramati dalam situasi nyata saat UTS |
+| Keterampilan | Respons tertulis bertahap untuk Budi (U004) | Kemampuan berbicara di depan umum tidak didemonstrasikan dalam simulasi teks |
+| Pengetahuan | Teknik pernapasan dan pemetaan gaya komunikasi disebut pada U005 | Pengetahuan yang dinyatakan, belum dipraktikkan dalam sesi |
 
-Pelajaran utama: pesan reflektif perlu diimbangi dengan tindakan nyata, seperti menyusun peta konsep visual per bab dan mengevaluasi hasil fokus harian.
+Pelajaran utama: dorongan emosional membantu diri sendiri tetapi perlu diubah menjadi instruksi yang dapat dijalankan, dan lawan bicara yang berorientasi prosedur membutuhkan mitigasi risiko yang terukur.
+
+**Tindak lanjut nyata (13 Desember 2026).** [Catatan latihan public speaking](UTS/revisi-2026-12-13/praktik-public-speaking.qmd) memuat dialog diri baru, dua rekaman sekitar 60 detik, evaluasi satu kekuatan dan satu perbaikan, serta perubahan pada rekaman kedua. Ini satu sesi latihan mandiri; penampilan di depan audiens belum dibuktikan.
 
 ## Kasus 2: persahabatan dan profesionalitas
 
@@ -151,7 +155,7 @@ Analisis menggunakan alur **status awal → stimulus → respons → interpretas
 
 | Episode | Stimulus dan respons | Interpretasi yang didukung | Pemeriksaan berikutnya |
 |---|---|---|---|
-| Sesi 1, U004–AI004 | Tawaran checklist 3 langkah ditanggapi sangat baik oleh fasilitator | Pendekatan ringkas selaras dengan kebutuhan komunikator | Pelaksanaan rincian peta konsep visual |
+| Sesi 1, U003–U004 | Alasan pribadi kepada Budi diganti dengan validasi, pilot project, checklist, dan ajakan menyepakati indikator; AI004 berupa penilaian fasilitator | Respons pembanding prosedural membutuhkan mitigasi risiko, bukan motivasi | Latihan berbicara nyata ([lampiran 13 Des](UTS/revisi-2026-12-13/praktik-public-speaking.qmd)) dan penampilan di depan audiens |
 | Sesi 2a, U002–AI003 | Validasi emosi diikuti keterbukaan Ali dan kesediaan menerima bantuan | Rasa aman emosional menurunkan defensivitas target | Pengiriman draf naratif jam 20.00 WIB |
 | Sesi 2b, U003–AI004 | Checklist 3 poin & pengambilalihan variabel 3 diterima instan oleh Fajar | Kecepatan dan kepastian menghapus kecemasan revisi | Penyerahan berkas jam 22.00 WIB |
 | Sesi 3a, U003–AI004 | Guardrails & Pre-Input Form diterima penuh oleh Dimas | Kejujuran batasan sistem membangun kredibilitas | Rekap log akurasi pilot test 7 hari |
