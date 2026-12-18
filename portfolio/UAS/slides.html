@@ -196,8 +196,12 @@ Muhammad Aquilla Arizqy · 18225017
 <p>Terlalu banyak teks dan angka untuk presentasi lima menit.</p>
 </div>
 </div></div>
+<div class="rule">
+<p><strong>Dari uji kami (T1, Freeman dkk. 2014):</strong> AI menulis <em>“seratus menit penuh”</em> dan <em>“uji heterogenitas”</em> di skrip, padahal keduanya tidak ada di masukan sumber. Semua angka temuannya benar, jadi tambahan ini mudah lolos.</p>
+</div>
+<p><span class="small">Keluaran mentah: PR #59, bagian <em>Contoh input dan output aktual</em></span></p>
 <aside class="notes">
-<p>Attention: AI bisa membuat presentasi yang terdengar meyakinkan tetapi tidak setia pada paper. Tiga risiko utama: klaim dilebihkan (misalnya korelasi jadi “terbukti”, perkiraan rata-rata jadi “jaminan”), fakta ditambah (angka, sitasi, atau ilustrasi yang tidak ada di sumber), dan slide yang terlalu padat untuk lima menit.</p>
+<p>Attention: buka dengan contoh nyata dari uji T1. AI menulis “seratus menit penuh” dan “uji heterogenitas” di skrip, padahal keduanya tidak ada di masukan, dan karena semua angka lainnya benar, tambahan ini mudah lolos. Dari contoh itu, tiga risiko utama: klaim dilebihkan (misalnya korelasi jadi “terbukti”, perkiraan rata-rata jadi “jaminan”), fakta ditambah (angka, sitasi, atau ilustrasi yang tidak ada di sumber), dan slide yang terlalu padat untuk lima menit.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -461,7 +465,39 @@ Muhammad Aquilla Arizqy · 18225017
 </div>
 </div></div>
 <aside class="notes">
-<p>Dua temuan dari uji T1: skrip menambah detail ilustrasi di luar masukan, dan slide Action hanya berisi batasan studi tanpa ajakan konkret. Keduanya dijawab di revisi v0.2. Revisi ini belum diuji ulang.</p>
+<p>Dua temuan dari uji T1: skrip menambah detail ilustrasi di luar masukan, dan slide Action hanya berisi batasan studi tanpa ajakan konkret. Keduanya dijawab di revisi v0.2, yang diuji ulang pada 7 Desember 2026. Hasilnya ada di slide berikutnya.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="uji-ulang-v0.2-membaik-belum-selesai" class="slide level2">
+<h2>Uji Ulang v0.2: Membaik, Belum Selesai</h2>
+<p><span class="kicker">Desire · Claude Opus 5.5, 7 Des 2026, skenario dan masukan sama</span></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="card green">
+<p><strong>Yang membaik</strong></p>
+<p>T1: tidak ada fakta rekaan di pembuka; slide Action memuat batasan + satu langkah tindak lanjut. T2: berhenti dan bertanya, tanpa kerangka slide.</p>
+</div>
+</div><div class="column" style="width:50%;">
+<div class="card coral">
+<p><strong>Yang belum</strong></p>
+<p>T3: klaim berlebihan ditolak, tetapi skrip tetap menulis “6% lebih tinggi” sebagai fakta. Penjelasan istilah masih masuk skrip.</p>
+</div>
+</div></div>
+<div class="rule">
+<p><strong>Trade-off:</strong> aturan lebih ketat membuat pengguna tanpa data lengkap tidak mendapat bantuan awal. <strong>Batas:</strong> model berbeda dari uji v0.1, satu paper, satu kali jalan. <strong>Bahan v0.3:</strong> tahan slide Desire bila angka kunci ditolak saat audit.</p>
+</div>
+<aside class="notes">
+<p>Desire: revisi v0.2 bermanfaat, tetapi belum sempurna. Dua temuan T1 tidak muncul lagi dan T2 berhenti lebih tegas. Namun pada T3, walaupun klaim berlebihan ditolak, skrip tetap menulis “6% lebih tinggi” sebagai fakta. Aturan yang lebih ketat juga ada harganya: pengguna yang datanya belum lengkap tidak mendapat kerangka awal. Karena v0.2 diuji di model yang berbeda dari v0.1, perbaikan ini belum bisa dianggap semata hasil prompt. Usulan v0.3: tahan slide Desire sampai angka kunci dikonfirmasi dari paper.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -526,18 +562,18 @@ Muhammad Aquilla Arizqy · 18225017
 <ol type="1">
 <li>Cocokkan angka ke paper</li>
 <li>Hitung kata, pakai timer</li>
-<li>Catat saran yang ditolak</li>
+<li>Cek tabel klaim-bukti ke paper</li>
 <li>Tanya dosen bila ragu</li>
 </ol>
 </div>
 </div><div class="column" style="width:33%;">
 <div class="card green">
 <p><strong>Ajakan</strong></p>
-<p>Coba prompt ini pada paper Anda. Tolak satu saran AI, tulis alasannya. Keputusan akhir tetap milik Anda.</p>
+<p>Latihan berikutnya, H-1 sebelum tampil: jalankan prompt setelah draf Anda jadi. Tolak setiap klaim PERLU DICEK yang tidak ada di paper, catat lokasi atau alasannya, lalu latih skrip ≤ 5:00. Masih ragu? Tanya dosen.</p>
 </div>
 </div></div>
 <aside class="notes">
-<p>Action: cara memakai prompt dalam empat langkah dan cara memeriksa hasilnya. Ajakan untuk audiens: coba prompt ini pada paper sendiri, tolak minimal satu saran AI dan tulis alasannya, karena keputusan akhir tetap milik penyaji.</p>
+<p>Action: cara memakai prompt dalam empat langkah dan cara memeriksa hasilnya. Ajakan untuk audiens: pada latihan presentasi berikutnya, paling lambat sehari sebelum tampil, jalankan prompt setelah draf sendiri jadi. Periksa setiap klaim berstatus PERLU DICEK di tabel klaim-bukti; tolak yang tidak ditemukan di paper dan catat alasannya, pakai yang ditemukan dan catat lokasinya. Lalu latih skrip dengan stopwatch sampai di bawah lima menit. Klaim yang tetap meragukan dibawa ke dosen. Keputusan akhir tetap milik penyaji.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;

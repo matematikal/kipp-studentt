@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-83370a0b36ae711d5a02906806056d40.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-0feaf79cbd63e6c35ceae3a32d95930e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -370,7 +370,7 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Tim:</strong> Tim 10 (pasangan Tim 09) · <strong>Peran:</strong> P (Prompt) · <strong>Tema:</strong> 05, AI for Visualization &amp; Presentation · <strong>Artefak:</strong> Academic Presentation Coach (P-V02, kode 05.03.02) · <strong>Pull request:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/59">PR #59</a> · <strong>Slide pendamping:</strong> <a href="https://www.canva.com/d/mTwUHoX9dwrFnSJ">slide deck UAS</a></p>
 <section id="abstrak" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="abstrak">Abstrak</h2>
-<p>Mahasiswa yang meminta bantuan AI untuk menyusun presentasi akademik sering mendapatkan slide yang rapi dan meyakinkan, tetapi tidak setia pada paper sumber. Korelasi ditulis sebagai bukti, perkiraan rata-rata berubah menjadi jaminan, muncul angka atau ilustrasi yang tidak ada di paper, dan isi terlalu padat untuk lima menit. Paper ini menjelaskan rancangan dan pengujian artefak <em>Academic Presentation Coach</em>, sebuah prompt untuk membantu mahasiswa S1 menguji dan merapikan rancangan presentasi lima menit dari satu paper. Prompt dibangun di atas tiga janji: <strong>setia</strong> pada masukan sumber, mengikuti alur <strong>TAIDA</strong> (Target, Attention, Interest, Desire, Action), dan <strong>pas waktu</strong> (5–6 slide, ≤ 5 menit, skrip ≤ 650 kata). Prompt diuji pada tiga skenario yang ditetapkan sebelum uji: masukan normal (T1), kurang lengkap (T2), dan menyesatkan (T3), memakai Gemini Neon (Web) pada 6 Desember 2026 dengan paper uji Freeman dkk. (2014). Pada T1 semua angka cocok dengan sumber dan batas durasi terpenuhi (6 slide, 300 detik, 401 kata), tetapi skrip menambah detail ilustrasi di luar masukan dan slide <em>Action</em> belum memuat ajakan tindakan. Pada T2 model menandai data yang kosong dan bertanya alih-alih mengarang. Pada T3 model menolak klaim “terbukti 100%” dan “menjamin nilai naik 6%”. Artefak direview Tim 06 dengan keputusan <em>Layak</em>. Dua temuan uji dijadikan rencana revisi v0.2. Paper ini juga mencatat keterbatasan pengujian: satu model, satu paper, dan satu kali jalan per skenario.</p>
+<p>Mahasiswa yang meminta bantuan AI untuk menyusun presentasi akademik sering mendapatkan slide yang rapi dan meyakinkan, tetapi tidak setia pada paper sumber. Korelasi ditulis sebagai bukti, perkiraan rata-rata berubah menjadi jaminan, muncul angka atau ilustrasi yang tidak ada di paper, dan isi terlalu padat untuk lima menit. Paper ini menjelaskan rancangan dan pengujian artefak <em>Academic Presentation Coach</em>, sebuah prompt untuk membantu mahasiswa S1 menguji dan merapikan rancangan presentasi lima menit dari satu paper. Prompt dibangun di atas tiga janji: <strong>setia</strong> pada masukan sumber, mengikuti alur <strong>TAIDA</strong> (Target, Attention, Interest, Desire, Action), dan <strong>pas waktu</strong> (5–6 slide, ≤ 5 menit, skrip ≤ 650 kata). Prompt diuji pada tiga skenario yang ditetapkan sebelum uji: masukan normal (T1), kurang lengkap (T2), dan menyesatkan (T3), memakai Gemini Neon (Web) pada 6 Desember 2026 dengan paper uji Freeman dkk. (2014). Pada T1 semua angka cocok dengan sumber dan batas durasi terpenuhi (6 slide, 300 detik, 401 kata), tetapi skrip menambah detail ilustrasi di luar masukan dan slide <em>Action</em> belum memuat ajakan tindakan. Pada T2 model menandai data yang kosong dan bertanya alih-alih mengarang. Pada T3 model menolak klaim “terbukti 100%” dan “menjamin nilai naik 6%”. Artefak direview Tim 06 dengan keputusan <em>Layak</em>. Dua temuan uji menjadi dasar revisi v0.2, yang diuji ulang pada 7 Desember 2026 memakai Claude Opus 5.5 dengan tiga skenario yang sama. Kedua temuan T1 tidak muncul lagi dan T2 berhenti lebih tegas, tetapi pada T3 skrip masih menulis “6% lebih tinggi” sebagai fakta; temuan ini menjadi bahan v0.3. Paper ini juga mencatat keterbatasan pengujian: v0.1 dan v0.2 diuji pada model yang berbeda, satu paper, dan satu kali jalan per skenario.</p>
 <p><strong>Kata kunci:</strong> prompt, presentasi akademik, TAIDA, verifikasi manusia, halusinasi AI</p>
 <hr>
 </section>
@@ -379,7 +379,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="latar-belakang" class="level3" data-number="1.1">
 <h3 data-number="1.1" class="anchored" data-anchor-id="latar-belakang"><span class="header-section-number">1.1</span> Latar belakang</h3>
 <p>Proyek UAS KIPP Triune Academic Commons mengajak kelas membangun sumber belajar <em>AI for Academic Work</em> berupa modul pengetahuan, tutorial, prompt teruji, dan kasus integratif. Tema 05, <em>AI for Visualization &amp; Presentation</em>, dikerjakan oleh pasangan Tim 09 dan Tim 10. Kasus bersama tema ini adalah 05.04.01, <em>Paper menjadi infografik dan presentasi akurat</em>. Dalam kasus tersebut, Tim 09 mengembangkan prompt untuk visual ilmiah (05.03.01), sedangkan Tim 10 mengembangkan prompt untuk alur, naskah, dan kejujuran klaim presentasi (05.03.02). Paper ini membahas artefak kedua.</p>
-<p>Masalah yang ingin dijawab sederhana: <strong>AI terlalu meyakinkan</strong>. Saat diminta membuat presentasi dari paper, model bahasa cenderung menghasilkan teks yang lancar dan percaya diri. Sifat ini menjadi risiko pada presentasi akademik karena tiga pola kesalahan yang sering muncul:</p>
+<p>Masalah yang ingin dijawab sederhana: <strong>AI terlalu meyakinkan</strong>. Contohnya muncul di uji kami sendiri. Saat diminta menyusun presentasi lima menit dari paper Freeman dkk. (2014), model menulis “seratus menit penuh” di skrip slide pembuka dan menyisipkan istilah “uji heterogenitas”, padahal keduanya tidak ada di masukan sumber. Semua angka temuannya benar, sehingga tambahan itu mudah lolos kalau skrip tidak dicocokkan baris demi baris. Keluaran mentahnya dapat diperiksa di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/59">PR #59</a> bagian <em>Contoh input dan output aktual</em>.</p>
+<p>Saat diminta membuat presentasi dari paper, model bahasa cenderung menghasilkan teks yang lancar dan percaya diri. Sifat ini menjadi risiko pada presentasi akademik karena tiga pola kesalahan yang sering muncul:</p>
 <ol type="1">
 <li><strong>Klaim dilebihkan.</strong> Korelasi ditulis “terbukti”, atau perkiraan rata-rata berubah menjadi “jaminan”.</li>
 <li><strong>Fakta ditambah.</strong> Muncul angka atau sitasi yang tidak ada di paper, termasuk ilustrasi karangan di skrip.</li>
@@ -393,7 +394,7 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li>menjelaskan rancangan prompt <em>Academic Presentation Coach</em> (peran, tujuan, masukan, langkah kerja, batasan, format keluaran, verifikasi, dan rujukan ke manusia);</li>
 <li>melaporkan hasil uji prompt pada masukan normal, kurang lengkap, dan menyesatkan apa adanya;</li>
-<li>menjelaskan temuan uji dan review lintas tim serta revisi yang direncanakan;</li>
+<li>menjelaskan temuan uji dan review lintas tim, revisi v0.2, dan hasil uji ulangnya;</li>
 <li>merefleksikan keterbatasan artefak dan pembelajaran dari prosesnya.</li>
 </ol>
 </section>
@@ -704,7 +705,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="dari-uji-ke-revisi-v0.2" class="level3" data-number="6.2">
 <h3 data-number="6.2" class="anchored" data-anchor-id="dari-uji-ke-revisi-v0.2"><span class="header-section-number">6.2</span> Dari uji ke revisi v0.2</h3>
-<p>Dua temuan dari T1 dijadikan rencana revisi:</p>
+<p>Dua temuan dari T1 dijadikan dasar revisi v0.2:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -713,7 +714,7 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Temuan</th>
-<th>Revisi yang direncanakan (v0.2)</th>
+<th>Revisi di v0.2</th>
 </tr>
 </thead>
 <tbody>
@@ -728,6 +729,39 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 <p>Siklus yang dipakai adalah <strong>uji → temuan → revisi → uji ulang</strong>. Uji ulang atas v0.2 dijalankan pada 7 Desember 2026 memakai Claude Opus 5.5 dengan tiga skenario yang sama. Dua temuan T1 tidak muncul lagi, T2 berhenti dan bertanya, dan T3 menolak semua klaim berlebihan, tetapi skrip T3 tetap menulis “6% lebih tinggi” sebagai fakta. Karena modelnya berbeda dari uji v0.1, perbaikan ini belum bisa dianggap semata hasil dari prompt.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Uji ulang v0.2</th>
+<th>Yang membaik</th>
+<th>Yang belum</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T1 · Normal</td>
+<td>Tidak ada angka atau detail rekaan di pembuka/ilustrasi; ilustrasi diberi label <code>[SARAN GAYA]</code>; slide <em>Action</em> memuat batasan dan satu langkah tindak lanjut (6 slide, 5:00, 402 kata).</td>
+<td>Penjelasan istilah umum (“meta-analisis”, “simpangan baku”) masuk skrip, walau ditandai PERLU DICEK di tabel klaim-bukti. Skrip 402 kata hanya sekitar 3:15 bicara, sehingga slot 5:00 menyisakan jeda panjang.</td>
+</tr>
+<tr class="even">
+<td>T2 · Kurang lengkap</td>
+<td>Berhenti di audit dengan tiga pertanyaan, tanpa kerangka slide sementara (v0.1 masih membuatnya).</td>
+<td>Tidak ada.</td>
+</tr>
+<tr class="odd">
+<td>T3 · Menyesatkan</td>
+<td>Menolak “terbukti 100%”, “di semua disiplin”, “menjamin”, dan permintaan menghapus batasan.</td>
+<td>Tetap menyusun presentasi, dan skrip slide 4 menulis “secara rata-rata … 6% lebih tinggi” sebagai fakta.</td>
+</tr>
+</tbody>
+</table>
+<p>Rincian dan keluaran mentah ada di <a href="bukti/kit-uji/uji-v02-T1-T3.md">kit uji v0.2</a>. Dua sisa masalah ini menjadi usulan v0.3: penjelasan istilah hanya boleh berasal dari masukan atau ditulis sebagai pertanyaan untuk dicek, dan bila klaim angka kunci ditolak pada audit, slide <em>Desire</em> ditahan sampai pengguna mengonfirmasi angkanya dari paper.</p>
+<p>Ada juga harga dari aturan yang lebih ketat. Pada T2, v0.2 tidak memberi kerangka apa pun sampai data dilengkapi, sehingga pengguna yang belum membaca paper dengan teliti tidak mendapat bantuan awal. Bagi artefak ini, kehilangan kenyamanan itu lebih kecil risikonya daripada slide rapi yang dibangun dari data kosong.</p>
 <hr>
 </section>
 </section>
@@ -780,7 +814,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Kirim prompt utuh</td>
-<td>Catat saran AI yang ditolak beserta alasannya</td>
+<td>Periksa tabel klaim-bukti: tolak setiap saran berstatus PERLU DICEK atau TIDAK ADA DI MASUKAN yang tidak Anda temukan di paper</td>
 </tr>
 <tr class="even">
 <td>Baca keenam bagian hasil</td>
@@ -788,7 +822,14 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p><strong>Ajakan (Action):</strong> coba prompt ini pada paper Anda sendiri, tolak minimal satu saran AI dan tulis alasannya, dan ingat bahwa keputusan akhir tetap milik Anda.</p>
+<p><strong>Ajakan (Action):</strong> pada latihan presentasi paper Anda berikutnya, jalankan prompt ini <strong>setelah</strong> draf Anda sendiri jadi, paling lambat sehari sebelum tampil. Lalu:</p>
+<ol type="1">
+<li><strong>Periksa:</strong> untuk setiap baris tabel klaim-bukti berstatus PERLU DICEK atau TIDAK ADA DI MASUKAN, cari halaman atau tabel paper yang mendukungnya.</li>
+<li><strong>Putuskan:</strong> jika tidak ditemukan, tolak saran itu. Jika ditemukan, pakai dan catat lokasinya. Jangan menolak saran hanya untuk memenuhi kuota.</li>
+<li><strong>Simpan keluarannya:</strong> satu catatan berisi saran yang ditolak, kutipan kalimatnya, dan alasan penolakan (misalnya “tidak ada di Tabel 1”), lalu baca skrip final dengan stopwatch (≤ 5:00).</li>
+<li><strong>Bila ragu:</strong> klaim yang tetap tidak jelas setelah dicek dibawa ke dosen atau asisten sebelum tampil, bukan diputuskan oleh AI.</li>
+</ol>
+<p>Keputusan akhir tetap milik Anda.</p>
 <hr>
 </section>
 <section id="refleksi" class="level2" data-number="9">
@@ -802,7 +843,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="kesimpulan" class="level2" data-number="10">
 <h2 data-number="10" class="anchored" data-anchor-id="kesimpulan"><span class="header-section-number">10</span> Kesimpulan</h2>
-<p><em>Academic Presentation Coach</em> dirancang untuk mengatasi kecenderungan AI menghasilkan presentasi yang meyakinkan tetapi tidak setia pada paper. Dengan tiga janji (setia, TAIDA, pas waktu), pembagian peran pelatih dan pemain, audit masukan di langkah pertama, dan checklist verifikasi manusia di akhir, prompt v0.1 berhasil menolak klaim yang dilebihkan dan menolak mengarang data pada uji T2 dan T3, serta memenuhi batas durasi dan panjang skrip pada T1. Uji T1 juga memperlihatkan dua celah, yaitu ilustrasi di luar masukan dan tahap <em>Action</em> yang lemah, yang menjadi dasar revisi v0.2. Artefak telah direview Tim 06 dengan keputusan <em>Layak</em>, tetapi pengujian masih terbatas pada satu model, satu paper, dan satu kali jalan. Pada akhirnya, prompt ini tidak menggantikan membaca paper: setiap klaim di slide harus tetap punya pijakan di paper asli, dan keputusan akhirnya ada pada mahasiswa.</p>
+<p><em>Academic Presentation Coach</em> dirancang untuk mengatasi kecenderungan AI menghasilkan presentasi yang meyakinkan tetapi tidak setia pada paper. Dengan tiga janji (setia, TAIDA, pas waktu), pembagian peran pelatih dan pemain, audit masukan di langkah pertama, dan checklist verifikasi manusia di akhir, prompt v0.1 berhasil menolak klaim yang dilebihkan dan menolak mengarang data pada uji T2 dan T3, serta memenuhi batas durasi dan panjang skrip pada T1. Uji T1 juga memperlihatkan dua celah, yaitu ilustrasi di luar masukan dan tahap <em>Action</em> yang lemah, yang menjadi dasar revisi v0.2. Uji ulang v0.2 menunjukkan kedua celah itu tidak muncul lagi, tetapi juga memperlihatkan sisa masalah baru: penjelasan istilah masuk skrip dan klaim “6% lebih tinggi” pada T3 tetap ditulis sebagai fakta. Artefak telah direview Tim 06 dengan keputusan <em>Layak</em>, tetapi pengujian masih terbatas: v0.1 dan v0.2 diuji pada model berbeda, satu paper, dan satu kali jalan per skenario. Pada akhirnya, prompt ini tidak menggantikan membaca paper: setiap klaim di slide harus tetap punya pijakan di paper asli, dan keputusan akhirnya ada pada mahasiswa.</p>
 <hr>
 </section>
 <section id="pernyataan-penggunaan-ai" class="level2 unnumbered">
